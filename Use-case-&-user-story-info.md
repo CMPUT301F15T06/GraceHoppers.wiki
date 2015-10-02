@@ -26,7 +26,7 @@ basic flow:represents the most important course of events or what happens most o
 
 alternative flow: provides an exception or error flow to any line item in basic flow. An additional flow that COULD happen
 
-user story: written from the context of the user as a simple statement about their feature need. See project detail.
+user story: written from the context of the user as a simple statement about their feature need. See project detail.     
 use case index: organize use case by name, primary actor, complexity, priority
 
 http://www.gatherspace.com/static/use_case_example.html
