@@ -28,6 +28,7 @@ alternative flow: provides an exception or error flow to any line item in basic 
 
 user story: written from the context of the user as a simple statement about their feature need. See project detail.
 use case index: organize use case by name, primary actor, complexity, priority
+
 http://www.gatherspace.com/static/use_case_example.html
 
 User stories in project: owner, borrower, claimant, sysadmin, user 
