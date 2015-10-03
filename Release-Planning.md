@@ -1,5 +1,5 @@
 This page should be maintained and up-to-date as we go along.  
-<strike>strike</strike>
+<strike>strike</strike> through parts that are finished. :)
 Parts we want to have done before part 4:
 -------  
 1.01.01, 
