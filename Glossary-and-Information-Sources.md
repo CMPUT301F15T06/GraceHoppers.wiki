@@ -4,14 +4,16 @@ Definitions:
 **User**: a person who uses this app   
 **owner**: a user who has items available for exchange       
 **Username**: identity of user on this app     
-**login**: asks for username and password     
+**login**: asks for _username_ and password     
 **logout**: user choose to stop     
 **picture**:     
-**profile**: attached to a username, includes      
+**profile**: attached to a _username_, includes      
 **name**: title of the item         
-**quantity**: number of the same item that the owner owns      
-**category**: one of 10 types of books        
-**item**: a book that the user(owner) owns, each item has a name, quantity, genre, share options, comments      **inventory**: a list of items that the owner owns friends:
+**quantity**: number of the same _item_ that the owner owns      
+**category**: one of 10 types of _items_          
+**item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments      **inventory**: a list of items that the _owner_ owns 
+**friends**:    
+**sysadmin: a management _user_ for the application
 
 Paperbackswap: http://www.paperbackswap.com/index.php     
 -Book-swapping website     
