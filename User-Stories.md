@@ -5,7 +5,7 @@
 **OS4**: Not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be.   
 **OS5**: I want to edit and modify inventory items.  
 **OS6**: I want to delete inventory items.   
-**OS7**: I want the category for an item to be one of 10 relevant categories for <THINGS>.   
+**OS7**: I want the category for an item to be one of 10 relevant categories for book.   
 **OS8**: I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.   
 **OS9**: I want to track people I know. Adding a textual username should be enough.   
 **OS10**: I want to add friends.   
