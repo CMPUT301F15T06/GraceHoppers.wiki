@@ -14,7 +14,7 @@ _**Basic Flow**_:
 3. System directs the owner to the item's info page   
 4. Owner select remove to remove this item   
 5. System remove this item from server   
-6. System directs owner to inventory page with the item deleted   
+6. System directs owner to inventory page      
 _**Exception**_:   
 1.0 Item does not exist   
 -1.1: A toast(or pop-up screen?) is popped and asks owner to add a new item    
