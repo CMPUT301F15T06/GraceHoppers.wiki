@@ -6,9 +6,9 @@
 **Precondition**: Owner is logged in and item already exists   
 **Postcondition**: On success the item is edited and reloaded to inventory   
 **Notes**:   
--OS1
--OS5
-_**Basic Flow**_:  
+-OS1   
+-OS5   
+_**Basic Flow**_:    
 1. Find item in inventory and select Info  
 2. System requests item data from the server    
 3. System directs the owner to the item's info page  
