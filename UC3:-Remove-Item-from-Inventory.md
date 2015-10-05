@@ -22,8 +22,8 @@ _**Exception**_:
 2.0 Owner does not have connection to the server    
 -2.1 System requests item data from local server instead   
 5.0 Owner does not have connection to the server   
--System notifies owner that the item will be removed when server connection is restored   
--System _**removes??**_ the item on the local system   
--System continues to step 6   
+-5.1:System notifies owner that the item will be removed when server connection is restored   
+-5.2:System _**removes??**_ the item on the local system   
+-5.3:System continues to step 6   
 
 _**Test**_
