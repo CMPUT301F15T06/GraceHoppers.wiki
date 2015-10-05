@@ -1,10 +1,10 @@
-Definitions:
+Definitions:   
 **paperback**: a book bound in a flexible paper cover, often a lower-priced edition of a hardcover book (http://dictionary.reference.com/browse/paperback)     
 **hardcover**: a book bound in cloth, leather, or the like, over stiff material (http://dictionary.reference.com/browse/hardcover?s=t)     
 **User**: a person who uses this app   
 **owner**: a user who has items available for exchange       
 **Username**: identity of user on this app     
-**login**: asks for _username_ and password     
+**login**: page where application asks user for _username_ and password     
 **logout**: user choose to stop     
 **picture**:     
 **profile**: attached to a _username_, includes      
@@ -13,7 +13,8 @@ Definitions:
 **category**: one of 10 types of _items_          
 **item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments          **inventory**: a list of items that the _owner_ owns 
 **friends**:    
-**sysadmin: a management _user_ for the application
+**sysadmin**: a management _user_ for the application
+**local system**: local resources that exist on the user's device
 
 Paperbackswap: http://www.paperbackswap.com/index.php     
 -Book-swapping website     
