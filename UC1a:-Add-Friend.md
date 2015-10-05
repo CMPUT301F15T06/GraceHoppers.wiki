@@ -14,15 +14,19 @@ _**Basic Flow**_:
 3. System displays searched user   
 4. Owner press Add next to username    
 5. System stores added user in friendlist on server   
-6. System directs owner to friend list with added friend   
+6. System directs owner to friend list  
 
-_**Exceptions**_:    
-2.0 username does not exist   
--2.1: System notifies the owner that searched username does not exist      
--2.2: go back to step 1   
+_**Exceptions**_:      
+2.0 Owner does not have connection to the server   
+-2.1: System notifies owner of the loss connection   
+-2.2: System stores friend on the local system   
+-2.3: System continues to step 6  
+3.0 username does not exist   
+-3.1: System notifies the owner that searched username does not exist      
+-3.2: Go back to step 1  
 5.0 Owner does not have connection to the server   
--System notifies owner that the friend will be added when server connection is restored   
--System stores friend on the local system   
--System continues to step 6   
+-5.1: System notifies owner that the friend will be added when server connection is restored   
+-5.2: System stores friend on the local system   
+-5.3: System continues to step 6   
 
 _**Test**_
