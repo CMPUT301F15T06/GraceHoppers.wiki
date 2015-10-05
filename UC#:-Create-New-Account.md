@@ -1,7 +1,7 @@
 
 
 **Use Case:** 
-users wishes to create a new account
+users wish to create a new account
 
 **Use Case Name:** 
 createAccount
