@@ -16,7 +16,7 @@ _**Basic Flow:**_
        2. System prompts the owner for name, quantity, quality, category, share preferences, and comments of the item     
        3. Owner Add the item    
        4. System stores the item on the server  
-       5. System directs owner to inventory page with added item    
+       5. System directs owner to inventory page     
 _**Exceptions:**_    
 3.0: Text missing in one or more text field of name, quantity, quality, category, share preferences, and comments   
     -3.1: A toast(`or pop-up screen`?) is popped and asks owner to fill out missing text fields   
