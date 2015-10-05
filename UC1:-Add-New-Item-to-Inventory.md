@@ -6,7 +6,11 @@
 **Precondition:** Owner is logged in   
 **Postcondition:** On success the item is added to inventory    
 **Notes**:     
-    -OS1: I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.     
+-OS1   
+-OS4   
+-OS7   
+-OS8??  
+ 
 _**Basic Flow:**_     
        1. Owner click on Add Item button    
        2. System prompts the owner for name, quantity, quality, category, share preferences, and comments of the item     
