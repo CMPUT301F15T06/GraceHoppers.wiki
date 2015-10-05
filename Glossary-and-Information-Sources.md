@@ -11,7 +11,7 @@ Definitions:
 **name**: title of the item         
 **quantity**: number of the same _item_ that the owner owns      
 **category**: one of 10 types of _items_          
-**item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments      **inventory**: a list of items that the _owner_ owns 
+**item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments          **inventory**: a list of items that the _owner_ owns 
 **friends**:    
 **sysadmin: a management _user_ for the application
 
