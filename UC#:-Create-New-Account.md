@@ -53,7 +53,7 @@ use a toast to tell the user about all these exceptions.
 
 **Test:**
 
-1. If the file successfully created
+1. whether the file is successfully created
 
 
 
