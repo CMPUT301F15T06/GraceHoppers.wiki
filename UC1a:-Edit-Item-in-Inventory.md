@@ -19,17 +19,17 @@ _**Basic Flow**_:
 
 _**Exceptions**_:   
 1.0 Item does not exist   
--1.1: A toast(or pop-up screen?) is popped and asks owner to add a new item
+-1.1: A toast(or pop-up screen?) is popped and asks owner to add a new item   
 -1.2: If added, owner continues to step 2   
-2.0 Owner does not have connection to the server
--2.1 System requests item data from local server instead  
--2.2 System continues to step 3
-5.0 Text missing in one or more text field of name, quantity, quality, category, share preferences, and comments  
+2.0 Owner does not have connection to the server   
+-2.1 System requests item data from local server instead    
+-2.2 System continues to step 3   
+5.0 Text missing in one or more text field of name, quantity, quality, category, share preferences, and comments    
 -3.1: A toast(or pop-up screen?) is popped and asks owner to fill out missing text fields  
 -3.2: If filled, owner continues to step 6  
-6.0 Owner does not have connection to the server
--System notifies owner that the item will be added when server connection is restored
--System stores the item on the local system
--System continues to step 7
+6.0 Owner does not have connection to the server   
+-System notifies owner that the item will be added when server connection is restored   
+-System stores the item on the local system   
+-System continues to step 7   
 
 _**Test**_
