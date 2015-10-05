@@ -25,23 +25,19 @@ On success the user should be logged in at the start page
 
 **Basic Flow:**
 
-1. The user opens the app
+1. The user opens the app   
+2. System prompts the user for a username  
+3. System retrieves username from server   
+4. System displays start page with the user logged in   
 
-2. System prompts the user for a username 
+**Exceptions:**   
+3.0 Username does not exist   
+-3.1: System notifies the user that searched username does not exist   
+-3.2: Go back to step 2   
+4.0 User does not have connection to the server  
+-4.1: System notifies owner of login error due to connection   
+-4.2: System continues to step 4   
 
-3. System displays start page with the user logged in   
-
-**Exceptions:**
-
-1: Systems notifies user of login error due to connection status
-
-2: If the username does not exist ,the system will prompt the user to try again
-
-**Comments**
-
-use a toast to tell the user about all these exceptions.
-
-2.System continues to check if the username exists until the user enters a correct username
 
 **Test:**
 
