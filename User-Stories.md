@@ -12,7 +12,7 @@
 **OS11**: I want to remove friends.   
 **OS12**: I will have a profile where by my contact information and city are recorded.   
 **OS13**: I will be able to view the profile of anyone I know of including friends.   
-**OS14**: any of my publicly shared items will be browseable / searchable by my friends. 
+**OS14**: any of my publicly shared items will be browseable / searchable by my friends.   
 **OS15**: when a borrower offers a trade I will be notified of the trade.  
 **OS16**: I can accept or decline a trade.  
 **OS17**: upon declining a trade I can offer a counter trade initialized with the items of the declined trade.  
