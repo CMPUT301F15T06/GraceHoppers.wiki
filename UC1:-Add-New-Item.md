@@ -5,7 +5,7 @@
 **Trigger:** Owner chooses the Add Item option     
 **Precondition:** Owner is logged in   
 **Postcondition:** On success the item is added to inventory    
-**Notes**: 
+**Notes**:     
     -OS1: I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.     
 _**Basic Flow:**_     
        1. Owner click on Add Item button    
