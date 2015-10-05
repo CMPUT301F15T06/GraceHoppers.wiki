@@ -1,6 +1,6 @@
 
 **Use Case:**
-users log in
+user log in
 
 **Use Case Name:**
 logIn
@@ -18,7 +18,7 @@ the user opens the app
 the user remembers his username or wants to create a new account
 
 **Postcondition:** 
-On success the user should logged in at the start page
+On success the user should be logged in at the start page
 
 **Notes:**
 -OS9
@@ -29,11 +29,11 @@ On success the user should logged in at the start page
 
 2. System prompts the user for username (or provides an option to create a new account)
 
-3. case 1: if the user already has an acccount, the user will be logged in at the start page after entering correct username
+3. case 1: if the user already has an account, the user will be logged in after correctly entering the username
 
-   case 2: if the user wants to create a new accout, the system prompts the user to enter username, email and city , after successfully create new accout, returns to step 2
+   case 2: if the user wants to create a new account, the system prompts the user to enter username, email and city. After successfully creating a new account, go back to step 2
 
-4. System displays start page with the user logged in 
+4. System displays start page with the user logged in   
 
 **Exceptions:**
 
