@@ -28,8 +28,8 @@ _**Exceptions**_:
 -3.1: A toast(or pop-up screen?) is popped and asks owner to fill out missing text fields  
 -3.2: If filled, owner continues to step 6  
 6.0 Owner does not have connection to the server   
--System notifies owner that the item will be added when server connection is restored   
--System stores the item on the local system   
--System continues to step 7   
+-6.1: System notifies owner that the item will be added when server connection is restored   
+-6.2: System stores the item on the local system   
+-6.3: System continues to step 7   
 
 _**Test**_
