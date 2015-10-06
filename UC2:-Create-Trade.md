@@ -9,43 +9,24 @@ createTrade
 the borrower
 
 **Goal:**
-enable the borrower to send trade requests to his friends  
+enable the borrower to send trade request to owner's trade list and also save it into borrower's own trade list.
 
 **Trigger:**
-selecting the Trade option on his friend's (inventory or profile)?
+The borrower views his friend's item inventory and press the "create a trade" button under his friend's item inventory  
 
-**Precondition:**  
--the borrower have at least one friend   
--the said friend have at least one item to trade   
-
-**Postcondition:** 
-On success the borrower and the owner is able to see trade details including:  
--the item(s) that the borrower wants to borrow   
--the item(s) that the borrower is willing to trade  
--profile link of the borrower and the owner  
-
-**Notes:**
+**Notes:**   
 -BS6  
 -BS12  
 
-**Basic Flow:**
-
-
-**Goal:** 
-enable the borrower to send trade request to owner's trade list and also save it into borrower's own trade list.
-
-**Trigger:** 
-The borrower views his friend's item inventory and press the "create a trade" button under his friend's item inventory
-
 **Precondition:**
 
-1. The borrower has at least one friend.
+1. The borrower have at least one friend.
 
-2. The borrower can view his friend's item inventory while even offline.
+2. The borrower can view his friend's item inventory while offline.
 
-3. The owner (the person that the borrower wishes to create a trade with) must be borrower's friend.
+3. The owner (the person that the borrower wishes to create a trade with) must be a friend of the borrower.
 
-4. The item inventory of the owner must contains at least one item.
+4. The owner's item inventory must contain at least one item.
 
 5. If the borrower wishes to review this owner's item inventory while offline, he needs to view the owner's inventory before.
 
