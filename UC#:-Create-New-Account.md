@@ -48,15 +48,6 @@ On success the user should have an account with a unique username and email addr
 -2.2: System stores the user info on the local system   
 -2.3: System directs the user to logIn page   
 
-1.2: If the user does not enter all information, system prompts the user to complete information
-
-**Comments**
-
-use a toast to tell the user about all these exceptions.
-
-1.1: System continues to check if the username exists until the user enters a username that does not exist
-
-2.2: A toast to show that the user successfully creates a new acount
 
 **Test:**
 
