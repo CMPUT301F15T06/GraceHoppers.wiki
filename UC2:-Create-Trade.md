@@ -9,7 +9,7 @@ createTrade
 the borrower
 
 **Goal:**
-enable the borrower to send trade request to his friend's   
+enable the borrower to send trade requests to his friends  
 
 **Trigger:**
 selecting the Trade option on his friend's (inventory or profile)?
