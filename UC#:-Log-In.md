@@ -18,9 +18,9 @@ the user opens the app
 the user already has an account and remembers his username
 
 **Postcondition:** 
-On success the user should be logged in at the start page
+On success the user should be logged in be directed to the start page
 
-**Notes:**
+**Notes:** 
 -OS9
 
 **Basic Flow:**
@@ -31,13 +31,12 @@ On success the user should be logged in at the start page
 4. System displays start page with the user logged in   
 
 **Exceptions:**   
-3.0 Username does not exist   
--3.1: System notifies the user that searched username does not exist   
--3.2: Go back to step 2   
-4.0 User does not have connection to the server  
--4.1: System notifies owner of login error due to connection   
--4.2: System continues to step 4   
-
+3.0 User does not have connection to the server  
+-3.1: System notifies owner of login error due to connection   
+-3.2: System continues to step 4   
+4.0 Username does not exist   
+-4.1: System notifies the user that searched username does not exist   
+-4.2: Go back to step 2  
 
 **Test:**
 
