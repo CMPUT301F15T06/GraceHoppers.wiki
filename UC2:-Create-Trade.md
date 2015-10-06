@@ -50,7 +50,7 @@ BS13
 
 **Basic Flow:**
 
-1. The borrower views his friend's item inventory and press the "create a trade" button under his friend's item inventory
+1. The borrower views his friend's item inventory and presses the "create a trade" button under his friend's item inventory
 
 2. System checks whether the owner is borrower's friend
    2-1: if the owner is not borrower's friend, show a toast "can not create a trade with stranger"
