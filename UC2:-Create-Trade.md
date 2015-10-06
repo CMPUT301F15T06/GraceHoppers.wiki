@@ -60,6 +60,7 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 2. The owner will be notified by red color of his "trade list" button which prompts him to read request in his trade list.
 
 **Notes:**
+
 BS6
 BS9
 BS10
