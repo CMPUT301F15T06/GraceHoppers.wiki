@@ -70,16 +70,47 @@ BS13
 
 1. The borrower views his friend's item inventory and press the "create a trade" button under his friend's item inventory
 
-2. 
+2. System checks whether the owner is borrower's friend
+   2-1: if the owner is not borrower's friend, show a toast "can not create a trade with stranger"
+   2-2: if the owner is borrower's friend, system opens an EditText 
+
+3. The EditText prompts the borrower to enter information about 
+   a:the items he wants to borrow   (necessary)
+   b:the items he use as collateral (optional)
+   b:expense information            (necessary)
+   c:other notes                    (optional)
+
+4. The borrower presses the "Send" button under the EditText
+
+5. System saves data of trade request into file 
+
+6. System checks connectivity and pushes the request into application
+
+7. 
+
 
 **Exceptions:**
 
-1.1: The item inventory belongs to the person that is not the borrower's friend.
+1: The owner of item inventory do not contain any item
 
-1.2: The owner of item inventory do not contain any item
+2.1: The item inventory belongs to the person that is not the borrower's friend.
+
+3. The borrower does not enter necessary information 
+
+5. File already exists
+
+6. Connection error
 
 **Comments: **
 
-1.1: If the owner is not borrower's friend, the borrower can not trade with the owner
+1: If the owner does not have any publicly shared item in his item inventory, then there is no "create a trade" button under owner's item inventory, thus the borrower can not trade with the owner.
 
-1.2: If the owner does not have any publicly shared item in his item inventory, the borrower can not trade with the owner.
+2.1: If the owner is not borrower's friend, the borrower can not trade with the owner
+
+3. System continues to check whether the borrower has completed necessary information 
+
+5. Overwrite the file if it already exists
+
+6. System notifies the borrower about connectivity error and save data in EditText for later use.
+   6.1 Once the borrower gets connectivity, return to step 4
+ 
