@@ -61,13 +61,14 @@ US2
   
 5.2 System continues to check whether the user fills all information until all information are completed
 
-
-
+8. System notifies the borrower about connectivity error 
+   6.1 Once the borrower gets connectivity, return to step 4 
 
 **Comment:**
 
 2. System creates a toast to show "Only the owner of this profile can do modification"
+
+8. System creates a toast to show "Connectivity error, try later"
  
 **Test:**
-
 
