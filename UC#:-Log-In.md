@@ -15,7 +15,7 @@ enable users to log in at the start page
 the user opens the app 
 
 **Precondition:**
-the user already has an account and remembers his username
+the user already has an account and remembers his username   
 
 **Postcondition:** 
 On success the user should be logged in be directed to the start page
@@ -31,7 +31,7 @@ On success the user should be logged in be directed to the start page
 4. System displays start page with the user logged in   
 
 **Exceptions:**   
-3.0 User does not have connection to the server  
+3.0 User does not have connection to the server and had used this username on current device in the past   
 -3.1: System notifies owner of login error due to connection   
 -3.2: System continues to step 4   
 4.0 Username does not exist   
