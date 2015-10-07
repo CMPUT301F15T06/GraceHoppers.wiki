@@ -104,11 +104,15 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
         assertfalse(testc==testb);
 
     }
-public void testcheckConnectivity(){
-MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
-try{mockNetWorkManager.connect();
-}
-catch(NetWorkNotAvailableException x){
+
+
+         public void testcheckConnectivity(){
+          DataModel dataModel =new DataModel();
+          Account testx = new Account();
+          MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+          try{mockNetWorkManager.connect();
+       }
+       catch(NetWorkNotAvailableException x){
             Context context = getApplicationContext();
             CharSequence text = "Network error, Information stored";
             int duration = Toast.LENGTH_SHORT;
@@ -116,8 +120,12 @@ catch(NetWorkNotAvailableException x){
             Toast toast = Toast.makeText(context, text, duration);
             toast.show();
             
+           Account.setUsername(edittext);
+           Account.setEmail(edittext);
+           Account.setCity(edittext);
 
-}
+
+           }
 
 }
 
