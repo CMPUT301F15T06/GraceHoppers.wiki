@@ -17,7 +17,7 @@ _**Basic Flow**_:
 6. System directs owner to inventory page      
 _**Exception**_:   
 1.0 Item does not exist   
--1.1: A toast(or pop-up screen?) is popped and asks owner to add a new item    
+-1.1: System notifies owner to add a new item    
 -1.2: If added, owner continues to step 2    
 2.0 Owner does not have connection to the server    
 -2.1 System requests item data from local server instead   
