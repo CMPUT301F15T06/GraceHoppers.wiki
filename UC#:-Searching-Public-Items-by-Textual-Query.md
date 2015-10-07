@@ -72,6 +72,6 @@ On success, a user can browse items listed under the query they searched to pote
 
 **Extends:**
 
-UC#: Browsing Public Items
+UC6: Browsing Public Items, (depending) UC6a: Searching Public Items by Category
 
 **Tests:**
