@@ -20,10 +20,10 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 -BS6  
 -BS12  
 
-**Precondition:** 
-1. The borrower has at least one friend. 
-2. The owner (the person that the borrower wishes to create a trade with) must be a friend of the borrower.   
-3. The owner's item inventory must contain at least one item.   
+**Precondition:**    
+1. The borrower has at least one friend.   
+2. The owner (the person that the borrower wishes to create a trade with) must be a friend of the borrower.     
+3. The owner's item inventory must contain at least one item.     
 
 **Postcondition:**    
 1. The borrower can find this new trade request in his trade list.    
