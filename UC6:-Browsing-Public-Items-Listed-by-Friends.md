@@ -131,6 +131,15 @@ dataModel.save(testAccountc.items()); //storing the list inside the Account clas
 
 //test retrieval of publicly listed items - should not return private items from testAccountc
 
+Account publicList = new Account();
+
+publicList.items() = dataModel.loadPublic();
+
+assertTrue(publicList.items().get(0) == testAccounta.items().get(0));
+
+assertTrue(publicList.items().get(1) == testAccountb.items().get(0));
+
+
 
 
 
