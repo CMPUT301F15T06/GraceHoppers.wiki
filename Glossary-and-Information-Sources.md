@@ -1,6 +1,7 @@
-Definitions: 
-**author**:the composer/writer of the literary work in question
-(http://dictionary.reference.com/browse/author)
+Definitions:   
+ 
+**author**:the composer/writer of the literary work in question  
+(http://dictionary.reference.com/browse/author)  
 **paperback**: a book bound in a flexible paper cover, often a lower-priced edition of a hardcover book (http://dictionary.reference.com/browse/paperback)     
 **hardcover**: a book bound in cloth, leather, or the like, over stiff material (http://dictionary.reference.com/browse/hardcover?s=t)     
 **User**: a person who uses this app   
