@@ -28,9 +28,6 @@ On success, a user can browse all publicly posted items to potentially trade wit
 
 **BS3:** I want to search the inventories of my friends.
 
-**BS4:** I want to search/browse the inventories of my friends by category.
-
-**BS5:** I want to search/browse the inventories of my friends by textual query..
 
 **Basic Flow:**
 1. User taps a tab on the screen to initiate viewing of the publicly listed items
