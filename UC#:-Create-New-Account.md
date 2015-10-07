@@ -26,7 +26,8 @@ On success the user should have an account with a unique username and email addr
 
 **Notes:** 
 -OS9  
--OS12
+-OS12  
+-BS1  
 
 **Basic Flow:**
 
