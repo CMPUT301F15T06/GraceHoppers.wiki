@@ -43,17 +43,24 @@ US2
 
 **Exceptions:**
 
-1.0 If the user is not the owner of this profile
+1.0 If the user is not the owner of this profile 
+
    -1.1: System notifies user that he cannot edit this profile
+
    -1.2: Continue to step 5 
 
 3.0 If the user does not fill all information, system creates a toast to remind the user to finish editing 
+
    -3.1: System continues to check whether the user fills all information
+
    -3.2: If completed, continue to 5
 
 4.0 User does not have connection to the server
+
   -4.1: System notifies user that the profile will be updated when server connection is restored
+
   -4.2: System stores the modified profile on the local system
+
   -4.3: Continue to step 5
 
 **Comment:**
