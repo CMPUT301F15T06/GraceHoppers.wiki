@@ -125,7 +125,7 @@ testAccountc.setCity("Whoville");
 
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 0, private, 0); //assume adds to a list created in testAccount class
 
-dataModel.save(testAccountc.items()); //storing the list inside the Account class
+dataModel.save(testAccountc.items); //storing the list inside the Account class
 
 
 
@@ -133,15 +133,23 @@ dataModel.save(testAccountc.items()); //storing the list inside the Account clas
 
 Account publicList = new Account();
 
-publicList.items() = dataModel.loadPublic();
+publicList.items = dataModel.loadPublic();
 
-assertTrue(publicList.items().get(0) == testAccounta.items().get(0));
+//check contents of public list
 
-assertTrue(publicList.items().get(1) == testAccountb.items().get(0));
+assertTrue(publicList.items.get(0) == testAccounta.items.get(0));
 
+assertTrue(publicList.items.get(1) == testAccountb.items.get(0));
 
+//assert that the privately listed item is not listed
 
+assertTrue(publicList.items.size() == 2);
 
+Account privateList = new Account();
+
+privateList.items = dataModel.loadPrivate();
+
+asserTrue(privateList.items.get(0) == testAccountc.items.get(0));
 
 }
 
