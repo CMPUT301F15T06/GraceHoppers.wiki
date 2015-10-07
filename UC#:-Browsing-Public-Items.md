@@ -15,7 +15,9 @@ User taps a tab to view public items
 
 **Precondition:**
 User must be logged in to browse
+
 User must have connection to the server
+
 User wants to browse from newest to oldest without particularity over category/textual query
 
 **Postcondition:**
