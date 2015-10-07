@@ -73,11 +73,13 @@ On success, a user can browse all publicly posted items from their friends to po
 
 1. Test if we can see the public items listed by friends, all in one place
 
+1.1 We do this by checking that the server is returning the proper list of public items back to the user
+
+1.2 Make sure the items are returning from newest to oldest
+
 2. Check connection to server
 
 3. Assert and display the proper screen output for if user has/has no friends or no publicly listed items
-
-4. Assert bottom thing what?
 
 ```
 
@@ -97,7 +99,7 @@ testAccounta.setCity("Edmonton");
 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 0, public, 0); //assume adds to a list created in testAccount class
 
-dataModel.saveInFile(testAccountb.items()); //storing the list inside the Account class
+dataModel.save(testAccountb.items()); //storing the list inside the Account class
 
 
 Account testAccountb = new Account();
@@ -110,7 +112,25 @@ testAccountb.setCity("Edmonton");
 
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 0, public, 0); //assume adds to a list created in testAccount class
 
-dataModel.saveInFile(testAccountb.items()); //storing the list inside the Account class
+dataModel.save(testAccountb.items()); //storing the list inside the Account class
+
+
+Account testAccountc = new Account();
+
+testAccountc.setUsername("someone");
+
+testAccountc.setEmail("someone@ualberta.ca");
+
+testAccountc.setCity("Whoville");
+
+testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 0, private, 0); //assume adds to a list created in testAccount class
+
+dataModel.save(testAccountc.items()); //storing the list inside the Account class
+
+
+
+//test retrieval of publicly listed items - should not return private items from testAccountc
+
 
 
 
