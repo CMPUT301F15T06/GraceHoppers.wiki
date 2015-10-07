@@ -57,15 +57,15 @@ On success, a user can browse items listed under the specific category picked to
 
 **Exceptions:**
 
-3. No connection to the server upon category selection
+3.0 No connection to the server upon category selection
 
 -A popup will appear to inform the user that internet access is required to search the server and to try again when connectivity is restored
 
-4. No items listed in that category
+4.0 No items listed in that category
 
 -If no items currently up for trade in chosen category, in list area have a mock listing asking the user if they would like to put an item up for trade
 
-6. List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
+6.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
 -Display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
 
