@@ -45,9 +45,13 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 3. System opens an EditText for editing trade request
 
 3. The EditText prompts the borrower to enter information about 
+
    a:the items he wants to borrow   (necessary)
+
    b:the items he use as collateral (optional)
+
    b:expense information            (necessary)
+
    c:other notes                    (optional)
 
 4. The borrower presses the "Send" button under the EditText
