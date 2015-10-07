@@ -58,6 +58,7 @@ On success the user should have an account with a unique username and email addr
 3. The account will not accept blank fields
 4. Check for connection to the server
 
+```
 import android.test.ActivityInstrumentationTestCase2;
 
 public class CreateAccountTest extends ActivityInstrumentationTestCase2{
@@ -101,3 +102,4 @@ assertfalse(testc==testb);
 
 }
 }
+```
