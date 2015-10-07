@@ -1,6 +1,6 @@
 **Use Case:**
 
-Users can search the publicly listed items by one of ten categories at a time
+Users can search friends' publicly listed items by one of ten categories at a time
 
 **Use Case Name:**
 
@@ -12,15 +12,17 @@ User
 
 **Goal:**
 
-User can browse public items by a category to find something he/she wants to trade for
+User can browse friends' public items by a category to find something he/she wants to trade for
 
 **Trigger:**
 
-User taps a drop-down list of the 10 categories located on the browse public listings screen
+User picks from a list of the 10 categories
 
 **Precondition:**
 
 User must be logged in to browse
+
+User must have at least one friend
 
 User must have connection to the server
 
@@ -28,7 +30,7 @@ User wants to browse a particular category
 
 **Postcondition:**
 
-On success, a user can browse items listed under the specific category picked to potentially trade with
+On success, a user can browse friends' items listed under the specific category picked to potentially trade with
 
 **Notes:**
 
@@ -51,19 +53,23 @@ On success, a user can browse items listed under the specific category picked to
 
 5. The screen changes to a scrollable list of the chosen category's items listed by their owners
 
-6. The user can browse the category items as they appear (listed newest at the top of the screen and oldest at the bottom)
+6. The user can browse friends' category items as they appear (listed newest at the top of the screen and oldest at the bottom)
 
 7. As the user scrolls, the list will update with more items as the server returns more when the user nears the end of the scrollable list
 
 **Exceptions:**
 
+1.0 User has no friends
+
+-A mock item will appear in the list of items to tell the user that they have no friends yet and to add someone to view potential trades
+
 3.0 No connection to the server upon category selection
 
 -A popup will appear to inform the user that internet access is required to search the server and to try again when connectivity is restored
 
-4.0 No items listed in that category
+4.0 Friends have no items listed in that category
 
--If no items currently up for trade in chosen category, in list area have a mock listing asking the user if they would like to put an item up for trade
+-If no public items currently up for trade in chosen category by friends, in list area have a mock listing asking the user if they would like to put an item up for trade
 
 6.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
@@ -71,6 +77,6 @@ On success, a user can browse items listed under the specific category picked to
 
 **Extends:**
 
-UC#: Browsing Public Items
+UC6: Browsing Public Items Listed By Friends
 
 **Tests:**
