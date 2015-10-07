@@ -16,7 +16,7 @@ Definitions:
 **sysadmin**: a management _user_ for the application   
 **local system**: local resources that exist on the user's device   
 **trade**: the exchange of one item for another   
-
+**browse**: look through items that met the user's specifications   
 Paperbackswap: http://www.paperbackswap.com/index.php     
 -Book-swapping website     
 -members pay for shipping of the book they mail out     
