@@ -71,11 +71,9 @@ On success, a user can browse all publicly posted items from their friends to po
 
 **Test:**
 
-1. Test if we can see the public items listed by friends, all in one place
+1. Test if public list returns only the items listed public
 
-1.1 We do this by checking that the server is returning the proper list of public items back to the user
-
-1.2 Make sure the items are returning from newest to oldest
+1.1 Check the order of the publicly returned items
 
 2. Check connection to server
 
@@ -129,28 +127,40 @@ dataModel.save(testAccountc.items); //storing the list inside the Account class
 
 
 
+
+
 //test retrieval of publicly listed items - should not return private items from testAccountc
 
-Account publicList = new Account();
+Account publicFriendList = new Account();
 
-publicList.items = dataModel.loadPublic();
+//make friends with testAccounta,b,c
 
-//check contents of public list
+publicFriendList.addFriend(testAccounta);
 
-assertTrue(publicList.items.get(0) == testAccounta.items.get(0));
+publicFriendList.addFriend(testAccountb);
 
-assertTrue(publicList.items.get(1) == testAccountb.items.get(0));
+publicFriendList.addFriend(testAccountc);
+
+publicFriendList.items = dataModel.loadPublicFriend();
+
+//check contents of public list, assert it is in the proper order
+
+assertTrue(publicFriendList.items.get(0) == testAccounta.items.get(0));
+
+assertTrue(publicFriendList.items.get(1) == testAccountb.items.get(0));
 
 //assert that the privately listed item is not listed
 
-assertTrue(publicList.items.size() == 2);
+assertTrue(publicFriendList.items.size() == 2);
 
 Account privateList = new Account();
 
 privateList.items = dataModel.loadPrivate();
 
-asserTrue(privateList.items.get(0) == testAccountc.items.get(0));
+assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
 
 }
+
+public void testNoFriends
 
 ```
