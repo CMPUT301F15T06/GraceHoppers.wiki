@@ -79,9 +79,11 @@ On success, a user can browse all publicly posted items from their friends to po
 
 4. Assert bottom thing what?
 
-    public void testBrowsePublic(){
+```
 
-    DataModel datamodel = new DataModel(); //for saving/loading/etc
+public void testBrowsePublic(){
+
+DataModel datamodel = new DataModel(); //for saving/loading/etc
 
 //create two accounts to create items with
 
@@ -112,5 +114,6 @@ dataModel.saveInFile(testAccountb.items()); //storing the list inside the Accoun
 
 
 
-
 }
+
+```
