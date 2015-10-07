@@ -28,7 +28,7 @@ User wants to see the history of themselves
 
 **Postcondition:**
 
-On success, a user will be able to browse their personal trading history
+On success, a user will be able to browse their personal trading history, which includes trades that have been completed and trades that have been cancelled
 
 **Notes:**
 
