@@ -25,7 +25,8 @@ the username and email that the user wants to use does not exist in the system
 On success the user should have an account with a unique username and email address  
 
 **Notes:** 
--OS9
+-OS9  
+-OS12
 
 **Basic Flow:**
 
