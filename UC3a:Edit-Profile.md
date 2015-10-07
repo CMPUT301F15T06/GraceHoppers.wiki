@@ -9,7 +9,7 @@ all users having an account
 
 **Goal:**
 
-Enable users to edit his profile( which contains information about email address and city).
+Enable users to edit his profile(must contain information about email address and city).
 
 **Trigger:** 
 
@@ -17,15 +17,13 @@ The user presses the "Edit" button when viewing his personal information profile
 
 **Precondition:** 
 
-1. The user already has an account 
+1. The user has been logged in
 
-2. The user has been logged in
-
-3. The profile contains users's contact information and city is automatically created while creating a new account.
+2. The profile contains users's contact information and city is automatically created while creating a new account.
 
 **Postcondition:**  
 
-On success the user can check his modified profile and data in file are also updated.  
+On success the user can check his modified profile.  
 
 **Notes:** 
 
@@ -37,9 +35,7 @@ US2
 
 2. System checks if the user is the owner of this profile
 
-3. System allows the user to edit the profile(which is an EditText)
-
-   3.1 EditText contains email address and city (which can not be empty)
+3. System allows the user to edit the profile  
 
 4. The user finishes editing the profile and presses the "Update" button
 
@@ -53,7 +49,8 @@ US2
 
 **Exceptions:**
 
-1. If the profile does not exist, then create a new file to record data for profile
+1. If the profile does not exist, then create a new file to record data for profile  
+***if the profile doesn't exist, where is the edit button???
 
 2. If the user is not the owner of this profile, then he fails to edit profile
 
