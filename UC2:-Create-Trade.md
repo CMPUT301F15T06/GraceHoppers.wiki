@@ -34,17 +34,15 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 
 3. The owner can see the this new trade request in his trade list.
 
-2. The owner will be notified by red color of his "trade list" button which prompts him to read request in his trade list.
+2. The owner will be notified of this trade request   
 
 **Basic Flow:**
 
 1. The borrower views his friend's item inventory and presses the "create a trade" button under his friend's item inventory
 
-2. System checks whether the owner is borrower's friend
-  
-3. System opens an EditText for editing trade request
+2. System checks whether the owner is the borrower's friend  
 
-3. The EditText prompts the borrower to enter information about 
+3. The borrower enter information about 
 
    a:the items he wants to borrow   (necessary)
 
@@ -54,35 +52,29 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 
    c:other notes                    (optional)
 
-4. The borrower presses the "Send" button under the EditText
+   and press save upon completion  
 
-5. System saves data of trade request into file 
+4. System stores data of trade request into file (server??)   
 
-6. System checks connectivity 
+5. System adds new trade request into borrower's and owner's trade list
 
-7. System adds new trade request into borrower's and owner's trade list
-
-8. System notifies owner there is new trade request by changing the color of "trade list" button 
+8. System notifies owner there is new trade request   
 
 **Exceptions:**
 
-2. The item inventory belongs to the person that is not the borrower's friend.
+2.0 The item inventory belongs to the person that is not the borrower's friend.
 
-   - Toast to show the borrower can not trade with the owner
+   -2.1: System notifies the borrower that he cannot trade with the owner  
 
-3. The borrower does not enter necessary information 
+3.0 Text missing in one or more of necessary fields   
    
-   - System continues to check whether the borrower has completed necessary information 
+   -3.1: System notifies the borrower to complete necessary information  
+-3.2: if completed, continue to step 4  
 
-5. File already exists
 
-   - Overwrite the file if it already exists
-
-6. Connection error
-  
-   - System notifies the borrower about connectivity error and save data in EditText for later use.
-   6.1 Once the borrower gets connectivity, return to step 4
-
+4.0 Borrower does not have connection to the server   
+-4.1: System notifies borrower that the request will send when server connection is restored   
+-4.2: System stores the request on the local system  
 **Comments:**
 
 
