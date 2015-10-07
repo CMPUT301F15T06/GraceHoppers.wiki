@@ -63,43 +63,63 @@ import android.test.ActivityInstrumentationTestCase2;
 
 public class CreateAccountTest extends ActivityInstrumentationTestCase2{
 
-@Override
-public CreateAccountTest(){
-super(CreateAccount.class);
+    @Override
+    public CreateAccountTest(){
+        super(CreateAccount.class);
+    }
+
+    public void testSaveAccount(){
+        DataModel dataModel =new DataModel();
+        Account testa = new Account();
+        testa.setUsername("cmput301");
+        testa.setEmail("cmput301@ualberta.ca");
+        testa.setCity("Edmonton");
+
+        dataModel.add(testa);
+        dataModel.save();
+
+        asserttrue(dataModel.load() == testa);
+
+        Account testb = new Account();
+        testb.setUsername("cmput301");
+        testb.setEmail("cmput301@ualberta.ca");
+        testb.setCity("Edmonton");
+        dataModel.add(testb);
+
+        try {dataModel.save(testb);
+        } catch (AlreadyExistsException e){
+
+            Context context = getApplicationContext();
+            CharSequence text = "Username or email already exists";
+            int duration = Toast.LENGTH_SHORT;
+
+            Toast toast = Toast.makeText(context, text, duration);
+            toast.show();
+
+        }
+
+        Account testc = new Account();
+        testc = loadFromFile();
+
+        assertfalse(testc==testb);
+
+    }
+public void testcheckConnectivity(){
+MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+try{mockNetWorkManager.connect();
+}
+catch(NetWorkNotAvailableException x){
+            Context context = getApplicationContext();
+            CharSequence text = "Network error, Information stored";
+            int duration = Toast.LENGTH_SHORT;
+
+            Toast toast = Toast.makeText(context, text, duration);
+            toast.show();
+            
+
 }
 
-public void testSaveAccount(){
-Account testa = new Account();
-testa.setUsername("cmput301");
-testa.setEmail("cmput301@ualberta.ca");
-testa.setCity("Edmonton");
-
-saveInFile(testa);
-
-asserttrue(loadfromFile()==testa);
-
-Account testb = new Account();
-testb.setUsername("cmput301");
-testb.setEmail("cmput301@ualberta.ca");
-testb.setCity("Edmonton");
-
-try {saveInFile(testb);
-} catch (AlreadyExistsException e){
-
-Context context = getApplicationContext();
-CharSequence text = "Username or email already exists";
-int duration = Toast.LENGTH_SHORT;
-
-Toast toast = Toast.makeText(context, text, duration);
-toast.show();
-
 }
 
-Account testc = new Account();
-testc = loadFromFile();
-
-assertfalse(testc==testb);
-
-}
 }
 ```
