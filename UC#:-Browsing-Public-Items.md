@@ -7,7 +7,7 @@ browsePublic
 **Primary Actor:**
 User
 
-**Goal: **
+**Goal:**
 User can browse public items to find something he/she wants to trade for
 
 **Trigger:**
@@ -22,9 +22,12 @@ User wants to browse from newest to oldest without particularity over category/t
 On success, a user can browse all publicly posted items to potentially trade with
 
 **Notes:**
-**OS14:** any of my publicly shared items will be browseable / searchable by my friends
+**OS14:** Any of my publicly shared items will be browseable / searchable by my friends
+
 **BS3:** I want to search the inventories of my friends.
+
 **BS4:** I want to search/browse the inventories of my friends by category.
+
 **BS5:** I want to search/browse the inventories of my friends by textual query..
 
 **Basic Flow:**
