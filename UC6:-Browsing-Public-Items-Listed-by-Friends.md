@@ -95,7 +95,7 @@ testAccounta.setCity("Edmonton");
 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 0, public, 0); //assume adds to a list created in testAccount class
 
-dataModel.saveInFile(testAccountb);
+dataModel.saveInFile(testAccountb.items()); //storing the list inside the Account class
 
 
 Account testAccountb = new Account();
@@ -108,6 +108,6 @@ testAccountb.setCity("Edmonton");
 
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 0, public, 0); //assume adds to a list created in testAccount class
 
-dataModel.saveInFile(testAccountb);
+dataModel.saveInFile(testAccountb.items()); //storing the list inside the Account class
 
 }
