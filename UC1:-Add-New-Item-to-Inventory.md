@@ -13,7 +13,8 @@
 -OS24  
  
 _**Basic Flow:**_     
-       1. Owner click on Add Item button    
+       1. Owner click on Add Item button    (//hope you don't mind me adding a comment here-  
+        I remember the prof said that we should try to leave "button" and such stuff out of the flow)
        2. System prompts the owner for name, author, quantity, quality, category, share preferences, and comments of the item     
        3. Owner Add the item    
        4. System stores the item on the server  
