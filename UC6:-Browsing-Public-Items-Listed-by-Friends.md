@@ -81,6 +81,8 @@ On success, a user can browse all publicly posted items from their friends to po
 
 public void testBrowsePublic(){
 
+DataModel datamodel = new DataModel(); //for saving/loading/etc
+
 //create two accounts to create items with
 
 Account testAccounta = new Account(); 
@@ -91,7 +93,10 @@ testAccounta.setEmail("shadownater@hotmail.com");
 
 testAccounta.setCity("Edmonton");
 
-testAccountb.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 0, public, 0);
+testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 0, public, 0); //assume adds to a list created in testAccount class
+
+dataModel.saveInFile(testAccountb);
+
 
 Account testAccountb = new Account();
 
@@ -101,6 +106,8 @@ testAccountb.setEmail("jlovas@ualberta.ca");
 
 testAccountb.setCity("Edmonton");
 
-testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 0, public, 0)
+testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 0, public, 0); //assume adds to a list created in testAccount class
+
+dataModel.saveInFile(testAccountb);
 
 }
