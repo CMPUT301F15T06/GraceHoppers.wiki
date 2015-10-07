@@ -9,9 +9,11 @@ createTrade
 the borrower
 
 **Goal:**
+
 enable the borrower to send trade request to owner's trade list and also save it into borrower's own trade list.
 
 **Trigger:**
+
 The borrower views his friend's item inventory and press the "create a trade" button under his friend's item inventory  
 
 **Notes:**   
