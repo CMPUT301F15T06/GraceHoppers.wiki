@@ -72,3 +72,5 @@ On success, a user can browse items listed under the specific category picked to
 **Extends:**
 
 UC#: Browsing Public Items
+
+**Tests:**
