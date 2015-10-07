@@ -51,7 +51,55 @@ On success the user should have an account with a unique username and email addr
 
 **Test:**
 
-1. whether the file is successfully created
+1. whether the file is successfully created and saved
+2. That you cannot create an account with an already-existing email or username
+3. The account will not accept blank fields
+4. Check for connection to the server
 
 
+    import android.test.ActivityInstrumentationTestCase2;
+
+public class CreateAccountTest extends ActivityInstrumentationTestCase2{
+
+@Override
+public CreateAccountTest(){
+super(CreateAccount.class);
+}
+
+public void testSaveAccount(){
+Account testa = new Account();
+testa.setUsername("cmput301");
+testa.setEmail("cmput301@ualberta.ca");
+testa.setCity("Edmonton");
+
+saveInFile(testa);
+
+asserttrue(loadfromFile()==testa);
+
+Account testb = new Account();
+testb.setUsername("cmput301");
+testb.setEmail("cmput301@ualberta.ca");
+testb.setCity("Edmonton");
+
+try {saveInFile(testb);
+} catch (AlreadyExistsException e){
+
+Context context = getApplicationContext();
+CharSequence text = "Username or email already exists";
+int duration = Toast.LENGTH_SHORT;
+
+Toast toast = Toast.makeText(context, text, duration);
+toast.show();
+
+}
+
+Account testc = new Account();
+testc = loadFromFile();
+
+assertfalse(testc==testb);
+
+}
+
+
+}
 
