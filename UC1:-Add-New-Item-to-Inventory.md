@@ -19,9 +19,9 @@ _**Basic Flow:**_
        4. System stores the item on the server  
        5. System directs owner to inventory page     
 _**Exceptions:**_    
-3.0: Text missing in one or more text field of name,author, quantity, quality, share preferences, and comments
-or category not selected
-    -3.1: System notifies the owner to fill out missing text fields or to choose a category 
+3.0: Text missing in one or more text field of name,author, quantity, quality and comments;
+or category not selected  
+    -3.1: System notifies the owner to fill out missing text fields or to choose a category   
     -3.2: If filled, owner continues to step 4   
 4.0: Owner does not have connection to the server   
     -4.1: System notifies owner that the item will be added when server connection is restored     
