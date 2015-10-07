@@ -27,5 +27,8 @@ or category not selected
     -4.1: System notifies owner that the item will be added when server connection is restored     
     -4.2: System stores the item on the local system   
     -4.3: System continues to step 5    
+5.0: Quantity provided is not a valid integer  
+    -5.1:System notifies owner to enter a valid integer  
+
 
 _**Test:**_
