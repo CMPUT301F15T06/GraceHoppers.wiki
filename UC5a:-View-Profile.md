@@ -14,7 +14,6 @@
 
 **Notes**:  
 -OS13  
--OS3
 
 _**Basic Flow**_:  
 1.Owner opens the search profile option  
