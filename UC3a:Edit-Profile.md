@@ -17,9 +17,8 @@ The user presses the "Edit" button when viewing his personal information profile
 
 **Precondition:** 
 
-1. The user has been logged in
-
-2. The profile containing users' contact information and city is automatically created while the user creates a new account.
+1. The user has been logged in  
+2. The profile containing users' contact information and city is automatically created while the user creates a new account.  
 
 **Postcondition:**  
 
@@ -29,39 +28,24 @@ On success the user can check his modified profile.
 
 US2
 
-**Basic Flow:**
-
-1. The user presses the "Edit" button under his information profile
-
-2. System prompts the user to edit the profile  
-
-3. The user finishes editing the profile and presses the "Update" option
-
-4. System stores user information onto server  
-
+**Basic Flow:**  
+1. The user presses the "Edit" button under his information profile  
+2. System prompts the user to edit the profile     
+3. The user finishes editing the profile and presses the "Update" option   
+4. System stores user information onto server     
 5. System directs user to profile
 
-**Exceptions:**
-
-1.0 If the user is not the owner of this profile 
-
-   -1.1: System notifies user that he cannot edit this profile
-
-   -1.2: Continue to step 5 
-
-3.0 If the user does not fill all information, system creates a toast to remind the user to finish editing 
-
-   -3.1: System continues to check whether the user fills all information
-
-   -3.2: If completed, continue to 5
-
-4.0 User does not have connection to the server
-
-  -4.1: System notifies user that the profile will be updated when server connection is restored
-
-  -4.2: System stores the modified profile on the local system
-
-  -4.3: Continue to step 5
+**Exceptions:**  
+1.0 If the user is not the owner of this profile      
+   -1.1: System notifies user that he cannot edit this profile   
+   -1.2: Continue to step 5    
+3.0 If the user does not fill all information, system creates a toast to remind the user to finish editing    
+   -3.1: System continues to check whether the user fills all information  
+   -3.2: If completed, continue to 5  
+4.0 User does not have connection to the server   
+  -4.1: System notifies user that the profile will be updated when server connection is restored  
+  -4.2: System stores the modified profile on the local system  
+  -4.3: Continue to step 5  
 
 **Comment:**
 
