@@ -19,7 +19,7 @@ The user presses the "Edit" button when viewing his personal information profile
 
 1. The user has been logged in
 
-2. The profile containing users's contact information and city is automatically created while the user creates a new account.
+2. The profile containing users' contact information and city is automatically created while the user creates a new account.
 
 **Postcondition:**  
 
@@ -45,16 +45,16 @@ US2
 
 1.0 If the user is not the owner of this profile
    -1.1: System notifies user that he cannot edit this profile
-   -1.2: Continues to step 5 
+   -1.2: Continue to step 5 
 
 3.0 If the user does not fill all information, system creates a toast to remind the user to finish editing 
    -3.1: System continues to check whether the user fills all information
-   -3.2: If completed, continues to 6
+   -3.2: If completed, continue to 5
 
-5.0 System notifies the borrower about connectivity error 
-   - 5.1: System notifies borrower that  
-
-   - Once the borrower gets connectivity, update to local system 
+4.0 User does not have connection to the server
+  -4.1: System notifies user that the profile will be updated when server connection is restored
+  -4.2: System stores the modified profile on the local system
+  -4.3: Continue to step 5
 
 **Comment:**
 
