@@ -57,11 +57,13 @@ US2
   
    -System continues to check whether the user fills all information until all information are completed
 
+   -if completed, continue to 6
+
 7. System notifies the borrower about connectivity error 
 
-   - System creates a toast to show "Connectivity error, try later"
+   - System notifies borrower that the request will send when server connection is restored
 
-   - Once the borrower gets connectivity, return to step 4 
+   - Once the borrower gets connectivity, update to local system 
 
 **Comment:**
 
