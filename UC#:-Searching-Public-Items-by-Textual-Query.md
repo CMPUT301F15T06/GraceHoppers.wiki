@@ -46,6 +46,8 @@ On success, a user can browse items listed under the query they searched to pote
 
 2. The user taps a search bar located on the publicly listed items screen to begin typing a query
 
+2.1. The user may be searching for a textual query after they have chosen a category (ie, they are searching within a category). This narrows the search within the category.
+
 3. The server is prompted to return a certain size of list of the specific textual query items for displaying to the user, found by matching either name or item description
 
 4. The screen changes to a scrollable list of the textual query items listed by their owners
