@@ -24,9 +24,9 @@ _**Basic Flow**_:
 5.System request item data from server   
 
 _**Exceptions**_:  
-2.0 Owner does not have connection to the server
--2.1 System requests item data from local server instead
--2.2 System continues to step 3   
+2.0 Owner does not have connection to the server  
+-2.1 System requests item data from local server instead  
+-2.2 System continues to step 3    
 4.0 Owner does not have an item in inventory  
 -4.1: System notifies owner to add a new item   
 -4.2: If added, owner continues to step 2   
