@@ -1,6 +1,6 @@
 **Use Case:**
 
-Users browse the items owners have put up for trade publicly
+Users browse the items friends have put up for trade publicly
 
 **Use Case Name:**
 
@@ -12,23 +12,25 @@ User
 
 **Goal:**
 
-User can browse public items to find something he/she wants to trade for
+User can browse public items listed by friends to find something he/she wants to trade for
 
 **Trigger:**
 
-User taps a tab to view public items
+User taps to view friends' public items
 
 **Precondition:**
 
 User must be logged in to browse
 
+User must have at least one friend
+
 User must have connection to the server
 
-User wants to browse from newest to oldest without particularity over category/textual query
+User wants to browse from newest to oldest without particularity over category/textual query of their friends' items
 
 **Postcondition:**
 
-On success, a user can browse all publicly posted items to potentially trade with
+On success, a user can browse all publicly posted items from their friends to potentially trade with
 
 **Notes:**
 
@@ -39,13 +41,13 @@ On success, a user can browse all publicly posted items to potentially trade wit
 
 **Basic Flow:**
 
-1.0 User taps a tab on the screen to initiate viewing of the publicly listed items
+1.0 User taps on the screen to initiate viewing of the friends' publicly listed items
 
-2.0 The server is prompted to return a certain size of list of publicly listed items for displaying to the user
+2.0 The server is prompted to return a certain size of list of friends' publicly listed items for displaying to the user
 
-3.0 The screen changes to a scrollable list of public items listed by their owners
+3.0 The screen changes to a scrollable list of friends' public items listed by the user's friends
 
-4.0 The user can browse public items as they appear (listed newest at the top of the screen and oldest at the bottom)
+4.0 The user can browse friends' public items as they appear (listed newest at the top of the screen and oldest at the bottom)
 
 5.0 As the user scrolls, the list will update with more items as the server returns more when the user nears the end of the scrollable list
 
@@ -55,7 +57,11 @@ On success, a user can browse all publicly posted items to potentially trade wit
 
 -A popup will appear to inform the user that internet access is required to search the server and to try again when connectivity is restored
 
-3.0 No publicly listed items
+2.2 User has no friends
+
+-A mock item will appear in the list of items to tell the user that they have no friends yet and to add someone to view potential trades
+
+3.0 Friends have no publicly listed items up for trade
 
 -If no items currently up for trade publicly, in list area have a mock listing asking the user if they would like to put an item up for trade
 
