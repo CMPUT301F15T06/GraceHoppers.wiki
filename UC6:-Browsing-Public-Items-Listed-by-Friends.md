@@ -70,3 +70,37 @@ On success, a user can browse all publicly posted items from their friends to po
 -Display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
 
 **Test:**
+
+1. Test if we can see the public items listed by friends, all in one place
+
+2. Check connection to server
+
+3. Assert and display the proper screen output for if user has/has no friends or no publicly listed items
+
+4. Assert bottom thing what?
+
+public void testBrowsePublic(){
+
+//create two accounts to create items with
+
+Account testAccounta = new Account(); 
+
+testAccounta.setUsername("shadownater");
+
+testAccounta.setEmail("shadownater@hotmail.com");
+
+testAccounta.setCity("Edmonton");
+
+testAccountb.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 0, public, 0);
+
+Account testAccountb = new Account();
+
+testAccountb.setUsername("jlovas");
+
+testAccountb.setEmail("jlovas@ualberta.ca");
+
+testAccountb.setCity("Edmonton");
+
+testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 0, public, 0)
+
+}
