@@ -16,7 +16,7 @@ User can browse a specific friends' public items by a category to find something
 
 **Trigger:**
 
-User picks from a list of the 10 categories when on a friends' inventory page
+User picks from a list of the 10 categories when on a friends' items page
 
 **Precondition:**
 
