@@ -20,17 +20,11 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 
 **Precondition:**
 
-1. The borrower have at least one friend.
+1. The borrower has at least one friend.
 
-2. The borrower can view his friend's item inventory while offline.
+2. The owner (the person that the borrower wishes to create a trade with) must be a friend of the borrower.
 
-3. The owner (the person that the borrower wishes to create a trade with) must be a friend of the borrower.
-
-4. The owner's item inventory must contain at least one item.
-
-5. If the borrower wishes to review this owner's item inventory while offline, he needs to view the owner's inventory before.
-
-6. If the borrower wishes to push application and expense information, he needs to get connectivity. 
+3. The owner's item inventory must contain at least one item.
 
 **Postcondition:** 
 
@@ -40,21 +34,13 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 
 2. The owner will be notified by red color of his "trade list" button which prompts him to read request in his trade list.
 
-**Notes:**
-
-BS6
-BS9
-BS10
-BS12
-BS13
-
 **Basic Flow:**
 
 1. The borrower views his friend's item inventory and presses the "create a trade" button under his friend's item inventory
 
 2. System checks whether the owner is borrower's friend
-   2-1: if the owner is not borrower's friend, show a toast "can not create a trade with stranger"
-   2-2: if the owner is borrower's friend, system opens an EditText 
+  
+3. System opens an EditText for editing trade request
 
 3. The EditText prompts the borrower to enter information about 
    a:the items he wants to borrow   (necessary)
@@ -68,32 +54,31 @@ BS13
 
 6. System checks connectivity 
 
-7. System add new trade request into borrower's and owner's trade list
+7. System adds new trade request into borrower's and owner's trade list
 
 8. System notifies owner there is new trade request by changing the color of "trade list" button 
 
 **Exceptions:**
 
-1. The owner of item inventory do not contain any item
-
 2. The item inventory belongs to the person that is not the borrower's friend.
 
+   - Toast to show the borrower can not trade with the owner
+
 3. The borrower does not enter necessary information 
+   
+   - System continues to check whether the borrower has completed necessary information 
 
 5. File already exists
 
+   - Overwrite the file if it already exists
+
 6. Connection error
+  
+   - System notifies the borrower about connectivity error and save data in EditText for later use.
+   6.1 Once the borrower gets connectivity, return to step 4
 
 **Comments:**
 
-1: If the owner does not have any publicly shared item in his item inventory, then there is no "create a trade" button under owner's item inventory, thus the borrower can not trade with the owner.
 
-2.1: If the owner is not borrower's friend, the borrower can not trade with the owner
-
-3: System continues to check whether the borrower has completed necessary information 
-
-5: Overwrite the file if it already exists
-
-6: System notifies the borrower about connectivity error and save data in EditText for later use.
-   6.1 Once the borrower gets connectivity, return to step 4
+**Test**
  
