@@ -33,35 +33,26 @@ US2
 
 1. The user presses the "Edit" button under his information profile
 
-2. System checks if the user is the owner of this profile
+2. System prompts the user to edit the profile  
 
-3. System allows the user to edit the profile  
+3. The user finishes editing the profile and presses the "Update" option
 
-4. The user finishes editing the profile and presses the "Update" button
+4. System stores user information onto server  
 
-5. System checks whether the user leaves empty information
-
-6. System overwrites the file that recording this user's profile (email,city)
-
-7. System checks connectivity
-
-8. System updates user's profile in app
+5. System directs user to profile
 
 **Exceptions:**
 
-2. If the user is not the owner of this profile, then he fails to edit profile
+1.0 If the user is not the owner of this profile
+   -1.1: System notifies user that he cannot edit this profile
+   -1.2: Continues to step 5 
 
-   -System creates a toast to show "Only the owner of this profile can do modification"
+3.0 If the user does not fill all information, system creates a toast to remind the user to finish editing 
+   -3.1: System continues to check whether the user fills all information
+   -3.2: If completed, continues to 6
 
-5. If the user does not fill all information, system creates a toast to remind the user to finish editing
-  
-   -System continues to check whether the user fills all information until all information are completed
-
-   -if completed, continue to 6
-
-7. System notifies the borrower about connectivity error 
-
-   - System notifies borrower that the request will send when server connection is restored
+5.0 System notifies the borrower about connectivity error 
+   - 5.1: System notifies borrower that  
 
    - Once the borrower gets connectivity, update to local system 
 
