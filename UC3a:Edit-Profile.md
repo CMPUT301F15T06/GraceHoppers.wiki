@@ -19,7 +19,7 @@ The user presses the "Edit" button when viewing his personal information profile
 
 1. The user has been logged in
 
-2. The profile contains users's contact information and city is automatically created while creating a new account.
+2. The profile containing users's contact information and city is automatically created while the user creates a new account.
 
 **Postcondition:**  
 
@@ -49,23 +49,20 @@ US2
 
 **Exceptions:**
 
-1. If the profile does not exist, then create a new file to record data for profile  
-***if the profile doesn't exist, where is the edit button???
-
 2. If the user is not the owner of this profile, then he fails to edit profile
 
-5.1 If the user does not fill all information, system creates a toast to remind the user to finish editing
+   -System creates a toast to show "Only the owner of this profile can do modification"
+
+5 If the user does not fill all information, system creates a toast to remind the user to finish editing
   
-5.2 System continues to check whether the user fills all information until all information are completed
+   -System continues to check whether the user fills all information until all information are completed
 
 8. System notifies the borrower about connectivity error 
+
+   - System creates a toast to show "Connectivity error, try later"
+
    6.1 Once the borrower gets connectivity, return to step 4 
 
 **Comment:**
 
-2. System creates a toast to show "Only the owner of this profile can do modification"
-
-8. System creates a toast to show "Connectivity error, try later"
- 
 **Test:**
-
