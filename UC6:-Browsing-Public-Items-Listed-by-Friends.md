@@ -80,6 +80,7 @@ On success, a user can browse all publicly posted items from their friends to po
 3. Assert and display the proper screen output for if user has/has no friends or no publicly listed items
 
 ```
+public BrowsePublic extends ActivityInstrumentationTestCase{
 
 public void testBrowsePublic(){
 
@@ -88,46 +89,26 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 //create two accounts to create items with
 
 Account testAccounta = new Account(); 
-
 testAccounta.setUsername("shadownater");
-
 testAccounta.setEmail("shadownater@hotmail.com");
-
 testAccounta.setCity("Edmonton");
-
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 0, public, 0); //assume adds to a list created in testAccount class
-
 dataModel.save(testAccountb.items()); //storing the list inside the Account class
 
-
 Account testAccountb = new Account();
-
 testAccountb.setUsername("jlovas");
-
 testAccountb.setEmail("jlovas@ualberta.ca");
-
 testAccountb.setCity("Edmonton");
-
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 0, public, 0); //assume adds to a list created in testAccount class
-
 dataModel.save(testAccountb.items()); //storing the list inside the Account class
 
 
 Account testAccountc = new Account();
-
 testAccountc.setUsername("someone");
-
 testAccountc.setEmail("someone@ualberta.ca");
-
 testAccountc.setCity("Whoville");
-
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 0, private, 0); //assume adds to a list created in testAccount class
-
 dataModel.save(testAccountc.items); //storing the list inside the Account class
-
-
-
-
 
 //test retrieval of publicly listed items - should not return private items from testAccountc
 
@@ -136,31 +117,23 @@ Account publicFriendList = new Account();
 //make friends with testAccounta,b,c
 
 publicFriendList.addFriend(testAccounta);
-
 publicFriendList.addFriend(testAccountb);
-
 publicFriendList.addFriend(testAccountc);
-
 publicFriendList.items = dataModel.loadPublicFriend();
 
 //check contents of public list, assert it is in the proper order
 
 assertTrue(publicFriendList.items.get(0) == testAccounta.items.get(0));
-
 assertTrue(publicFriendList.items.get(1) == testAccountb.items.get(0));
 
 //assert that the privately listed item is not listed
 
 assertTrue(publicFriendList.items.size() == 2);
-
 Account privateList = new Account();
-
 privateList.items = dataModel.loadPrivate();
-
 assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
 
 }
 
-public void testNoFriends
-
+}
 ```
