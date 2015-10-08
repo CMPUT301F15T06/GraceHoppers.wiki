@@ -116,14 +116,14 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
     }
 
     public void testcheckConnectivity(){
-        //save the account info even if the connectivity fails
+        //if theres no connectivity, direct user to login page
         DataModel dataModel =new DataModel();
-        Account testx = new Account();
+        
         MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
         try{mockNetWorkManager.connect();
         }
         catch(NetWorkNotAvailableException x){
-            showMessage("network unavailable, information saved"); //will write method for this
+            showMessage("network unavailable"); //will write method for this
             
             goToLogin(); //sends user to login page
 
