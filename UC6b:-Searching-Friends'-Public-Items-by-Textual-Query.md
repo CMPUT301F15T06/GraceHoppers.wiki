@@ -44,15 +44,15 @@ On success, the borrower can browse items listed under the query they searched t
 
 **Basic Flow:**
 
-1.0 Borrower is on the screen of friends' publicly listed items (assume user has successfully navigated here) and uses a search bar located on the friends' publicly listed items screen to begin typing a query
+1.0 Borrower is on the screen of friends' publicly listed items (assume the borrower has successfully navigated here) and uses a search bar located on the friends' publicly listed items screen to begin typing a query
 
 1.1. The borrower may be searching for a textual query after they have chosen a category (ie, they are searching within a category). This narrows the search within the category.
 
 2.0 The system is prompted to return a certain size of list of the specific textual query items for displaying to the borrower , found by matching either name or item description
 
-3.0 The borrower's screen changes to a scrollable list of the textual query items listed by their owners (the user's friends) which the user can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
+3.0 The borrower's screen changes to a scrollable list of the textual query items listed by their owners (the borrower's friends) which the borrower can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
 
-4.0 The system will update with more items as the user nears the end of the scrollable list
+4.0 The system will update with more items as the borrower nears the end of the scrollable list
 
 **Exceptions:**
 
@@ -84,7 +84,7 @@ UC6: Browsing Public Items Listed by Friends, and (depending) UC6a: Searching Fr
 
 2.0 Check for connection to server
 
-3.0 Assert if user has/has no friends
+3.0 Assert if borrower has/has no friends
 
 4.0 Assert if friends have no publicly listed items
 
@@ -197,13 +197,13 @@ MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
           
     }
 
-//test for if the user has no friends
+//test for if the borrower has no friends
 public void testNoFriends(){
  Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
  assertTrue(myAccount.numFriends()==0);
 }
 
-//test if the user's friends have no publicly listed items matching the query
+//test if the borrower's friends have no publicly listed items matching the query
 public void testNoPublicTQItems{
  Datamodel datamodel = new Datamodel();
 
