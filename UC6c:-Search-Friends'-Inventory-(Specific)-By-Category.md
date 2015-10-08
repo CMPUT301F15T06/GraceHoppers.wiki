@@ -77,7 +77,7 @@ UC6: Browsing Public Items Listed By Friends
 
 2.0 Check for connection to server
 
-3.0 Assert if friends have no publicly listed items
+3.0 Assert if the specific friend has no publicly listed items for that category
 
 ```
 
