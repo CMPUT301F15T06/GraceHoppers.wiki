@@ -67,6 +67,7 @@ dataModel.save(testa);
        showmessage("username does not exist");
        goToLogin(); //sends user to login page
 
+       }
 }
 
 public void testcheckConnectivity(){
@@ -81,11 +82,6 @@ public void testcheckConnectivity(){
             goToLogin(); //sends user to login page
 
         }
-
     }
-
-}
-
-
 
 }
