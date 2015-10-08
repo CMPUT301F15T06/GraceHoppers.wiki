@@ -42,6 +42,9 @@ Definitions:
 **local system**: local resources that exist on the user's device   
 **trade**: the exchange of one item for another   
 **browse**: look through items that met the user's specifications   
+**share preference**: owner choosing whether the added item can be viewed by other friends    
+**public**: all friends can view/trade on this item   
+
 Paperbackswap: http://www.paperbackswap.com/index.php     
 -Book-swapping website     
 -members pay for shipping of the book they mail out     
