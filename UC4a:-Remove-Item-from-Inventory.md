@@ -7,6 +7,7 @@
 **Postcondition**: On success the item is removed from owner's item inventory         
 **Notes**:   
 -OS1   
+-OS6   
   
 _**Basic Flow**_:   
 1. Owner finds this item in his item inventory and selects "Info"      
