@@ -31,7 +31,7 @@ On success the user should be logged in be directed to the start page
 4. System displays start page with the user logged in   
 
 **Exceptions:**   
-3.0 User does not have connection to the server and had used this username on current device in the past   
+3.0 User does not have connection to the server    
 -3.1: System notifies owner of login error due to connection   
 -3.2: Go back to step 2   
 4.0 Username does not exist   
@@ -64,7 +64,8 @@ dataModel.save(testa);
 
 try{(checkAccountDBS(username_input)); //check the database of accounts for this username
 } catch(UsernameNotFoundException e){
-
+showmessage("username does not exist");
+goToLogin(); //sends user to login page
 
 }
 
