@@ -43,19 +43,19 @@ On success, a borrower can browse friends' items listed under the specific categ
 
 **Basic Flow:**
 
-1.0 Borrower is on the screen of publicly listed items (assume user has successfully navigated here) and taps a small drop-down menu which expands so the user can read it and picks one category from the pre-listed ten available
+1.0 Borrower is on the screen of publicly listed items (assume borrower has successfully navigated here) and taps a small drop-down menu which expands so the borrower can read it and picks one category from the pre-listed ten available
 
-2.0 The system is prompted to return a certain size of list of chosen category items for displaying to the user
+2.0 The system is prompted to return a certain size of list of chosen category items for displaying to the borrower 
 
-3.0 The borrower's screen changes to a scrollable list of the chosen category's items listed by their owners which the user can browse the category items as they appear (listed newest at the top of the screen and oldest at the bottom)
+3.0 The borrower's screen changes to a scrollable list of the chosen category's items listed by their owners which the borrower can browse the category items as they appear (listed newest at the top of the screen and oldest at the bottom)
 
-4.0 The system will update with more items when the user nears the end of the scrollable list
+4.0 The system will update with more items when the borrower nears the end of the scrollable list
 
 **Exceptions:**
 
 1.0 Borrower has no friends
 
--A mock item will appear in the list of items to tell the user that they have no friends yet and to add someone to view potential trades
+-A mock item will appear in the list of items to tell the borrower that they have no friends yet and to add someone to view potential trades
 
 2.0 No connection to the server upon category selection
 
@@ -63,11 +63,11 @@ On success, a borrower can browse friends' items listed under the specific categ
 
 3.0 Friends have no items listed in that category
 
--If no public items currently up for trade in chosen category by friends, in list area have a mock listing asking the user if they would like to put an item up for trade
+-If no public items currently up for trade in chosen category by friends, in list area have a mock listing asking the borrower if they would like to put an item up for trade
 
 4.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
--Display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
+-Display what is returned, at the end have a mock list entry that indicates the end of the entries to the borrower 
 
 **Extends:**
 
@@ -79,7 +79,7 @@ UC6: Browsing Public Items Listed By Friends
 
 2. Check for connection to server
 
-3.0 Assert if user has/has no friends
+3.0 Assert if borrower has/has no friends
 
 4.0 Assert if friends have no publicly listed items
 
@@ -151,13 +151,13 @@ MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
           
     }
 
-//test for if the user has no friends
+//test for if the borrower has no friends
 public void testNoFriends(){
  Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
  assertTrue(myAccount.numFriends()==0);
 }
 
-//test if the user's friends have no publicly listed items in that category
+//test if the borrower's friends have no publicly listed items in that category
 public void testNoPublicCategoryItems{
  Datamodel datamodel = new Datamodel();
 
