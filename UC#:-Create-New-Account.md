@@ -68,15 +68,16 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
         super(CreateAccount.class);
     }
 
-    public void testSaveAccount(){
+    public void testSaveAccount(){ //tests whether a file saved or not under certain circumstances
+        //first circumstance: duplicate username and/or email
         DataModel dataModel =new DataModel();
         Account testa = new Account();
         testa.setUsername("cmput301");
         testa.setEmail("cmput301@ualberta.ca");
         testa.setCity("Edmonton");
 
-        dataModel.add(testa);
-        dataModel.save();
+        
+        dataModel.save(testa);
 
         asserttrue(dataModel.load() == testa);
 
@@ -84,7 +85,7 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
         testb.setUsername("cmput301");
         testb.setEmail("cmput301@ualberta.ca");
         testb.setCity("Edmonton");
-        dataModel.add(testb);
+        
 
         try {dataModel.save(testb);
         } catch (AlreadyExistsException e){
@@ -92,7 +93,7 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
             showMessage("username or email already exists"); //will write method for this
 
         }
-
+        //second circumstance: wont save empty fields
         Account testc = new Account();
         testc = loadFromFile();
 
@@ -101,49 +102,44 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
 
 
         Account testr = new Account();
-        testa.setUsername("");
-        testa.setEmail("");
-        testa.setCity("");
+        testr.setUsername("");
+        testr.setEmail("");
+        testr.setCity("");
 
         try {dataModel.save(testr);
         } catch (BlankFieldException e){
 
-            showMessage("please fill all fields");
+            showMessage("please fill all fields"); //will write method for this
+
+        }
+
+        assertfalse(dataModel.load() == testr);
 
     }
 
-      assertfalse(dataModel.load() == testr);
+    public void testcheckConnectivity(){
+        //save the account info even if the connectivity fails
+        DataModel dataModel =new DataModel();
+        Account testx = new Account();
+        MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+        try{mockNetWorkManager.connect();
+        }
+        catch(NetWorkNotAvailableException x){
+            showMessage("network unavailable, information saved"); //will write method for this
 
-}
-
-         public void testcheckConnectivity(){
-          DataModel dataModel =new DataModel();
-          Account testx = new Account();
-          MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
-          try{mockNetWorkManager.connect();
-       }
-       catch(NetWorkNotAvailableException x){
-            showMessage("network unavailable, information saved); //will write method for this
+            Account.setUsername(getUserText());
+            Account.setEmail(getEmailText());
+            Account.setCity(getCityText());
             
-           Account.setUsername(getText(edittext1));
-           Account.setEmail(getText(edittext2));
-           Account.setCity(egetText(dittext3));
-          
-          dataModel.add(testx);
-          dataModel.save();
+            dataModel.save(testx);
 
-          asserttrue(dataModel.load() == testx);
+            asserttrue(dataModel.load() == testx);
 
-          goToLogin(); //sends user to login page
+            goToLogin(); //sends user to login page
 
-           }
+        }
 
-
-    
-
-}
-
-}
+    }
 
 }
 ```
