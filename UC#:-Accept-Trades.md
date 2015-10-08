@@ -1,5 +1,5 @@
-**Use Case**: Owner accepts trades   
-**Use Case Name**: acceptTrades  
+**Use Case**: Owner accepts trade   
+**Use Case Name**: acceptTrade   
 **Primary Actor**: Owner     
 **Goal**: Owner can accept trades     
 **Trigger**: Owner chooses the "Accept Trade" option when viewing this trade request     
