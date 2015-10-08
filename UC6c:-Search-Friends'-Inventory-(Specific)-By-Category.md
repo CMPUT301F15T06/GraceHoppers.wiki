@@ -72,3 +72,99 @@ On success, a user can browse a specific friends' items listed under the specifi
 UC6: Browsing Public Items Listed By Friends
 
 **Tests:**
+
+1.Test that the list returned from the system is a list of the specific friend's items by category, in the right order, and is only of public listings
+
+2. Check for connection to server
+
+3.0 Assert if friends have no publicly listed items
+
+```
+
+public BrowseFriendByCategory extends ActivityInstrumentationTestCase{
+
+//this constructor tests if the list returned holds public items, if they have returned in the right order, and if they are of the chosen category
+public void testBrowseFriendByCategory(){
+
+DataModel datamodel = new DataModel(); //for saving/loading/etc
+
+//create two accounts to create items with
+
+Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
+testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, 0); //assume adds to a list created in testAccount class
+dataModel.save(testAccounta.items()); //storing the list inside the Account class
+
+Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
+testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, 0); //assume adds to a list, 6= a category represented like an enum 
+dataModel.save(testAccountb.items()); //storing the list inside the Account class
+
+
+Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
+testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, 0); //assume adds to a list, 6= a category represented like an enum 
+dataModel.save(testAccountc.items); //storing the list inside the Account class
+
+Account testAccountd = new Account("me", "me@ualberta.ca", "Cool Village");
+testAccountd.addItem("How to be Cool", testAccountd.getUsername(), 1, 4, 3, private, 0); //assume adds to a list, 3= a category represented like an enum 
+dataModel.save(testAccountd.items); //storing the list inside the Account class
+
+//test retrieval of publicly listed items by category - should not return private items from testAccountc
+
+Account specificFriendListByCategory = new Account("someone", "someone@ualberta.ca", "Whoville");
+
+//make friends with testAccounta,b,c,d
+
+specificFriendListByCategory.addFriend(testAccounta);
+specificFriendListByCategory.addFriend(testAccountb);
+specificFriendListByCategory.addFriend(testAccountc);
+specificFriendListByCategory.addFriend(testAccountd);
+specificFriendListByCategory.items = dataModel.loadSpecificFriend(6); //assuming some form of passing to grab correct category
+
+//check contents of public list, assert it is in the proper order, and also checks that they are of the category (6)
+
+assertTrue(specificFriendListByCategory.items.get(0) == testAccounta.items.get(0));
+assertTrue(specificFriendListByCategory.items.get(1) == testAccountb.items.get(0));
+
+//assert that the privately listed item is not listed
+
+assertTrue(specificFriendListByCategory.items.size() == 2);
+Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
+privateList.items = dataModel.loadPrivateFriend(testaccountc); //some sort of function to load a specific user's private items
+assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
+
+}
+
+//this function tests for connectivity
+public void testcheckConnectivity(){
+                    
+MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+          try{mockNetWorkManager.connect();
+          assertTrue(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+       }
+       catch(NetWorkNotAvailableException x){
+            showMessage("Network unavailable, please try again with a better connection"); //will write method for this
+            assertFalse(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+          }//end of catch
+          
+    }
+
+//test if the user's specific friend have no publicly listed items in that category
+public void testNoSpecificCategoryItems{
+ Datamodel datamodel = new Datamodel();
+
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
+ 
+ Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
+ friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, 0); //7= category bu enum value
+ dataModel.save(friendAccount.items); 
+
+ myAccount.addFriend(friendAccount);
+
+ Account specificCategoryFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
+
+ specificCategoryFriendList.items = dataModel.loadSpecificFriend(7);
+
+ assertTrue(specificCategoryFriendList.items.size() ==0);
+}
+
+}
+```
