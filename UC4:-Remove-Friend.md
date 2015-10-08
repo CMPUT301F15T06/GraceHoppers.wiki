@@ -1,6 +1,6 @@
 **Use Case**: user removes a friend from friendlist   
 **Use Case Name**: removeFriend   
-**Primary Actor**: all users having friends  
+**Primary Actor**: User
 **Goal**: Users can remove a friend from their friendlist   
 **Trigger**: User chooses the "Remove friend" option   
 **Precondition**: User have at least one friend  
