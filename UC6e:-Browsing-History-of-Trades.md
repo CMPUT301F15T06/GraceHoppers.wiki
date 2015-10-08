@@ -36,7 +36,9 @@ On success, a borrower will be able to browse their personal trading history, wh
 
 **OS21:** I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
 
-**BS9:** I can browse all past and current trades involving me.
+**BS9:** I can browse all past and current trades involving me.  
+**BS10:**  I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.
+
 
 **Basic Flow:**
 
