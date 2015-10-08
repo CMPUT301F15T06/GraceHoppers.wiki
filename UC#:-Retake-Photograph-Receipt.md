@@ -4,7 +4,7 @@
 **Goal**:  Owner can delete any attached photograph receipt on an item, so that unclear images can be re-taken.   
 **Trigger**: Owner chooses "re-take photograph" option below photograph receipt of this item    
 **Precondition**: Owner has uploaded at least one photograph receipt for this item    
-**Postcondition**: On success the choosed photograph receipt is deleted and replaced by another photograph
+**Postcondition**: On success the choosed photograph receipt is deleted and replaced by another photograph    
 **Notes**:   
 -OS23   
   
