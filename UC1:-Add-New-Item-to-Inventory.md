@@ -75,7 +75,22 @@ public BookListTest extends ActivityinstrumentationTestCase implements MyObserve
         books.add(book);  
         assertTrue(books.hasItem(book));  
         notifyObservers();  
-    }  
+    } 
+```
+
+BookList is composed of objects <Book>. The following are attributes and methods in the BookList class.  
+
+```
+public class BookList implements MyObservable {  
+    private ArrayList<Book> books = new ArrayList<Book>();  
+    private ArrayList<MyObserver> books = new ArrayList<MyObserver>();  
+
+    pubic void add(Book book){...}  
+    pubic void delete(Book book){...}  
+    pubic void hasBook(Book book){...}  
+    pubic void getBook(){...}  
+    pubic void addOberver(MyObserver observer){...}  
+    pubic void notifyObservers(){...}   
 ```
 
 BookList is composed of objects <Book>. The following are attributes and methods in the Book class.  
