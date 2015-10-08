@@ -123,7 +123,11 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
            Account.setUsername(edittext1);
            Account.setEmail(edittext2);
            Account.setCity(edittext3);
+          
+          dataModel.add(testx);
+          dataModel.save();
 
+          asserttrue(dataModel.load() == testx);
 
            }
 
