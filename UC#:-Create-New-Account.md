@@ -45,13 +45,13 @@ On success the user should have an account with a unique username and email addr
 1.b.0 Text missing in one or more text field of username, email, and city   
 -1.b.1: System notifies user to fill out missing text fields  
 -1.b.2: If filled, owner continues to step 2   
-2.0: User does not have connection to the server 
+2.0: User does not have connection to the server  
 -2.1: System directs the user to logIn page   
 
 
 **Test:**
 
-1. whether the file is successfully created and saved
+1. Whether the file is successfully created and saved
 2. That you cannot create an account with an already-existing email or username
 3. The account will not accept blank fields
 4. Check for connection to the server
