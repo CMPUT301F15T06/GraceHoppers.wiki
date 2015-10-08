@@ -45,8 +45,6 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 8. System notifies owner there is new trade request    
 
 **Exceptions:**  
-2.0 The item inventory belongs to a person that is not the borrower's friend.  
-   -2.1: System notifies the borrower that he cannot trade with the owner    
 3.0 Text missing in one or more of necessary fields    
    -3.1: System notifies the borrower to complete necessary information   
 -3.2: if completed, continue to step 4   
@@ -59,3 +57,75 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 
 **Test**
  
+1. Test if trade can be successfully created and seen by the other user involved
+
+2. Test connectivity
+
+3. Catch missing textfields
+
+```
+
+public CreateTrade extends ActivityInstrumentationTestCase{
+
+//this constructor tests if the trade is successfully created and seen by the other user
+  public void testCreateTrade(){
+    DataModel datamodel = new DataModel();
+    Account firstAccount = new Account("Name", "Email@hotmail.com", "City");
+    Account secAccount = new Account("Wow", "Wow@hotmail.com", "Wowyork City");
+
+    firstAccount.addItem("Cool Book", firstAccount.getUsername(), 1, 5, 0, public, 0);
+    dataModel.save(firstAccount.items());
+
+    secAccount.addItem("Special Book", secAccount.getUsername(), 1, 5, 0, public, 0);
+    dataModel.save(secAccount.items());
+
+    firstAccount.addFriend(secAccount);
+
+    //create the trade and check if other user is notified
+
+    firstAccount.createTrade(secAccount, "Special Book", "Cool Book", "5.00", 0); //this is very mocked up; will need to be more specific once we set up the createTrade function
+    datamodel.saveTrade(firstAccount);
+
+    assertTrue(secAccount.getTradeNotifications()==1);
+
+  }
+
+//this function tests for connectivity
+public void testcheckConnectivity(){
+                    
+MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+          try{mockNetWorkManager.connect();
+          assertTrue(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+       }
+       catch(NetWorkNotAvailableException x){
+            showMessage("Network unavailable, user will be notified of offer when connection returns"); //will write method for this
+            assertFalse(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+          }//end of catch
+          
+    }
+//check catching blank fields
+public void testCheckBlankFields(){
+        Account firstAccount = new Account("Madoka", "mm@hotmail.com", "Place");
+        firstAccount.addItem("Cool Book", firstAccount.getUsername(), 1, 5, 0, public, 0);
+        dataModel.save(firstAccount.items());
+
+        Account secAccount = new Account("Homura", "hh@hotmail.com", "Place");
+        secAccount.addItem("Cool Book", secAccount.getUsername(), 1, 5, 0, public, 0);
+        dataModel.save(secAccount.items());
+
+        firstAccount.createTrade(secAccount, "", "", "", 0); 
+
+        try {dataModel.saveTrade(firstAccount);
+        } catch (BlankFieldException e){
+
+            showMessage("please fill all fields"); //will write method for this
+
+        }
+
+        assertfalse(dataModel.loadTrade(firstAccount) == firstAccount.trades.get(0));
+
+    }
+}
+
+}
+```
