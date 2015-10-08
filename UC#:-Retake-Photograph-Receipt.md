@@ -3,24 +3,16 @@
 **Primary Actor**: Owner   
 **Goal**:  Owner can delete any attached photograph receipt on an item, so that unclear images can be re-taken.   
 **Trigger**: Owner chooses "re-take photograph" option below photograph receipt of this item    
-**Precondition**: Owner has uploaded at least one photograph receipt for this item    
-**Postcondition**: On success the choosed photograph receipt is deleted and replaced by another photograph    
+**Precondition**:   
+Owner has uploaded at least one photograph receipt for this item in trade history   
+**Postcondition**:   
+On success the choosed photograph receipt is deleted and replaced by another photograph    
 **Notes**:   
 -OS23   
   
 _**Basic Flow**_:   
-
-
-
-
-
-/////
-
-
-
-
-
-1. User find this friend in his friendlist and chooses "Remove friend" option beside friend's name   
+1. Owner finds this photograph receipt under his trade item in trade history
+ and chooses "Remove friend" option beside friend's name   
 2. System asks user to confirm removal of friend   
 3. User confirms to remove this friend     
 5. System removes this friend from user's friendlist on server   
