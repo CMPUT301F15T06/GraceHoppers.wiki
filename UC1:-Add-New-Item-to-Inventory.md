@@ -54,8 +54,26 @@ _**Test:**_
 
 
 ```
-public addItem extends ActivityinstrumentationTestCase{
-    //This class test the method addItem
+
+```
+public BookKListTest extends ActivityinstrumentationTestCase implements MyObserver{  
+    //This class test the methods (here AddItem) of account.bookList
+    //Assuming there is a class Book
+
+    //Need to create an account first to have an inventory to add to  
+    Account testAccount = new Account();  
+    testAccount.setUsername("patricia");
+    testAccount.setEmail("patricia@gmail.com");
+    testAccount.setCity("St.Albert");
+    testAccount.signup();
+    assertTrue(accounts.contains(testAccount));  
+
+    //The Items are in BookList (ArrayList<Book>) (much like TweetList is an ArrayList<Tweet>)
+    //There are many methods in BookList (ie. addItem, delete
+    public void testAddItem(Book book);  
+    books.add(book);
+    assertTrue(books.(book));
+    notifyObservers();
 ```
 
 
