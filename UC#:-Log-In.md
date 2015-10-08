@@ -53,7 +53,18 @@ public class LogInTest extends ActivityInstrumentationTestCase2{
         super(LogIn.class);
     }
 
+public void testLogIn(){
+//check to see if a username exists
+username_input= "cmput301";
+Account testa = new Account();
+testa.setUsername(username_input);
+testa.setEmail("cmput301@ualberta.ca");
+testa.setCity("Edmonton");
 
+assertTrue(Account.getUsername==username_input);
+
+
+}
 
 
 
