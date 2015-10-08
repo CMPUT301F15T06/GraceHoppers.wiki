@@ -50,3 +50,10 @@ Paperbackswap: http://www.paperbackswap.com/index.php
 -Book-swapping website     
 -members pay for shipping of the book they mail out     
 -operate on a credit system: you get two points for signing up after posting 10 books, and a credit for every book receive -order a book for 1 credit     
+
+
+-Counter trade  
+-accept trade  
+-decline trdae  
+-current trade list   
+-trade history   
