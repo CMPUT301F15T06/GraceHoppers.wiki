@@ -120,9 +120,9 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
             Toast toast = Toast.makeText(context, text, duration);
             toast.show();
             
-           Account.setUsername(edittext);
-           Account.setEmail(edittext);
-           Account.setCity(edittext);
+           Account.setUsername(edittext1);
+           Account.setEmail(edittext2);
+           Account.setCity(edittext3);
 
 
            }
