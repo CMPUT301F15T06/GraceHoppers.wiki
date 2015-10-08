@@ -94,41 +94,26 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 
 //create two accounts to create items with
 
-Account testAccounta = new Account(); 
-testAccounta.setUsername("shadownater");
-testAccounta.setEmail("shadownater@hotmail.com");
-testAccounta.setCity("Edmonton");
+Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, 0); //assume adds to a list created in testAccount class
 dataModel.save(testAccounta.items()); //storing the list inside the Account class
 
-Account testAccountb = new Account();
-testAccountb.setUsername("jlovas");
-testAccountb.setEmail("jlovas@ualberta.ca");
-testAccountb.setCity("Edmonton");
+Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, 0); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountb.items()); //storing the list inside the Account class
 
 
-Account testAccountc = new Account();
-testAccountc.setUsername("someone");
-testAccountc.setEmail("someone@ualberta.ca");
-testAccountc.setCity("Whoville");
+Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, 0); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountc.items); //storing the list inside the Account class
 
-Account testAccountd = new Account();
-testAccountd.setUsername("me");
-testAccountd.setEmail("me@ualberta.ca");
-testAccountd.setCity("Cool Village");
+Account testAccountd = new Account("me", "me@ualberta.ca", "Cool Village");
 testAccountd.addItem("How to be Cool", testAccountd.getUsername(), 1, 4, 3, private, 0); //assume adds to a list, 3= a category represented like an enum 
 dataModel.save(testAccountd.items); //storing the list inside the Account class
 
 //test retrieval of publicly listed items by category - should not return private items from testAccountc
 
-Account publicFriendListByCategory = new Account();
-publicFriendListByCategory.setUsername("someone");
-publicFriendListByCategory.setEmail("someone@ualberta.ca");
-publicFriendListByCategory.setCity("Whoville");
+Account publicFriendListByCategory = new Account("someone", "someone@ualberta.ca", "Whoville");
 
 //make friends with testAccounta,b,c,d
 
@@ -146,7 +131,7 @@ assertTrue(publicFriendListByCategory.items.get(1) == testAccountb.items.get(0))
 //assert that the privately listed item is not listed
 
 assertTrue(publicFriendListByCategory.items.size() == 2);
-Account privateList = new Account();
+Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
 privateList.items = dataModel.loadPrivate();
 assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
 
@@ -154,10 +139,6 @@ assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
 
 //this function tests for connectivity
 public void testcheckConnectivity(){
-DataModel dataModel =new DataModel();
-//create two accounts to create items with
-
-Account testAccounta = new Account(); 
                     
 MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
           try{mockNetWorkManager.connect();
@@ -172,11 +153,7 @@ MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
 
 //test for if the user has no friends
 public void testNoFriends(){
- Account myAccount = new Account();
- Account myAccount = new Account();
- myAccount.setUsername("jlovas");
- myAccount.setEmail("jlovas@ualberta.ca");
- myAccount.setCity("Edmonton");
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
  assertTrue(myAccount.numFriends()==0);
 }
 
@@ -184,24 +161,15 @@ public void testNoFriends(){
 public void testNoPublicCategoryItems{
  Datamodel datamodel = new Datamodel();
 
- Account myAccount = new Account();
- myAccount.setUsername("jlovas");
- myAccount.setEmail("jlovas@ualberta.ca");
- myAccount.setCity("Edmonton");
-
- Account friendAccount = new Account();
- friendAccount.setUsername("friend");
- friendAccount.setEmail("friend@ualberta.ca");
- friendAccount.setCity("Neatoville");
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
+ 
+ Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
  friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, 0); //7= category bu enum value
  dataModel.save(friendAccount.items); 
 
  myAccount.addFriend(friendAccount);
 
- Account publicCategoryFriendList = new Account();
- publicCategoryFriendList.setUsername("person");
- publicCategoryFriendList.setEmail("person@ualberta.ca");
- publicCategoryFriendList.setCity("Neatoville");
+ Account publicCategoryFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
 
  publicCategoryFriendList.items = dataModel.loadPublicFriend(7);
 
