@@ -17,7 +17,7 @@ _**Basic Flow**_:
 1. Owner chooses the "Accept Trade " option   
 2. System prompts owner to comment for how to continue with the trade   
 3. Owner completes comments and choose "ok" option  
-4. System sends email with trade and item information related with owner comments to both parties   
+4. System sends email with trade info, item info and owner comments to both parties   
 5. System deletes this trade request from current trade list and adds this trade request into trade history for both parties
 
 _**Exceptions**_:    
