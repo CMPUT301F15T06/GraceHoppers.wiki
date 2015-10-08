@@ -45,10 +45,8 @@ On success the user should have an account with a unique username and email addr
 1.b.0 Text missing in one or more text field of username, email, and city   
 -1.b.1: System notifies user to fill out missing text fields  
 -1.b.2: If filled, owner continues to step 2   
-2.0: User does not have connection to the server
--2.1: System notifies user that account will be created when server connection restores   
--2.2: System stores the user info on the local system   
--2.3: System directs the user to logIn page   
+2.0: User does not have connection to the server 
+-2.1: System directs the user to logIn page   
 
 
 **Test:**
@@ -126,15 +124,7 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
         }
         catch(NetWorkNotAvailableException x){
             showMessage("network unavailable, information saved"); //will write method for this
-
-            Account.setUsername(getUserText());
-            Account.setEmail(getEmailText());
-            Account.setCity(getCityText());
             
-            dataModel.save(testx);
-
-            asserttrue(dataModel.load() == testx);
-
             goToLogin(); //sends user to login page
 
         }
