@@ -48,7 +48,7 @@ On success, the borrower can browse items listed under the query they searched t
 
 1.1. The borrower may be searching for a textual query after they have chosen a category (ie, they are searching within a category). This narrows the search within the category.
 
-2.0 The system is prompted to return a certain size of list of the specific textual query items for displaying to the user, found by matching either name or item description
+2.0 The system is prompted to return a certain size of list of the specific textual query items for displaying to the borrower , found by matching either name or item description
 
 3.0 The borrower's screen changes to a scrollable list of the textual query items listed by their owners (the user's friends) which the user can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
 
@@ -62,7 +62,7 @@ On success, the borrower can browse items listed under the query they searched t
 
 2.0 No connection to the server upon sending textual query to search for matching items
 
--System informs user of connection status and to try again when connectivity is restored
+-System informs borrower of connection status and to try again when connectivity is restored
 
 3.0 No items found for the textual query
 
@@ -70,7 +70,7 @@ On success, the borrower can browse items listed under the query they searched t
 
 4.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
--System display what is returned the end of the entries to the user   
+-System display what is returned the end of the entries to the borrower   
 
 **Extends:**
 
