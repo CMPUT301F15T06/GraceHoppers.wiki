@@ -91,13 +91,15 @@ public abstract class Book extends Object{
     
     public Book(){  
         this.setTitle();  
-        this.setTitle();  
-        this.setTitle();  
-        this.setTitle();  
-        this.setTitle();  
+        this.setAuthor();  
+        this.setQuantity();  
+        this.setCategory();  
+        this.setQuality();  
+        this.setPrivate();  
+        this.setComments();   
+    }
 
-
-    //The input for these methods comes from findbyView(R.id.__)
+    //The input for these methods comes from findbyView(R.id.__) code in {...}
     public void setTitle(){...}  
     public void setAuthor(){...}  
     public void setQuantity(){...}  
