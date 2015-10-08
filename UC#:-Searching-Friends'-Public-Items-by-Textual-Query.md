@@ -62,11 +62,11 @@ On success, a user can browse items listed under the query they searched to pote
 
 1.0 User has no friends
 
--A mock item will appear in the list of items to tell the user that they have no friends yet and to add someone to view potential trades
+-System notifies the user he does not have friends and to add friends to view potential trades  
 
 3.0 No connection to the server upon sending textual query to search for matching items
 
--A popup will appear to inform the user that internet access is required to search the server and to try again when connectivity is restored
+-System informs user of connection status and to try again when connectivity is restored
 
 4.0 No items found for the textual query
 
@@ -74,7 +74,7 @@ On success, a user can browse items listed under the query they searched to pote
 
 6.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
--Display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
+-System display what is returned the end of the entries to the user   
 
 **Extends:**
 
