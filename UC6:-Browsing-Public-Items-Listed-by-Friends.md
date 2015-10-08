@@ -69,13 +69,15 @@ On success, a user can browse all publicly posted items from their friends to po
 
 **Test:**
 
-1. Test if public list returns only the items listed public
+1.0 Test if public list returns only the items listed public
 
 1.1 Check the order of the publicly returned items
 
-2. Check connection to server
+2.0 Check connection to server
 
-3. Assert and display the proper screen output for if user has/has no friends or no publicly listed items
+3.0 Assert if user has/has no friends
+
+4.0 Assert friends have no publicly listed items
 
 ```
 
@@ -113,6 +115,9 @@ dataModel.save(testAccountc.items); //storing the list inside the Account class
 //test retrieval of publicly listed items - should not return private items from testAccountc
 
 Account publicFriendList = new Account();
+publicFriendList.setUsername("someone");
+publicFriendList.setEmail("someone@ualberta.ca");
+publicFriendList.setCity("Whoville");
 
 //make friends with testAccounta,b,c
 
@@ -155,7 +160,38 @@ MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
 //test for if the user has no friends
 public void testNoFriends(){
  Account myAccount = new Account();
+ myAccount.setUsername("jlovas");
+ myAccount.setEmail("jlovas@ualberta.ca");
+ myAccount.setCity("Edmonton");
  assertTrue(myAccount.numFriends()==0);
+}
+
+//test if the user's friends have no publicly listed items
+public void testNoPublicItems{
+ Datamodel datamodel = new Datamodel();
+
+ Account myAccount = new Account();
+ myAccount.setUsername("jlovas");
+ myAccount.setEmail("jlovas@ualberta.ca");
+ myAccount.setCity("Edmonton");
+
+ Account friendAccount = new Account();
+ friendAccount.setUsername("friend");
+ friendAccount.setEmail("friend@ualberta.ca");
+ friendAccount.setCity("Neatoville");
+ friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 0, private, 0);
+ dataModel.save(friendAccount.items); 
+
+ myAccount.addFriend(friendAccount);
+ 
+ Account publicFriendList = new Account();
+ publicFriendList.setUsername("person");
+ publicFriendList.setEmail("person@ualberta.ca");
+ publicFriendList.setCity("Neatoville");
+
+ publicFriendList.items = dataModel.loadPublicFriend();
+
+ assertTrue(publicFriendList.items.size() ==0);
 }
 
 }
