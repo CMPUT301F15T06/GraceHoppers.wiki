@@ -78,8 +78,10 @@ On success, a user can browse all publicly posted items from their friends to po
 3. Assert and display the proper screen output for if user has/has no friends or no publicly listed items
 
 ```
+
 public BrowsePublic extends ActivityInstrumentationTestCase{
 
+//this constructor tests if the list returned holds public items and if it has returned in the right order
 public void testBrowsePublic(){
 
 DataModel datamodel = new DataModel(); //for saving/loading/etc
@@ -132,13 +134,14 @@ privateList.items = dataModel.loadPrivate();
 assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
 }
 
+//this function tests for connectivity
 public void testcheckConnectivity(){
 DataModel dataModel =new DataModel();
-          //create two accounts to create items with
+//create two accounts to create items with
 
-          Account testAccounta = new Account(); 
+Account testAccounta = new Account(); 
                     
-          MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
           try{mockNetWorkManager.connect();
           assertTrue(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
        }
@@ -149,8 +152,10 @@ DataModel dataModel =new DataModel();
           
     }
 
+//test for if the user has no friends
 public void testNoFriends(){
-
+ Account myAccount = new Account();
+ assertTrue(myAccount.numFriends()==0);
 }
 
 }
