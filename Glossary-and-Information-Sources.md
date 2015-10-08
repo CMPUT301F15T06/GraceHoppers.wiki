@@ -10,7 +10,7 @@ Definitions:
 **login**: page where application asks user for _username_ and password     
 **logout**: user choose to stop     
 **picture**: A representation of someone/something/somewhere in the form of a photograph or drawing.     
-**profile**: attached to a _username_, includes      
+**profile**: attached to a _username_, includes user information such as city and email     
 **name**: title of the item         
 **quantity**: number of the same _item_ that the owner owns      
 **category**: one of 10 types of _items:_ 
