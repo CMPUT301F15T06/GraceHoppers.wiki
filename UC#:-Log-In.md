@@ -61,7 +61,7 @@ testa.setUsername(username_input);
 testa.setEmail("cmput301@ualberta.ca");
 testa.setCity("Edmonton");
 
-assertTrue(Account.getUsername==username_input);
+assertTrue(checkAccountDBS(username_input)); //check the database of accounts for this username
 
 
 }
