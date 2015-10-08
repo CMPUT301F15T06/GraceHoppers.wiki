@@ -41,7 +41,6 @@ On success the user should be logged in be directed to the start page
 **Test:**
 
 1. That the username exists
-2. That the user can log in with an existing username
 
 ```
 import android.test.ActivityInstrumentationTestCase2;
@@ -55,14 +54,19 @@ public class LogInTest extends ActivityInstrumentationTestCase2{
 
 public void testLogIn(){
 //check to see if a username exists
+DataModel dataModel =new DataModel();
 username_input= "cmput301";
 Account testa = new Account();
 testa.setUsername(username_input);
 testa.setEmail("cmput301@ualberta.ca");
 testa.setCity("Edmonton");
+dataModel.save(testa);
 
-assertTrue(checkAccountDBS(username_input)); //check the database of accounts for this username
+try{(checkAccountDBS(username_input)); //check the database of accounts for this username
+} catch(UsernameNotFoundException e){
 
+
+}
 
 }
 
