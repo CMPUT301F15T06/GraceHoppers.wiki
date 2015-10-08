@@ -39,7 +39,7 @@ public BookListTest extends ActivityinstrumentationTestCase implements MyObserve
     //The Items are in BookList (ArrayList<Book>)  
     //(much like TweetList is an ArrayList<Tweet>)   
     //There are many methods in BookList (ie. addItem, delete, hasItem, etc)   
-    //But we only want to test AddItem  here, so other methods not included
+    //But we only want to test deleteItem  here, so other methods not included
     public void testDeleteItem(Book book){
         books.delete(book);  
         assertFalse(books.hasItem(book));  
