@@ -92,6 +92,7 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 
 Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, 0); //assume adds to a list created in testAccount class
+testAccounta.addItem("Nice Book", testAccounta.getUsername(), 1, 5, 6, public, 0);
 dataModel.save(testAccounta.items()); //storing the list inside the Account class
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
@@ -117,16 +118,15 @@ specificFriendListByCategory.addFriend(testAccounta);
 specificFriendListByCategory.addFriend(testAccountb);
 specificFriendListByCategory.addFriend(testAccountc);
 specificFriendListByCategory.addFriend(testAccountd);
-specificFriendListByCategory.items = dataModel.loadSpecificFriend(6); //assuming some form of passing to grab correct category
+specificFriendListByCategory.items = dataModel.loadSpecificFriend(testAccounta, 6); //assuming some form of passing to grab correct category
 
 //check contents of public list, assert it is in the proper order, and also checks that they are of the category (6)
 
 assertTrue(specificFriendListByCategory.items.get(0) == testAccounta.items.get(0));
-assertTrue(specificFriendListByCategory.items.get(1) == testAccountb.items.get(0));
-
+assertTrue(specificFriendListByCategory.items.get(1) == testAccounta.items.get(1));
 //assert that the privately listed item is not listed
 
-assertTrue(specificFriendListByCategory.items.size() == 2);
+assertTrue(specificFriendListByCategory.items.size() == 1);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
 privateList.items = dataModel.loadPrivateFriend(testaccountc); //some sort of function to load a specific user's private items
 assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
@@ -161,7 +161,7 @@ public void testNoSpecificCategoryItems{
 
  Account specificCategoryFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
 
- specificCategoryFriendList.items = dataModel.loadSpecificFriend(7);
+ specificCategoryFriendList.items = dataModel.loadSpecificFriend(friendAccount, 7);
 
  assertTrue(specificCategoryFriendList.items.size() ==0);
 }
