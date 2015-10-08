@@ -15,8 +15,9 @@ _**Basic Flow**_:
 1. Owner finds this photograph receipt for item in trade request (in trade history) and chooses "Retake Photograph" option     
 2. System prompts owner to enter complete path of the re-taked photograph file in his device  
 3. Owner enters correct path of photograph receipt that he wants to retake       
-4. System deletes former photograph receipt for item and uploads new photograph onto server 
+4. System deletes former photograph receipt for item and uploads new photograph onto server    
 5. System directs owner to trade request page that containing this photograph         
+
 _**Exception**_:   
 3.0.0 The path of photograph that owner enters does not exists    
    -3.0.1: System notifies owner that "the path of photograph does not exist"  
@@ -24,9 +25,9 @@ _**Exception**_:
    -3.0.3: System continues to check whether the path of photograph exists  
    -3.0.4: If the path exists, continue to step 4  
 
-3.1.0 The file that owner wants to upload is not photograph file
-   -3.1.1: System notifies owner that "you should upload a photograph file" 
-   -3.1.2: System prompts owner to re-enter path of photograph    
+3.1.0 The file that owner wants to upload is not photograph file    
+   -3.1.1: System notifies owner that "you should upload a photograph file"    
+   -3.1.2: System prompts owner to re-enter path of photograph       
    -3.1.3: System continues to check whether the file is photograph    
    -3.1.4: If the file is photograph file, continue to step 4  
  
