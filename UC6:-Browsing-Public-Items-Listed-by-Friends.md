@@ -90,34 +90,22 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 
 //create two accounts to create items with
 
-Account testAccounta = new Account(); 
-testAccounta.setUsername("shadownater");
-testAccounta.setEmail("shadownater@hotmail.com");
-testAccounta.setCity("Edmonton");
+Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 0, public, 0); //assume adds to a list created in testAccount class
 dataModel.save(testAccounta.items()); //storing the list inside the Account class
 
-Account testAccountb = new Account();
-testAccountb.setUsername("jlovas");
-testAccountb.setEmail("jlovas@ualberta.ca");
-testAccountb.setCity("Edmonton");
+Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 0, public, 0); //assume adds to a list created in testAccount class
 dataModel.save(testAccountb.items()); //storing the list inside the Account class
 
 
-Account testAccountc = new Account();
-testAccountc.setUsername("someone");
-testAccountc.setEmail("someone@ualberta.ca");
-testAccountc.setCity("Whoville");
+Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 0, private, 0); //assume adds to a list created in testAccount class
 dataModel.save(testAccountc.items); //storing the list inside the Account class
 
 //test retrieval of publicly listed items - should not return private items from testAccountc
 
-Account publicFriendList = new Account();
-publicFriendList.setUsername("someone");
-publicFriendList.setEmail("someone@ualberta.ca");
-publicFriendList.setCity("Whoville");
+Account publicFriendList = new Account("someone2", "someone2@ualberta.ca", "Whoville");
 
 //make friends with testAccounta,b,c
 
@@ -134,17 +122,13 @@ assertTrue(publicFriendList.items.get(1) == testAccountb.items.get(0));
 //assert that the privately listed item is not listed
 
 assertTrue(publicFriendList.items.size() == 2);
-Account privateList = new Account();
+Account privateList = new Account("PrivateDude", "privacy@yahoo.ca", "None");
 privateList.items = dataModel.loadPrivate();
 assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
 }
 
 //this function tests for connectivity
 public void testcheckConnectivity(){
-DataModel dataModel =new DataModel();
-//create two accounts to create items with
-
-Account testAccounta = new Account(); 
                     
 MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
           try{mockNetWorkManager.connect();
@@ -159,10 +143,7 @@ MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
 
 //test for if the user has no friends
 public void testNoFriends(){
- Account myAccount = new Account();
- myAccount.setUsername("jlovas");
- myAccount.setEmail("jlovas@ualberta.ca");
- myAccount.setCity("Edmonton");
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
  assertTrue(myAccount.numFriends()==0);
 }
 
@@ -170,24 +151,15 @@ public void testNoFriends(){
 public void testNoPublicItems{
  Datamodel datamodel = new Datamodel();
 
- Account myAccount = new Account();
- myAccount.setUsername("jlovas");
- myAccount.setEmail("jlovas@ualberta.ca");
- myAccount.setCity("Edmonton");
-
- Account friendAccount = new Account();
- friendAccount.setUsername("friend");
- friendAccount.setEmail("friend@ualberta.ca");
- friendAccount.setCity("Neatoville");
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
+ 
+ Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
  friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 0, private, 0);
  dataModel.save(friendAccount.items); 
 
  myAccount.addFriend(friendAccount);
  
- Account publicFriendList = new Account();
- publicFriendList.setUsername("person");
- publicFriendList.setEmail("person@ualberta.ca");
- publicFriendList.setCity("Neatoville");
+ Account publicFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
 
  publicFriendList.items = dataModel.loadPublicFriend();
 
