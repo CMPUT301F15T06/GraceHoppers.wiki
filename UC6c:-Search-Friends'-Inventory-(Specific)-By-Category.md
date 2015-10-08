@@ -73,9 +73,9 @@ UC6: Browsing Public Items Listed By Friends
 
 **Tests:**
 
-1.Test that the list returned from the system is a list of the specific friend's items by category, in the right order, and is only of public listings
+1.0 Test that the list returned from the system is a list of the specific friend's items by category, in the right order, and is only of public listings
 
-2. Check for connection to server
+2.0 Check for connection to server
 
 3.0 Assert if friends have no publicly listed items
 
