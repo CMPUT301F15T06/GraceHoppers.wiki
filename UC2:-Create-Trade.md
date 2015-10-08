@@ -32,7 +32,7 @@ The borrower views his friend's item inventory and press the "create a trade" bu
      
 **Basic Flow:**
 
-1. The borrower views his friend's item inventory and presses the "create a trade" option under his friend's item inventory  
+1. The borrower views his friend's item inventory and chooses the "create trade" option under his friend's item inventory  
 2. System checks whether the owner is the borrower's friend     
 3. The borrower enters information about 
    a:the items he wants to borrow   (necessary)    
@@ -40,12 +40,12 @@ The borrower views his friend's item inventory and press the "create a trade" bu
    c:expense information            (necessary)   
    d:other notes                    (optional)   
    and press save upon completion    
-4. System stores data of trade request into file (server??)    
+4. System stores data of trade request onto server    
 5. System adds new trade request into borrower's and owner's trade list   
 8. System notifies owner there is new trade request    
 
 **Exceptions:**  
-2.0 The item inventory belongs to the person that is not the borrower's friend.  
+2.0 The item inventory belongs to a person that is not the borrower's friend.  
    -2.1: System notifies the borrower that he cannot trade with the owner    
 3.0 Text missing in one or more of necessary fields    
    -3.1: System notifies the borrower to complete necessary information   
