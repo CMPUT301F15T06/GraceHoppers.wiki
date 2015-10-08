@@ -4,7 +4,7 @@ Users can browse the history of their trades involving themselves
 
 **Use Case Name:**
 
-browseMyTradeHistory
+BrowseMyTradeHistory
 
 **Primary Actor:**
 
@@ -67,3 +67,102 @@ On success, a user will be able to browse their personal trading history, which 
 UC6: Browsing Public Items Listed By Friends
 
 **Tests:**
+
+1.0 Test if history list returns only the history of the user (personal)
+
+1.1 Check that nothing is returned for a user with no history
+
+2.0 Check connection to server
+
+```
+
+public BrowseMyTradeHistory extends ActivityInstrumentationTestCase{
+
+//this constructor tests if the list returned holds public items and if it has returned in the right order
+public void testBrowseMyTradeHistory(){
+
+DataModel datamodel = new DataModel(); //for saving/loading/etc
+
+//create two accounts to create items with
+
+Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
+testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 0, public, 0); //assume adds to a list created in testAccount class
+testAccounta.addItem("Nice Book", testAccounta.getUsername(), 1, 5, 0, public, 0);
+testAccounta.addItem("Amazing Book", testAccounta.getUsername(), 1, 5, 0, public, 0);
+dataModel.save(testAccounta.items()); //storing the list inside the Account class
+
+Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
+testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 0, public, 0); //assume adds to a list created in testAccount class
+dataModel.save(testAccountb.items()); //storing the list inside the Account class
+
+Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
+testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 0, public, 0); //assume adds to a list created in testAccount class
+dataModel.save(testAccountc.items); //storing the list inside the Account class
+
+Account testAccountd = new Account("George", "george@ualberta.ca", "Georgeville");
+testAccountd.addItem("My Book", testAccountd.getUsername(), 1, 4, 0, public, 0); //assume adds to a list created in testAccount class
+dataModel.save(testAccountd.items); //storing the list inside the Account class
+
+//be each other's friends
+
+testAccounta.addFriend(testAccountb);
+testAccounta.addFriend(testAccountc);
+testAccounta.addFriend(testAccountd);
+
+//have testAccounta trade with b,c, and d
+
+testAccounta.createTrade(testAccountb, "Spooky Book", "Cool Book", "5.00", 0); //this is very mocked up; will need to be more specific once we set up the createTrade function
+testAccounta.createTrade(testAccountc, "Horton Hears a Who", "Nice Book", "5.00", 0);
+testAccounta.createTrade(testAccountd, "My Book", "Amazing Book", "5.00", 0);
+
+//accept trades on other end
+
+testAccountb.acceptTrade(testAccounta.currentTrade, "Cool Book"); //again, very mocked up
+testAccountc.declineTrade(testAccounta.currentTrade, "Nice Book");
+testAccountd.acceptTrade(testAccounta.currentTrade, "Amazing Book");
+
+//test retrieval of personal history
+Account historyAccount = new Account("HistoryMan", "history@hotmail.com", "Hinton");
+historyAccount.items = loadHistory(testAccounta);
+
+//check contents of history, assert it is in the proper order
+
+assertTrue(historyAccount.items.get(0) == testAccounta.items.get(0));
+assertTrue(historyAccount.items.get(1) == testAccountb.items.get(0));
+
+//assert a way to tell that these are history - maybe we will have a boolean for this?
+
+assertTrue(historyAccount.items.get(0).tradeFinished());
+assertTrue(historyAccount.items.get(1).tradeFinished());
+
+}
+
+//this function tests for connectivity
+public void testcheckConnectivity(){
+                    
+MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+          try{mockNetWorkManager.connect();
+          assertTrue(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+       }
+       catch(NetWorkNotAvailableException x){
+            showMessage("Network unavailable, please try again with a better connection"); //will write method for this
+            assertFalse(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+          }//end of catch
+          
+    }
+
+//test to be certain user has no history
+public void testNoHistory{
+ Datamodel datamodel = new Datamodel();
+
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
+ 
+ Account historyList = new Account("person", "person@ualberta.ca", "Neatoville");
+
+ historyList.items = dataModel.loadHistory(myAccount);
+
+ assertTrue(historyList.items.size() ==0);
+}
+
+}
+```
