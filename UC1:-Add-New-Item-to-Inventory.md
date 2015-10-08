@@ -46,13 +46,6 @@ _**Exceptions:**_
 
 _**Test:**_  
 
-1. Get the user input (book information)  
-1.1 Check that all the fields have proper values  
-2. Save the new item information in local memory  
-3. Check connection to server  
-4. Push changes to the Inventory (new Item) to the server
-
-
 ```
 FILE 1 
 public BookListTest extends ActivityinstrumentationTestCase implements MyObserver{  
