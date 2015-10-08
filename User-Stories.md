@@ -47,8 +47,8 @@
 **SS1**: I want each receipt image file to be under 65536 bytes in size.   
 
 #User Stories
-**US**: I should be to specify if I download images or not.   
-**US**: I should be to edit my profile.
+**US1**: I should be to specify if I download images or not.   
+**US2**: I should be to edit my profile.
 
 
 `Questions:`
