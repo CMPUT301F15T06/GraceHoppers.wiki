@@ -89,12 +89,7 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
         try {dataModel.save(testb);
         } catch (AlreadyExistsException e){
 
-            Context context = getApplicationContext();
-            CharSequence text = "Username or email already exists";
-            int duration = Toast.LENGTH_SHORT;
-
-            Toast toast = Toast.makeText(context, text, duration);
-            toast.show();
+            showMessage("username or email already exists"); //will write method for this
 
         }
 
@@ -103,8 +98,23 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
 
         assertfalse(testc==testb);
 
+
+
+        Account testr = new Account();
+        testa.setUsername("");
+        testa.setEmail("");
+        testa.setCity("");
+
+        try {dataModel.save(testr);
+        } catch (BlankFieldException e){
+
+            showMessage("please fill all fields");
+
     }
 
+      assertfalse(dataModel.load() == testr);
+
+}
 
          public void testcheckConnectivity(){
           DataModel dataModel =new DataModel();
@@ -113,23 +123,25 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
           try{mockNetWorkManager.connect();
        }
        catch(NetWorkNotAvailableException x){
-            Context context = getApplicationContext();
-            CharSequence text = "Network error, Information stored";
-            int duration = Toast.LENGTH_SHORT;
-
-            Toast toast = Toast.makeText(context, text, duration);
-            toast.show();
+            showMessage("network unavailable, information saved); //will write method for this
             
-           Account.setUsername(edittext1);
-           Account.setEmail(edittext2);
-           Account.setCity(edittext3);
+           Account.setUsername(getText(edittext1));
+           Account.setEmail(getText(edittext2));
+           Account.setCity(egetText(dittext3));
           
           dataModel.add(testx);
           dataModel.save();
 
           asserttrue(dataModel.load() == testx);
 
+          goToLogin(); //sends user to login page
+
            }
+
+
+    
+
+}
 
 }
 
