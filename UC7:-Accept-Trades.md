@@ -16,12 +16,12 @@ This trade request is within owner's current trade list
 _**Basic Flow**_:   
 1. Owner chooses the "Accept Trade " option   
 2. System prompts owner to comment for how to continue with the trade   
-3. Owner completes comments and presses "ok" option  
+3. Owner completes comments and choose "ok" option  
 4. System sends email with trade and item information related with owner comments to both parties   
 5. System deletes this trade request from current trade list and adds this trade request into trade history for both parties
 
 _**Exceptions**_:    
-4.0 If the owner does not write any comments, system automatically fills comments with "Owner does not leave any comments, please contact owner to know more information"    
+4.0 If the owner does not write any comments, system automatically fill comments with "Owner does not leave any comments, please contact owner for more information"    
 5.0. Owner does not have connection to the server   
   -5.1: System notifies owner that the trade will be accepted when server connection is restored  
   -5.2: System updates trade list (for both parties) when owner gets connectivity. 
