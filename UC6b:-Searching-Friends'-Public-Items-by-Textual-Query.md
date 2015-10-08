@@ -99,34 +99,22 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 
 //create two accounts to create items with
 
-Account testAccounta = new Account(); 
-testAccounta.setUsername("shadownater");
-testAccounta.setEmail("shadownater@hotmail.com");
-testAccounta.setCity("Edmonton");
+Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccounta.items()); //storing the list inside the Account class
 
-Account testAccountb = new Account();
-testAccountb.setUsername("jlovas");
-testAccountb.setEmail("jlovas@ualberta.ca");
-testAccountb.setCity("Edmonton");
+Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountb.items()); //storing the list inside the Account class
 
 
-Account testAccountc = new Account();
-testAccountc.setUsername("someone");
-testAccountc.setEmail("someone@ualberta.ca");
-testAccountc.setCity("Whoville");
+Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, "A dark Dr. Seuss story"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountc.items); //storing the list inside the Account class
 
 //test retrieval of publicly listed items by category - should not return private items from testAccountc
 
-Account publicFriendListByTQuery = new Account();
-publicFriendListByTQuery.setUsername("someone");
-publicFriendListByTQuery.setEmail("someone@ualberta.ca");
-publicFriendListByTQuery.setCity("Whoville");
+Account publicFriendListByTQuery = new Account("MyName", "myName@hotmail.com", "Calgary");
 
 //make friends with testAccounta,b,c,d
 
@@ -153,40 +141,25 @@ public void testTextualWithinCategory(){
 
 //create accounts with items within a category and have textual descriptions/names
 
-Account testAccounta = new Account(); 
-testAccounta.setUsername("shadownater");
-testAccounta.setEmail("shadownater@hotmail.com");
-testAccounta.setCity("Edmonton");
+Account testAccounta = new Account("Hue", "Hue@hotmail.com", "GP"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccounta.items()); //storing the list inside the Account class
 
-Account testAccountb = new Account();
-testAccountb.setUsername("jlovas");
-testAccountb.setEmail("jlovas@ualberta.ca");
-testAccountb.setCity("Edmonton");
+Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountb.items()); //storing the list inside the Account class
 
-Account testAccountc = new Account();
-testAccountc.setUsername("someone");
-testAccountc.setEmail("someone@ualberta.ca");
-testAccountc.setCity("Whoville");
+Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 3, public, "A dark Dr. Seuss story"); //assume adds to a list, 3= a category represented like an enum 
 dataModel.save(testAccountc.items); //storing the list inside the Account class
 
-Account testAccountd = new Account();
-testAccountd.setUsername("Joe");
-testAccountd.setEmail("joe@ualberta.ca");
-testAccountd.setCity("Whoville");
+Account testAccountd = new Account("Joe", "joe@ualberta.ca", "Whoville");
 testAccountd.addItem("Windchimes", testAccountd.getUsername(), 1, 4, 6, private, "A dark sounding sound"); //assume adds to a list, 3= a category represented like an enum 
 dataModel.save(testAccountd.items); //storing the list inside the Account class
 
 //test retrieval of publicly listed items by textual query and category - should not return private items from testAccountc
 
-Account publicFriendListByTQC = new Account();
-publicFriendListByTQC.setUsername("someone");
-publicFriendListByTQC.setEmail("someone@ualberta.ca");
-publicFriendListByTQC.setCity("Whoville");
+Account publicFriendListByTQC = new Account("Birdman", "Birdman@hotmail.com", "Birdcity");
 
 //make friends with testAccounta,b,c,d
 
@@ -203,7 +176,7 @@ assertTrue(publicFriendListByTQC.items.get(0) == testAccountb.items.get(0));
 //assert that the privately listed item is not listed
 
 assertTrue(publicFriendListByTQC.items.size() == 1);
-Account privateList = new Account();
+Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
 privateList.items = dataModel.loadPrivate();
 assertTrue(privateList.items.get(0) == testAccountd.items.get(0));
 assertTrue(privateList.items.size() == 1);
@@ -212,10 +185,6 @@ assertTrue(privateList.items.size() == 1);
 
 //this function tests for connectivity
 public void testcheckConnectivity(){
-DataModel dataModel =new DataModel();
-//create two accounts to create items with
-
-Account testAccounta = new Account(); 
                     
 MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
           try{mockNetWorkManager.connect();
@@ -230,11 +199,7 @@ MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
 
 //test for if the user has no friends
 public void testNoFriends(){
- Account myAccount = new Account();
- Account myAccount = new Account();
- myAccount.setUsername("jlovas");
- myAccount.setEmail("jlovas@ualberta.ca");
- myAccount.setCity("Edmonton");
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
  assertTrue(myAccount.numFriends()==0);
 }
 
@@ -242,25 +207,16 @@ public void testNoFriends(){
 public void testNoPublicTQItems{
  Datamodel datamodel = new Datamodel();
 
- Account myAccount = new Account();
- myAccount.setUsername("jlovas");
- myAccount.setEmail("jlovas@ualberta.ca");
- myAccount.setCity("Edmonton");
-
- Account friendAccount = new Account();
- friendAccount.setUsername("friend");
- friendAccount.setEmail("friend@ualberta.ca");
- friendAccount.setCity("Neatoville");
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
+ 
+ Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
  friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, "A dark tale by Dr. Seuss"); //7= category bu enum value
  dataModel.save(friendAccount.items); 
 
  myAccount.addFriend(friendAccount);
 
- Account publicTQFriendList = new Account();
- publicTQFriendList.setUsername("person");
- publicTQFriendList.setEmail("person@ualberta.ca");
- publicTQFriendList.setCity("Neatoville");
-
+ Account publicTQFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
+ 
  publicTQFriendList.items = dataModel.loadPublicFriend("Dark");
 
  assertTrue(publicTQFriendList.items.size() ==0);
