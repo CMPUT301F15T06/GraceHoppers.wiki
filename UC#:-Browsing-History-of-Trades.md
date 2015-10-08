@@ -40,29 +40,25 @@ On success, a user will be able to browse their personal trading history, which 
 
 **Basic Flow:**
 
-1. User is on their profile
+1.0 User is on their profile and taps to view history of trades
 
-2. The user taps to view history of trades
+2.0 The system is prompted to return a certain size of list of the history of the user's trades
 
-3. The server is prompted to return a certain size of list of the history of the user's trades
+3.0 The user's screen changes to a scrollable list of the history of the user which the user can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
 
-4. The screen changes to a scrollable list of the history of the user
-
-5. The user can browse the history of trades as they appear (listed newest at the top of the screen and oldest at the bottom)
-
-6. As the user scrolls, the list will update with more trades as the server returns more when the user nears the end of the scrollable list
+4.0 The system will update with more trades as the server returns more when the user nears the end of the scrollable list
 
 **Exceptions:**
 
-2.0 No past history of trades
+2.1 No past history of trades
 
 -Display a mock entry stating that the user has not made any trades yet
 
-3.0 No connection to the server upon requesting to browse the history of the user's personal trades
+2.2 No connection to the server upon requesting to browse the history of the user's personal trades
 
 -A popup will appear to inform the user that internet access is required to search the server and to try again when connectivity is restored
 
-6.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
+4.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
 -Display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
 
