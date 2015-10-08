@@ -15,7 +15,7 @@ This trade request is within owner's current trade list
 
 _**Basic Flow**_:   
 1. Owner chooses the "Accept trade " option.  
-2. System delete this trade request from current trade list and add this trade request into trade history (for both borrower and owner)
+2. System deletes this trade request from current trade list and adds this trade request into trade history (for both borrower and owner)
 3. 
 
 _**Exceptions**_:      
