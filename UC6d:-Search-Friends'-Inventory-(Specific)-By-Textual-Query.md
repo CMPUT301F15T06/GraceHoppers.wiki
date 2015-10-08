@@ -59,7 +59,7 @@ On success, a user can browse a specific friends' items matching the searched te
 
 2.1 No connection to the server upon category selection
 
--A popup will appear to inform the user that internet access is required to search the server and to try again when connectivity is restored
+-System informs the user that internet access is required to search the server and to try again when connectivity is restored
 
 2.2 The specific friend has no items matching the textual query
 
