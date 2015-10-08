@@ -36,7 +36,9 @@ _**Test:**_
 3. Check connection to server  
 4. Push changes to the Inventory (new Item) to the server
 
-``` public addItem extends ActivityinstrumentationTestCase{
+
+```
+public addItem extends ActivityinstrumentationTestCase{
     //This class test the method addItem
 ```
 
