@@ -4,7 +4,7 @@ Users can search friends' publicly listed items by textual query (ie, by item na
 
 **Use Case Name:**
 
-browsePublicByTextualQuery
+BrowsePublicByTextualQuery
 
 **Primary Actor:**
 
