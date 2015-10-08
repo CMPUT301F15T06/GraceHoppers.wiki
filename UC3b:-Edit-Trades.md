@@ -19,9 +19,9 @@ _**Basic Flow**_:
 
 _**Exceptions**_:      
 3.0 If borrower/owner removes all data and leaves empty trade request   
-  -3.1: System creates a toast to show "trade request can not be empty"   
+  -3.1: System notifies that "trade request cannot be empty"   
   -3.2: System continues to check whether the trade request is empty        
-  -3.3: If not empty, continue to 5   
+  -3.3: If not empty, continue to 4     
 4. Owner does not have connection to the server   
   -4.1: System notifies borrower/owner that the trade request will be updated when connection is restored  
   -4.2: System updates trade list (for both parities) when borrower/owner gets connectivity. 
