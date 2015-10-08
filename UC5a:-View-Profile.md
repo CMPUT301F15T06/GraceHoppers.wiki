@@ -4,13 +4,13 @@
 
 **Primary Actor**: owner and borrower  
 
-**Goal**: Allow the owner to view profile of anyone he/she knows through textual search or from friend list   
+**Goal**: Allow the users to view profile of anyone he/she knows through textual search or from friend list   
 
-**Trigger**: Owner searches for a username or opens a profile from friend list  
+**Trigger**: User searches for a username or opens a profile from friend list  
 
-**Precondition**: Owner has logged in    
+**Precondition**: User has logged in    
 
-**Postcondition**: on success, a profile page is displayed   
+**Postcondition**: On success, a profile page is displayed   
 
 **Notes**:  
 -OS13  
