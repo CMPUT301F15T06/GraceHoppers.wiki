@@ -1,5 +1,5 @@
 **Use Case**: Owner deletes attached photograph receipt and re-takes another image.   
-**Use Case Name**: retakeRecipt   
+**Use Case Name**: retakeReceipt   
 **Primary Actor**: Owner   
 **Goal**:  Owner can delete any attached photograph receipt on an item, so that unclear images can be re-taken.   
 **Trigger**: Owner chooses the "re-take photograph" option below photograph receipt of this item    
