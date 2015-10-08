@@ -1,6 +1,6 @@
 **Use Case:**
 
-Users can browse the history of their trades involving themselves 
+Borrowers can browse the history of their trades involving themselves 
 
 **Use Case Name:**
 
@@ -8,27 +8,27 @@ BrowseMyTradeHistory
 
 **Primary Actor:**
 
-User
+Borrower 
 
 **Goal:**
 
-User can browse all personal past trading history on their profile
+Borrower can browse all personal past trading history on their profile
 
 **Trigger:**
 
-User taps a tab on their own profile or another user's to view the trading history
+Borrower taps a tab on their own profile or another borrower'sto view the trading history
 
 **Precondition:**
 
-User must be logged in to browse history
+Borrower must be logged in to browse history
 
-User must have connection to the server
+Borrower must have connection to the server
 
-User wants to see the history of themselves
+Borrower wants to see the history of themselves
 
 **Postcondition:**
 
-On success, a user will be able to browse their personal trading history, which includes trades that have been completed and trades that have been cancelled
+On success, a borrower will be able to browse their personal trading history, which includes trades that have been completed and trades that have been cancelled
 
 **Notes:**
 
@@ -40,27 +40,27 @@ On success, a user will be able to browse their personal trading history, which 
 
 **Basic Flow:**
 
-1.0 User is on their profile and taps to view history of trades
+1.0 Borrower is on their profile and taps to view history of trades
 
-2.0 The system is prompted to return a certain size of list of the history of the user's trades
+2.0 The system is prompted to return a certain size of list of the history of the borrower's trades
 
-3.0 The user's screen changes to a scrollable list of the history of the user which the user can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
+3.0 The borrower's screen changes to a scrollable list of the history of the borrower which the borrower can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
 
-4.0 The system will update with more trades as the server returns more when the user nears the end of the scrollable list
+4.0 The system will update with more trades as the server returns more when the borrower nears the end of the scrollable list
 
 **Exceptions:**
 
 2.1 No past history of trades
 
--Display a mock entry stating that the user has not made any trades yet
+-System displays a mock entry stating that the borrower has not made any trades yet
 
-2.2 No connection to the server upon requesting to browse the history of the user's personal trades
+2.2 No connection to the server upon requesting to browse the history of the borrower personal trades
 
--System informs the user that connection is required to search the server and to try again when connectivity is restored
+-System notifies the borrower that connection is required to search the server and to try again when connectivity is restored
 
 4.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
--System display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
+-System display what is returned, at the end have a mock list entry that indicates the end of the entries to the borrower 
 
 **Extends:**
 
@@ -68,9 +68,9 @@ UC6: Browsing Public Items Listed By Friends
 
 **Tests:**
 
-1.0 Test if history list returns only the history of the user (personal)
+1.0 Test if history list returns only the history of the borrower(personal)
 
-1.1 Check that nothing is returned for a user with no history
+1.1 Check that nothing is returned for a borrower with no history
 
 2.0 Check connection to server
 
@@ -151,7 +151,7 @@ MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
           
     }
 
-//test to be certain user has no history
+//test to be certain borrower has no history
 public void testNoHistory{
  Datamodel datamodel = new Datamodel();
 
