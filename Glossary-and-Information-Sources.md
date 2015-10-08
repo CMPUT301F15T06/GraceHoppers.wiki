@@ -9,7 +9,7 @@ Definitions:
 **Username**: identity of user on this app     
 **login**: page where application asks user for _username_ and password     
 **logout**: user choose to stop     
-**picture**:     
+**picture**: A representation of someone/something/somewhere in the form of a photograph or drawing.     
 **profile**: attached to a _username_, includes      
 **name**: title of the item         
 **quantity**: number of the same _item_ that the owner owns      
@@ -36,7 +36,7 @@ Definitions:
 -Tools/DIY
          
 **item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments             **inventory**: a list of items that the _owner_ owns   
-**friend**:    
+**friend**: Someone the _user_ adds on their account to view their items and potentially trade with     
 **sysadmin**: a management _user_ for the application   
 **System**: See sysadmin   
 **local system**: local resources that exist on the user's device   
