@@ -54,8 +54,6 @@ _**Test:**_
 
 
 ```
-
-```
 FILE 1 
 public BookListTest extends ActivityinstrumentationTestCase implements MyObserver{  
     //This class test the methods (here AddItem) of account.bookList
@@ -92,6 +90,9 @@ public abstract class Book extends Object{
     private String comments;  
     
     public Book(){  
+        this.setTitle();  
+        this.setTitle();  
+        this.setTitle();  
         this.setTitle();  
         this.setTitle();  
 
