@@ -69,21 +69,14 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
     public void testSaveAccount(){ //tests whether a file saved or not under certain circumstances
         //first circumstance: duplicate username and/or email
         DataModel dataModel =new DataModel();
-        Account testa = new Account();
-        testa.setUsername("cmput301");
-        testa.setEmail("cmput301@ualberta.ca");
-        testa.setCity("Edmonton");
-
-        
+        Account testa = new Account(cmput301, cmput301@ualberta.ca, Edmonton);
+               
         dataModel.save(testa);
 
         asserttrue(dataModel.load() == testa);
 
-        Account testb = new Account();
-        testb.setUsername("cmput301");
-        testb.setEmail("cmput301@ualberta.ca");
-        testb.setCity("Edmonton");
-        
+        Account testb = new Account(cmput301, cmput301@ualberta.ca, Edmonton);
+              
 
         try {dataModel.save(testb);
         } catch (AlreadyExistsException e){
@@ -99,11 +92,8 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
 
 
 
-        Account testr = new Account();
-        testr.setUsername("");
-        testr.setEmail("");
-        testr.setCity("");
-
+        Account testr = new Account("","","");
+        
         try {dataModel.save(testr);
         } catch (BlankFieldException e){
 
