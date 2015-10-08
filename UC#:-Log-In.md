@@ -33,10 +33,12 @@ On success the user should be logged in be directed to the start page
 **Exceptions:**   
 3.0 User does not have connection to the server and had used this username on current device in the past   
 -3.1: System notifies owner of login error due to connection   
--3.2: System continues to step 4   
+-3.2: System returns to step 2   
 4.0 Username does not exist   
 -4.1: System notifies the user that searched username does not exist   
 -4.2: Go back to step 2  
 
 **Test:**
 
+1. That the username exists
+2. That the user can log in with an existing username
