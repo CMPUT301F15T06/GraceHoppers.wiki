@@ -167,7 +167,7 @@ publicFriendListByTQC.addFriend(testAccounta);
 publicFriendListByTQC.addFriend(testAccountb);
 publicFriendListByTQC.addFriend(testAccountc);
 publicFriendListByTQC.addFriend(testAccountd);
-publicFriendListByTQC.items = dataModel.loadPublicFriend("Dark"); //assuming some form of passing to match the textual query
+publicFriendListByTQC.items = dataModel.loadPublicFriend(6, "Dark"); //assuming some form of passing to match the textual query
 
 //check contents of public list by matching textual query + category - b should be the only one in the list
 
