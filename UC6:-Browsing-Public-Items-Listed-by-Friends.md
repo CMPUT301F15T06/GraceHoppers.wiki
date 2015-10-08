@@ -132,6 +132,26 @@ assertTrue(publicFriendList.items.size() == 2);
 Account privateList = new Account();
 privateList.items = dataModel.loadPrivate();
 assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
+}
+
+public void testcheckConnectivity(){
+DataModel dataModel =new DataModel();
+          //create two accounts to create items with
+
+          Account testAccounta = new Account(); 
+                    
+          MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+          try{mockNetWorkManager.connect();
+          assertTrue(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+       }
+       catch(NetWorkNotAvailableException x){
+            showMessage("Network unavailable, please try again with a better connection"); //will write method for this
+            assertFalse(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+          }//end of catch
+          
+    }
+
+public void testNoFriends(){
 
 }
 
