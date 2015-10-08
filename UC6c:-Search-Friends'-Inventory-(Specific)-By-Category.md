@@ -4,7 +4,7 @@ Users can  navigate to their friends' pages and search their publicly listed ite
 
 **Use Case Name:**
 
-browseFriendByCategory
+BrowseFriendByCategory
 
 **Primary Actor:**
 
@@ -45,31 +45,25 @@ On success, a user can browse a specific friends' items listed under the specifi
 
 **Basic Flow:**
 
-1. User is on a friend's page of publicly listed items (assume user has successfully navigated here)
+1.0 User is on a friend's page of publicly listed items (assume user has successfully navigated here) and taps a small drop-down menu which expands so the user can read it and picks one category from the pre-listed ten available
 
-2. The user taps a small drop-down menu which expands so the user can read it
+2.0 The system fetches the particular category among the friend's public items and displays a list of chosen category items    
 
-3. The user picks one category from the pre-listed ten available
+3.0 The user's screen changes to a scrollable list of the chosen category's items where the user can browse a specific friends' category of items as they appear (listed newest at the top of the screen and oldest at the bottom)
 
-4. System displays a list of chosen category items    
-
-5. The screen changes to a scrollable list of the chosen category's items       
-
-6. The user can browse a specific friends' category of items as they appear (listed newest at the top of the screen and oldest at the bottom)
-
-7. As the user scrolls, the list will update with more items as the server returns more when the user nears the end of the scrollable list
+4.0 The system will update with more items as the server returns more when the user nears the end of the scrollable list
 
 **Exceptions:**
 
-3.0 No connection to the server upon category selection
+2.1 No connection to the server upon category selection
 
 -A popup will appear to inform the user that internet access is required to search the server and to try again when connectivity is restored
 
-4.0 The specific friend has no items listed in that category
+2.2 The specific friend has no items listed in that category
 
 -If no public items are currently up for trade in chosen category by the specific friend, in list area have a mock listing telling the user there are no items listed in that category
 
-6.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
+4.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
 -Display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
 
