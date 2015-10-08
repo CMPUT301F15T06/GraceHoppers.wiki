@@ -99,7 +99,7 @@ testAccounta.setUsername("shadownater");
 testAccounta.setEmail("shadownater@hotmail.com");
 testAccounta.setCity("Edmonton");
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, 0); //assume adds to a list created in testAccount class
-dataModel.save(testAccountb.items()); //storing the list inside the Account class
+dataModel.save(testAccounta.items()); //storing the list inside the Account class
 
 Account testAccountb = new Account();
 testAccountb.setUsername("jlovas");
