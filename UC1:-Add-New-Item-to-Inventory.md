@@ -77,10 +77,31 @@ public BookListTest extends ActivityinstrumentationTestCase implements MyObserve
         assertTrue(books.hasItem(book));  
         notifyObservers();  
     }  
-
-FILE 2   
-
 ```
 
+BookList is composed of objects <Book>. The following are attributes and methods in the Book class.  
 
+```
+public abstract class Book extends Object{  
+    private String title;  
+    private String author;   
+    private int quantity;  
+    private String category;  
+    private int quality;   
+    private boolean private;  
+    private String comments;  
     
+    public Book(){  
+        this.setTitle();  
+        this.setTitle();  
+
+
+    //The input for these methods comes from findbyView(R.id.__)
+    public void setTitle(){...}  
+    public void setAuthor(){...}  
+    public void setQuantity(){...}  
+    public void setCategory(){...}  
+    public void setQuality(){...}  
+    public void setPrivate(){...} 
+    public void setComments(){...}   
+```
