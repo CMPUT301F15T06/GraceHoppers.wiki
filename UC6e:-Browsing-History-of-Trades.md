@@ -56,11 +56,11 @@ On success, a user will be able to browse their personal trading history, which 
 
 2.2 No connection to the server upon requesting to browse the history of the user's personal trades
 
--A popup will appear to inform the user that internet access is required to search the server and to try again when connectivity is restored
+-System informs the user that connection is required to search the server and to try again when connectivity is restored
 
 4.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
--Display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
+-System display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
 
 **Extends:**
 
