@@ -56,10 +56,7 @@ public class LogInTest extends ActivityInstrumentationTestCase2{
 //check to see if a username exists
 DataModel dataModel =new DataModel();
 username_input= "cmput301";
-Account testa = new Account();
-testa.setUsername(username_input);
-testa.setEmail("cmput301@ualberta.ca");
-testa.setCity("Edmonton");
+Account testa = new Account(username_input,cmput301@ualberta.ca,Edmonton);
 dataModel.save(testa); //saving it to the server
 
 assertTrue(checkAccountDBS(username_input));
