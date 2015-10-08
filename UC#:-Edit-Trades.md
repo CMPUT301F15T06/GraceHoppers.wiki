@@ -12,17 +12,14 @@ On success this trade request is updated in current trade list(for both parties)
 -BS7     
 
 _**Basic Flow**_:   
-1. Borrower/Owner chooses the "edit trade " option.  
-2. 
-
-
-
-
-2. System deletes this trade request from current trade list and add this trade request into trade history (for both borrower and owner)
+1. Borrower/Owner chooses the "edit trade " option.    
+2. System allows borrower/owner to edit trade request  
+3. Borrower/Owner edits trade request and press "Ok" option  
+4. System updates the trade request in current trade list of both borrower and owner  
 
 _**Exceptions**_:      
-2. Owner does not have connection to the server   
-  -2.1: System notifies owner that the trade will be declined when server connection is restored  
-  -2.2: System updates trade list (for owner and borrower) when owner gets connectivity. 
+4. Owner does not have connection to the server   
+  -4.1: System notifies borrower/owner that the trade request will be updated when connection is restored  
+  -4.2: System updates trade list (for both parities) when borrower/owner gets connectivity. 
 
 _**Test**_
