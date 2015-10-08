@@ -27,7 +27,7 @@ _**Exceptions**_:
 -2.2 System continues to step 3    
 3.0 The photo does not exist  
 -3.1 System notifies the user that there is no photo for the item at the end of the description  
--3.2 System returns the description without photo
+-3.2 System returns the description without photo   
 -3.3 System continues to step 4
  
 
