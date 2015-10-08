@@ -1,4 +1,4 @@
-**Use Case**: owner removes a item from item inventory     
+**Use Case**: owner removes an item from item inventory     
 **Use Case Name**: removeItem      
 **Primary Actor**: Owner  
 **Goal**: Owner can remove an item from his inventory   
