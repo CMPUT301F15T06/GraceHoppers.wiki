@@ -18,13 +18,17 @@
 _**Basic Flow**_:  
 1.User chooses to view the item description     
 2.Systems request data from server including the photos   
-3.System directs the owner to the item description page   
-4.System attaches the photos to the end of the description   
+3.System attaches the photos to the end of the description   
+4.System directs the owner to the item description page  
 
 _**Exceptions**_:  
-2.0 The photo does not exist  
--2.1 System notifies the user that there is no photo for the item at the end of the description  
--2.2 System returns the description without photo   
+2.0 Owner does not have connection to the server  
+-2.1 System requests item data from local server instead   
+-2.2 System continues to step 3    
+3.0 The photo does not exist  
+-3.1 System notifies the user that there is no photo for the item at the end of the description  
+-3.2 System returns the description without photo
+-3.3 System continues to step 4
  
 
 Test:
