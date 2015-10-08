@@ -1,6 +1,6 @@
 **Use Case:**
 
-Users can search friends' publicly listed items by one of ten categories at a time
+Borrower can search friends' publicly listed items by one of ten categories at a time
 
 **Use Case Name:**
 
@@ -8,29 +8,29 @@ BrowsePublicByCategory
 
 **Primary Actor:**
 
-User
+Borrower 
 
 **Goal:**
 
-User can browse friends' public items by a category to find something he/she wants to trade for
+Borrower can browse friends' public items by a category to find something he/she wants to trade for
 
 **Trigger:**
 
-User picks from a list of the 10 categories
+Borrower picks from a list of the 10 categories
 
 **Precondition:**
 
-User must be logged in to browse
+Borrower must be logged in to browse
 
-User must have at least one friend
+Borrower must have at least one friend
 
-User must have connection to the server
+Borrower must have connection to the server
 
-User wants to browse a particular category
+Borrower wants to browse a particular category
 
 **Postcondition:**
 
-On success, a user can browse friends' items listed under the specific category picked to potentially trade with
+On success, a borrower can browse friends' items listed under the specific category picked to potentially trade with
 
 **Notes:**
 
@@ -43,23 +43,23 @@ On success, a user can browse friends' items listed under the specific category 
 
 **Basic Flow:**
 
-1.0 User is on the screen of publicly listed items (assume user has successfully navigated here) and taps a small drop-down menu which expands so the user can read it and picks one category from the pre-listed ten available
+1.0 Borrower is on the screen of publicly listed items (assume user has successfully navigated here) and taps a small drop-down menu which expands so the user can read it and picks one category from the pre-listed ten available
 
 2.0 The system is prompted to return a certain size of list of chosen category items for displaying to the user
 
-3.0 The user's screen changes to a scrollable list of the chosen category's items listed by their owners which the user can browse the category items as they appear (listed newest at the top of the screen and oldest at the bottom)
+3.0 The borrower's screen changes to a scrollable list of the chosen category's items listed by their owners which the user can browse the category items as they appear (listed newest at the top of the screen and oldest at the bottom)
 
 4.0 The system will update with more items when the user nears the end of the scrollable list
 
 **Exceptions:**
 
-1.0 User has no friends
+1.0 Borrower has no friends
 
 -A mock item will appear in the list of items to tell the user that they have no friends yet and to add someone to view potential trades
 
 2.0 No connection to the server upon category selection
 
--A popup will appear to inform the user that internet access is required to search the server and to try again when connectivity is restored
+-System notifies the borrower that internet access is required to search the server and to try again when connectivity is restored
 
 3.0 Friends have no items listed in that category
 
