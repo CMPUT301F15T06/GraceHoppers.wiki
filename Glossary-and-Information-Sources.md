@@ -13,7 +13,28 @@ Definitions:
 **profile**: attached to a _username_, includes      
 **name**: title of the item         
 **quantity**: number of the same _item_ that the owner owns      
-**category**: one of 10 types of _items_          
+**category**: one of 10 types of _items:_ 
+
+-Hardback
+
+-Paperback
+
+-Audio
+
+-Comics
+
+-Textbook
+
+-Picture Books
+
+-Braille
+
+-Reference
+
+-Recipe
+
+-Tools/DIY
+         
 **item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments             **inventory**: a list of items that the _owner_ owns   
 **friend**:    
 **sysadmin**: a management _user_ for the application   
