@@ -38,6 +38,7 @@ Definitions:
 **item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments             **inventory**: a list of items that the _owner_ owns   
 **friend**:    
 **sysadmin**: a management _user_ for the application   
+**System**: See sysadmin
 **local system**: local resources that exist on the user's device   
 **trade**: the exchange of one item for another   
 **browse**: look through items that met the user's specifications   
