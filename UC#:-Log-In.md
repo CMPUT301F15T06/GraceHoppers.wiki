@@ -60,9 +60,13 @@ Account testa = new Account();
 testa.setUsername(username_input);
 testa.setEmail("cmput301@ualberta.ca");
 testa.setCity("Edmonton");
-dataModel.save(testa);
+dataModel.save(testa); //saving it to the server
 
-       try{(checkAccountDBS(username_input)); //check the database of accounts for this username
+assertTrue(checkAccountDBS(username_input));
+
+username_input2= "funtimes";
+
+       try{(checkAccountDBS(username_input2)); //check the database of accounts for this username
 }    catch(UsernameNotFoundException e){
        showmessage("username does not exist");
        goToLogin(); //sends user to login page
