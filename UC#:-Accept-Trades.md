@@ -2,7 +2,7 @@
 **Use Case Name**: acceptTrades  
 **Primary Actor**: Owner     
 **Goal**: Owner can accept trades     
-**Trigger**: Owner chooses the "accept trade" option when viewing this trade request     
+**Trigger**: Owner chooses the "Accept Trade" option when viewing this trade request     
 **Precondition**:   
 This trade request is within owner's current trade list    
 **Postcondition**:     
@@ -14,7 +14,7 @@ This trade request is within owner's current trade list
 -OS19
 
 _**Basic Flow**_:   
-1. Owner chooses the "Accept trade " option.  
+1. Owner chooses the "Accept Trade " option.  
 2. System deletes this trade request from current trade list and adds this trade request into trade history (for both borrower and owner)
 3. 
 
