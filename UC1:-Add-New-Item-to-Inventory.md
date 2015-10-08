@@ -67,7 +67,8 @@ public BookListTest extends ActivityinstrumentationTestCase implements MyObserve
     testAccount.signup();  
     assertTrue(accounts.contains(testAccount));   
 
-    //The Items are in BookList (ArrayList<Book>) (much like TweetList is an ArrayList<Tweet>)  
+    //The Items are in BookList (ArrayList<Book>)  
+    //(much like TweetList is an ArrayList<Tweet>)   
     //There are many methods in BookList (ie. addItem, delete, hasItem, etc)   
     //But we only want to test AddItem  here, so other methods not included
     public void testAddItem(Book book){
