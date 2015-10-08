@@ -110,10 +110,12 @@ public void testCheckBlankFields(){
         dataModel.save(firstAccount.items());
 
         Account secAccount = new Account("Homura", "hh@hotmail.com", "Place");
-        secAccount.addItem("Cool Book", secAccount.getUsername(), 1, 5, 0, public, 0);
+        secAccount.addItem("Romantic Book", secAccount.getUsername(), 1, 5, 0, public, 0);
         dataModel.save(secAccount.items());
 
-        firstAccount.createTrade(secAccount, "", "", "", 0); 
+        firstAccount.addFriend(secAccount); 
+
+        firstAccount.createTrade(secAccount, "Cool Book", "Romantic Book", "5.00", 0);
 
         try {dataModel.saveTrade(firstAccount);
         } catch (BlankFieldException e){
