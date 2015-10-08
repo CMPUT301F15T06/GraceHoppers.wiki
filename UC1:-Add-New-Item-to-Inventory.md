@@ -33,4 +33,12 @@ _**Exceptions:**_
     -6.1: System notifies owner to choose a quality rate or category    
 
 
-_**Test:**_
+_**Test:**_  
+
+1. Get the user input (book information)  
+1.1 Check that all the fields have proper values  
+2. Save the new item information in local memory  
+3. Check connection to server  
+4. Push changes to the Inventory (new Item) to the server
+4. 
+1. 
