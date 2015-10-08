@@ -52,7 +52,7 @@ public class LogInTest extends ActivityInstrumentationTestCase2{
         super(LogIn.class);
     }
 
-public void testLogIn(){
+       public void testLogIn(){
 //check to see if a username exists
 DataModel dataModel =new DataModel();
 username_input= "cmput301";
@@ -62,12 +62,27 @@ testa.setEmail("cmput301@ualberta.ca");
 testa.setCity("Edmonton");
 dataModel.save(testa);
 
-try{(checkAccountDBS(username_input)); //check the database of accounts for this username
-} catch(UsernameNotFoundException e){
-showmessage("username does not exist");
-goToLogin(); //sends user to login page
+       try{(checkAccountDBS(username_input)); //check the database of accounts for this username
+}    catch(UsernameNotFoundException e){
+       showmessage("username does not exist");
+       goToLogin(); //sends user to login page
 
 }
+
+public void testcheckConnectivity(){
+        //stop users from signing in if theres no network
+        DataModel dataModel =new DataModel();
+        MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+        try{mockNetWorkManager.connect();
+        }
+        catch(NetWorkNotAvailableException x){
+            showMessage("network unavailable"); //will write method for this
+
+            goToLogin(); //sends user to login page
+
+        }
+
+    }
 
 }
 
