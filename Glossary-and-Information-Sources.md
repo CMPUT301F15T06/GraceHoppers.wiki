@@ -35,7 +35,7 @@ Definitions:
 
 -Tools/DIY
          
-**item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments             **inventory**: a list of items that the _owner_ owns   
+**item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments             **inventory**: a list of items that the _owner_ owns      
 **friend**: Someone the _user_ adds on their account to view their items and potentially trade with     
 **sysadmin**: a management _user_ for the application   
 **System**: See sysadmin   
