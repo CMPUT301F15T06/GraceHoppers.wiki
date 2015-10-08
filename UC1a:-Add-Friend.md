@@ -29,7 +29,7 @@ _**Exceptions**_:
 -5.2: System stores friend on the local system   
 -5.3: System continues to step 6   
 
-_**Test**_
+_**Test**_  
 1. Successfully add a friend  
 2.Check network connection  
 3.
