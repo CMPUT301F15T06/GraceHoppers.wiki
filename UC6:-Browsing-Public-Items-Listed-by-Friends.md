@@ -4,7 +4,7 @@ Users browse the items friends have put up for trade publicly
 
 **Use Case Name:**
 
-browsePublic
+BrowsePublic
 
 **Primary Actor:**
 
