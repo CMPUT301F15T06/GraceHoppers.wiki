@@ -4,7 +4,7 @@ Users can search friends' publicly listed items by one of ten categories at a ti
 
 **Use Case Name:**
 
-browsePublicByCategory
+BrowsePublicByCategory
 
 **Primary Actor:**
 
