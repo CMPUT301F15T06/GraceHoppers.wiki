@@ -9,7 +9,7 @@
 -OS1   
 -OS5   
 _**Basic Flow**_:    
-1. Find item in inventory and select Info  
+1. User find item in inventory and select Info  
 2. System requests item data from the server    
 3. System directs the owner to the item's info page  
 4. Owner select edit to edit this item  
