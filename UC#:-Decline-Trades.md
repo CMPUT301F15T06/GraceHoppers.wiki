@@ -12,7 +12,7 @@ On success this trade request is moved from current trade list to trade history(
 
 _**Basic Flow**_:   
 1. Owner chooses the "decline trade " option.  
-2. System delete this trade request from current trade list and add this trade request into trade history (for both borrower and owner)
+2. System deletes this trade request from current trade list and add this trade request into trade history (for both borrower and owner)
 
 _**Exceptions**_:      
 2. Owner does not have connection to the server   
