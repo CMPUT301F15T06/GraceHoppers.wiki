@@ -3,7 +3,7 @@
 the borrower wants to offer a trade with a friend
 
 **Use Case Name:**
-createTrade
+CreateTrade
 
 **Primary Actor:** 
 the borrower
