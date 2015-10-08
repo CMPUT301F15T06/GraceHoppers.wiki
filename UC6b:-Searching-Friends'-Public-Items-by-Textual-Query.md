@@ -1,6 +1,6 @@
 **Use Case:**
 
-Users can search friends' publicly listed items by textual query (ie, by item name or description)
+Borrowers can search friends' publicly listed items by textual query (ie, by item name or description)
 
 **Use Case Name:**
 
@@ -8,29 +8,29 @@ BrowsePublicByTextualQuery
 
 **Primary Actor:**
 
-User
+Borrower
 
 **Goal:**
 
-User can browse friends' public items by a typed textual query to find something he/she wants to trade for
+Borrower can browse friends' public items by a typed textual query to find something he/she wants to trade for
 
 **Trigger:**
 
-User uses a search bar located on the browse public listings screen and enters what they would like to search for
+Borrower uses a search bar located on the browse public listings screen and enters what they would like to search for
 
 **Precondition:**
 
-User must be logged in to browse
+Borrower must be logged in to browse
 
-User must have at least one friend
+Borrower must have at least one friend
 
-User must have connection to the server
+Borrower must have connection to the server
 
-User wants to browse a specific textual query
+Borrower wants to browse a specific textual query
 
 **Postcondition:**
 
-On success, a user can browse items listed under the query they searched to potentially trade with
+On success, the borrower can browse items listed under the query they searched to potentially trade with
 
 **Notes:**
 
@@ -44,21 +44,21 @@ On success, a user can browse items listed under the query they searched to pote
 
 **Basic Flow:**
 
-1.0 User is on the screen of friends' publicly listed items (assume user has successfully navigated here) and uses a search bar located on the friends' publicly listed items screen to begin typing a query
+1.0 Borrower is on the screen of friends' publicly listed items (assume user has successfully navigated here) and uses a search bar located on the friends' publicly listed items screen to begin typing a query
 
-1.1. The user may be searching for a textual query after they have chosen a category (ie, they are searching within a category). This narrows the search within the category.
+1.1. The borrower may be searching for a textual query after they have chosen a category (ie, they are searching within a category). This narrows the search within the category.
 
 2.0 The system is prompted to return a certain size of list of the specific textual query items for displaying to the user, found by matching either name or item description
 
-3.0 The user's screen changes to a scrollable list of the textual query items listed by their owners (the user's friends) which the user can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
+3.0 The borrower's screen changes to a scrollable list of the textual query items listed by their owners (the user's friends) which the user can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
 
 4.0 The system will update with more items as the user nears the end of the scrollable list
 
 **Exceptions:**
 
-1.0 User has no friends
+1.0 Borrower has no friends
 
--System notifies the user he does not have friends and to add friends to view potential trades  
+-System notifies the borrower he does not have friends and to add friends to view potential trades  
 
 2.0 No connection to the server upon sending textual query to search for matching items
 
