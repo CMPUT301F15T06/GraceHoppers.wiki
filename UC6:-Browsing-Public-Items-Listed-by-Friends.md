@@ -43,13 +43,11 @@ On success, a user can browse all publicly posted items from their friends to po
 
 1.0 User taps on the screen to initiate viewing of the friends' publicly listed items
 
-2.0 The server is prompted to return a certain size of list of friends' publicly listed items for displaying to the user
+2.0 The system is prompted to return a certain size of list of friends' publicly listed items for displaying to the user
 
-3.0 The screen changes to a scrollable list of friends' public items listed by the user's friends
+3.0 The user's screen changes to a scrollable list of friends' public items listed by the user's friends which the user can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
 
-4.0 The user can browse friends' public items as they appear (listed newest at the top of the screen and oldest at the bottom)
-
-5.0 As the user scrolls, the list will update with more items as the server returns more when the user nears the end of the scrollable list
+4.0 The system will update with more items as the server returns more when the user nears the end of the scrollable list
 
 **Exceptions:**
 
@@ -65,7 +63,7 @@ On success, a user can browse all publicly posted items from their friends to po
 
 -If no items currently up for trade publicly, in list area have a mock listing asking the user if they would like to put an item up for trade
 
-5.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
+4.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
 -Display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
 
