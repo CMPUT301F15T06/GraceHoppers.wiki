@@ -77,3 +77,194 @@ On success, a user can browse items listed under the query they searched to pote
 UC6: Browsing Public Items Listed by Friends, and (depending) UC6a: Searching Friends' Public Items by Category
 
 **Tests:**
+
+1.0 Test that the list returned from the system is a list of the items matching the query, in the right order, and is only of public listings
+
+1.1 Test that the list returned from the system is a list of the items matching the query and the category if query is done within a category
+
+2.0 Check for connection to server
+
+3.0 Assert if user has/has no friends
+
+4.0 Assert if friends have no publicly listed items
+
+```
+
+public BrowsePublicByTextualQuery extends ActivityInstrumentationTestCase{
+
+//this constructor tests if the list returned holds public items, if they have returned in the right order, and if they are of the matching query
+public void testBrowsePublicByTextualQuery(){
+
+DataModel datamodel = new DataModel(); //for saving/loading/etc
+
+//create two accounts to create items with
+
+Account testAccounta = new Account(); 
+testAccounta.setUsername("shadownater");
+testAccounta.setEmail("shadownater@hotmail.com");
+testAccounta.setCity("Edmonton");
+testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
+dataModel.save(testAccounta.items()); //storing the list inside the Account class
+
+Account testAccountb = new Account();
+testAccountb.setUsername("jlovas");
+testAccountb.setEmail("jlovas@ualberta.ca");
+testAccountb.setCity("Edmonton");
+testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
+dataModel.save(testAccountb.items()); //storing the list inside the Account class
+
+
+Account testAccountc = new Account();
+testAccountc.setUsername("someone");
+testAccountc.setEmail("someone@ualberta.ca");
+testAccountc.setCity("Whoville");
+testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, "A dark Dr. Seuss story"); //assume adds to a list, 6= a category represented like an enum 
+dataModel.save(testAccountc.items); //storing the list inside the Account class
+
+//test retrieval of publicly listed items by category - should not return private items from testAccountc
+
+Account publicFriendListByTQuery = new Account();
+publicFriendListByTQuery.setUsername("someone");
+publicFriendListByTQuery.setEmail("someone@ualberta.ca");
+publicFriendListByTQuery.setCity("Whoville");
+
+//make friends with testAccounta,b,c,d
+
+publicFriendListByTQuery.addFriend(testAccounta);
+publicFriendListByTQuery.addFriend(testAccountb);
+publicFriendListByTQuery.addFriend(testAccountc);
+publicFriendListByTQuery.items = dataModel.loadPublicFriend("Dark"); //assuming some form of passing to match the textual query
+
+//check contents of public list, assert it is in the proper order, and check that the items are of the matching query
+
+assertTrue(publicFriendListByTQuery.items.get(0) == testAccountb.items.get(0));
+
+//assert that the privately listed item is not listed
+
+assertTrue(publicFriendListByTQuery.items.size() == 1);
+Account privateList = new Account();
+privateList.items = dataModel.loadPrivate();
+assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
+
+}
+
+//this function tests for finding a textual query within a category
+public void testTextualWithinCategory(){
+
+//create accounts with items within a category and have textual descriptions/names
+
+Account testAccounta = new Account(); 
+testAccounta.setUsername("shadownater");
+testAccounta.setEmail("shadownater@hotmail.com");
+testAccounta.setCity("Edmonton");
+testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
+dataModel.save(testAccounta.items()); //storing the list inside the Account class
+
+Account testAccountb = new Account();
+testAccountb.setUsername("jlovas");
+testAccountb.setEmail("jlovas@ualberta.ca");
+testAccountb.setCity("Edmonton");
+testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
+dataModel.save(testAccountb.items()); //storing the list inside the Account class
+
+Account testAccountc = new Account();
+testAccountc.setUsername("someone");
+testAccountc.setEmail("someone@ualberta.ca");
+testAccountc.setCity("Whoville");
+testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 3, public, "A dark Dr. Seuss story"); //assume adds to a list, 3= a category represented like an enum 
+dataModel.save(testAccountc.items); //storing the list inside the Account class
+
+Account testAccountd = new Account();
+testAccountd.setUsername("Joe");
+testAccountd.setEmail("joe@ualberta.ca");
+testAccountd.setCity("Whoville");
+testAccountd.addItem("Windchimes", testAccountd.getUsername(), 1, 4, 6, private, "A dark sounding sound"); //assume adds to a list, 3= a category represented like an enum 
+dataModel.save(testAccountd.items); //storing the list inside the Account class
+
+//test retrieval of publicly listed items by textual query and category - should not return private items from testAccountc
+
+Account publicFriendListByTQC = new Account();
+publicFriendListByTQC.setUsername("someone");
+publicFriendListByTQC.setEmail("someone@ualberta.ca");
+publicFriendListByTQC.setCity("Whoville");
+
+//make friends with testAccounta,b,c,d
+
+publicFriendListByTQC.addFriend(testAccounta);
+publicFriendListByTQC.addFriend(testAccountb);
+publicFriendListByTQC.addFriend(testAccountc);
+publicFriendListByTQC.addFriend(testAccountd);
+publicFriendListByTQC.items = dataModel.loadPublicFriend("Dark"); //assuming some form of passing to match the textual query
+
+//check contents of public list by matching textual query + category - b should be the only one in the list
+
+assertTrue(publicFriendListByTQC.items.get(0) == testAccountb.items.get(0));
+
+//assert that the privately listed item is not listed
+
+assertTrue(publicFriendListByTQC.items.size() == 1);
+Account privateList = new Account();
+privateList.items = dataModel.loadPrivate();
+assertTrue(privateList.items.get(0) == testAccountd.items.get(0));
+assertTrue(privateList.items.size() == 1);
+
+}
+
+//this function tests for connectivity
+public void testcheckConnectivity(){
+DataModel dataModel =new DataModel();
+//create two accounts to create items with
+
+Account testAccounta = new Account(); 
+                    
+MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+          try{mockNetWorkManager.connect();
+          assertTrue(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+       }
+       catch(NetWorkNotAvailableException x){
+            showMessage("Network unavailable, please try again with a better connection"); //will write method for this
+            assertFalse(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+          }//end of catch
+          
+    }
+
+//test for if the user has no friends
+public void testNoFriends(){
+ Account myAccount = new Account();
+ Account myAccount = new Account();
+ myAccount.setUsername("jlovas");
+ myAccount.setEmail("jlovas@ualberta.ca");
+ myAccount.setCity("Edmonton");
+ assertTrue(myAccount.numFriends()==0);
+}
+
+//test if the user's friends have no publicly listed items matching the query
+public void testNoPublicTQItems{
+ Datamodel datamodel = new Datamodel();
+
+ Account myAccount = new Account();
+ myAccount.setUsername("jlovas");
+ myAccount.setEmail("jlovas@ualberta.ca");
+ myAccount.setCity("Edmonton");
+
+ Account friendAccount = new Account();
+ friendAccount.setUsername("friend");
+ friendAccount.setEmail("friend@ualberta.ca");
+ friendAccount.setCity("Neatoville");
+ friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, "A dark tale by Dr. Seuss"); //7= category bu enum value
+ dataModel.save(friendAccount.items); 
+
+ myAccount.addFriend(friendAccount);
+
+ Account publicTQFriendList = new Account();
+ publicTQFriendList.setUsername("person");
+ publicTQFriendList.setEmail("person@ualberta.ca");
+ publicTQFriendList.setCity("Neatoville");
+
+ publicTQFriendList.items = dataModel.loadPublicFriend("Dark");
+
+ assertTrue(publicTQFriendList.items.size() ==0);
+}
+
+}
+```
