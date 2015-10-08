@@ -40,5 +40,3 @@ _**Test:**_
 2. Save the new item information in local memory  
 3. Check connection to server  
 4. Push changes to the Inventory (new Item) to the server
-4. 
-1. 
