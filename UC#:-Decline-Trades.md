@@ -6,7 +6,7 @@
 **Precondition**:   
 This trade request is within owner's current trade list    
 **Postcondition**:    
-On success this trade request is moved from current trade list to trade history( for both  owner and borrower  
+On success this trade request is moved from current trade list to trade history( for both  owner and borrower)  
 **Notes**:   
 -OS16  
 
