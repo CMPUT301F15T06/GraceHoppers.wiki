@@ -51,9 +51,9 @@ On success, a user can browse a specific friends' items listed under the specifi
 
 3. The user picks one category from the pre-listed ten available
 
-4. The server is prompted to return a certain size of list of chosen category items for displaying to the user
+4. System displays a list of chosen category items    
 
-5. The screen changes to a scrollable list of the chosen category's items
+5. The screen changes to a scrollable list of the chosen category's items       
 
 6. The user can browse a specific friends' category of items as they appear (listed newest at the top of the screen and oldest at the bottom)
 
