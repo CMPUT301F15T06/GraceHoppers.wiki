@@ -43,17 +43,17 @@ On success, a borrower can browse all publicly posted items from their friends t
 
 1.0 Borrower taps on the screen to initiate viewing of the friends' publicly listed items
 
-2.0 The system is prompted to return a certain size of list of friends' publicly listed items for displaying to the user
+2.0 The system is prompted to return a certain size of list of friends' publicly listed items for displaying to the borrower 
 
-3.0 The borrower's screen changes to a scrollable list of friends' public items listed by the user's friends which the user can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
+3.0 The borrower's screen changes to a scrollable list of friends' public items listed by the borrower's friends which the borrower can browse as they appear (listed newest at the top of the screen and oldest at the bottom)
 
-4.0 The system will update with more items as the server returns more when the user nears the end of the scrollable list
+4.0 The system will update with more items as the server returns more when the borrower nears the end of the scrollable list
 
 **Exceptions:**
 
 2.1 No connection to the server at entry(offline activity)
 
--System notifies the user that connection is required to search the server and to try again when connectivity is restored
+-System notifies the borrower that connection is required to search the server and to try again when connectivity is restored
 
 2.2 Borrower has no friends
 
@@ -61,11 +61,11 @@ On success, a borrower can browse all publicly posted items from their friends t
 
 3.0 Friends have no publicly listed items up for trade
 
--If no items currently up for trade publicly, in list area have a mock listing asking the user if they would like to put an item up for trade
+-If no items currently up for trade publicly, in list area have a mock listing asking the borrower if they would like to put an item up for trade
 
 4.0 List is short; ie, not enough items to continue updating the scroll or to fill first list return from the server
 
--Display what is returned, at the end have a mock list entry that indicates the end of the entries to the user
+-Display what is returned, at the end have a mock list entry that indicates the end of the entries to the borrower 
 
 **Test:**
 
@@ -75,7 +75,7 @@ On success, a borrower can browse all publicly posted items from their friends t
 
 2.0 Check connection to server
 
-3.0 Assert if user has/has no friends
+3.0 Assert if borrower has/has no friends
 
 4.0 Assert friends have no publicly listed items
 
@@ -141,13 +141,13 @@ MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
           
     }
 
-//test for if the user has no friends
+//test for if the borrower has no friends
 public void testNoFriends(){
  Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
  assertTrue(myAccount.numFriends()==0);
 }
 
-//test if the user's friends have no publicly listed items
+//test if the borrower's friends have no publicly listed items
 public void testNoPublicItems{
  Datamodel datamodel = new Datamodel();
 
