@@ -130,7 +130,7 @@ assertTrue(publicFriendListByTQuery.items.get(0) == testAccountb.items.get(0));
 //assert that the privately listed item is not listed
 
 assertTrue(publicFriendListByTQuery.items.size() == 1);
-Account privateList = new Account();
+Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
 privateList.items = dataModel.loadPrivate();
 assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
 
