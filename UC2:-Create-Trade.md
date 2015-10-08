@@ -17,6 +17,7 @@ enable the borrower to send trade request to owner's trade list and also save it
 The borrower views his friend's item inventory and press the "create a trade" button under his friend's item inventory  
 
 **Notes:**   
+-OS15   
 -BS6  
 -BS12  
 
