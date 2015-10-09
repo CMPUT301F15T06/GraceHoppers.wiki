@@ -88,17 +88,32 @@ public class EditProfileTest extends ActivityInstrumentationTestCase2{
    //cant leave it blank
    try{EditEmail(testAccount, blank_email);
 } catch (InvalidEmailException e){
-   showmessage("Invalid email");
+   showmessage("Must fill in field");
    assertFalse(testAccount.getEmail()==blank_email);
    
 }
 
-
-
-
-
 }
 
+
+public void testcheckConnectivity(){
+        //if theres no connectivity, direct user to login page
+
+        MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+        try{mockNetWorkManager.connect();
+        }
+        catch(NetWorkNotAvailableException x){
+            showMessage("network unavailable, changes will be stored"); //will write method for this
+
+            DataModel datamodel = new DataModel();
+           Account testAccount = new Account("coolperson", "cool@ualberta.ca", "Calgary");
+           String new_email = "uncool@ualberta.ca";
+            EditEmail(testAccount, new_email);
+            datamodel.savelocal(testAccount);
+
+        }
+
+    }
 
 
 }
