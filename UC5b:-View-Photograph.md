@@ -81,6 +81,6 @@ public void testNotExist(){
 
      ViewPhoto viewNoPhotoItem = new ViewPhoto();  
      viewNoPhotoItem.retrievePhotoByID(bookB.getID());  //or by title
-     assertTrue(viewNoPhotoItem.getImageList() == null);  
+     assertTrue(viewNoPhotoItem.getImageList().size() == 0);  
 }  
 ```   
