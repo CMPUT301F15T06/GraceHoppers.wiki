@@ -54,4 +54,20 @@ US2
 **Test:**  
 1. Owner can change editable information on their profile  
 2. Profile is updated  
-3. Check for connection to the server
+3. Check for connection to the server  
+
+```
+import android.test.ActivityInstrumentationTestCase2;
+
+public class EditProfileTest extends ActivityInstrumentationTestCase2{
+
+    @Override
+    public EditProfileTest(){
+        super(EditProfile.class);
+    }
+
+
+
+
+}
+```
