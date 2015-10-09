@@ -48,8 +48,28 @@ public class AddFriendTest extends ActivityInstrumentationTestCase2{
    //test if it can add a friend from 
     Account friendo = new Account("yourfriend","friendly@ualberta.ca","Montreal");
     DataModel dataModel =new DataModel();
+    datamodel.save(friendo); //save the friend onto the database
+
+    assertTrue(searchForFriend(friendo.getUsername())); //check to see if friend exists in database
+   //otherwise no results turn up   
 
 }
+
+public void testcheckConnectivity(){
+        //if theres no connectivity, direct user to login page
+        DataModel dataModel =new DataModel();
+
+        MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+        try{mockNetWorkManager.connect();
+        }
+        catch(NetWorkNotAvailableException x){
+            showMessage("network unavailable"); //will write method for this
+
+            goToLogin(); //sends user to login page
+
+        }
+
+    }
 
 
 }
