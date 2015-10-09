@@ -49,7 +49,8 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         super(EditItem.class);
     }
 
-   public void testLookUpItem(){
+   public void testLookAtItemInfo(){
+//test to see if owner can access the info
    Account testAccount = new Account();
    Book booky = new Book();
         booky.setTitle("How to code good");  
@@ -58,12 +59,22 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         booky.setCategory("Textbook");  
         
         testAccount.addItem(booky); 
-        assertTrue(testAccount.getbooks().hasItem(booky));  
+        assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
         
-    
-
-
+        Book b = testAccount.getbooks().getbook();
+        assertTrue(b.getAuthor()==booky.getAuthor() && b.getTitle()==booky.getTitle() && b.getQuantity()==booky.getQuantity() && b.getCategory()==booky.getCategory()); //is the book we retrieved the same as the one we stored
   }
+
+    public void testChangeFields(){
+//test to see if any/all field can be changed
+   Account testAccount = new Account();
+   Book booky = new Book();
+        booky.setTitle("How to code good");  
+        booky.setAuthor("Abram Hindle");  
+        booky.setQuantity(1);  
+        booky.setCategory("Textbook"); 
+
+}
 
 }
 ```
