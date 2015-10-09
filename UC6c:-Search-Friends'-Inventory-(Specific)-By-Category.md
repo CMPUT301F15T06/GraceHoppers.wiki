@@ -100,19 +100,22 @@ Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Ed
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, 0); //assume adds to a list created in testAccount class
 testAccounta.addItem("Nice Book", testAccounta.getUsername(), 1, 5, 6, public, 0);
 dataModel.save(testAccounta.items()); //storing the list inside the Account class
+dataModel.cache(testAccounta.items); //this one caches it locally - .save saves to the server
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, 0); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountb.items()); //storing the list inside the Account class
-
+dataModel.cache(testAccountb.items); //this one caches it locally - .save saves to the server
 
 Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, 0); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountc.items); //storing the list inside the Account class
+dataModel.cache(testAccountc.items); //this one caches it locally - .save saves to the server
 
 Account testAccountd = new Account("me", "me@ualberta.ca", "Cool Village");
 testAccountd.addItem("How to be Cool", testAccountd.getUsername(), 1, 4, 3, private, 0); //assume adds to a list, 3= a category represented like an enum 
 dataModel.save(testAccountd.items); //storing the list inside the Account class
+dataModel.cache(testAccountd.items); //this one caches it locally - .save saves to the server
 
 //test retrieval of publicly listed items by category - should not return private items from testAccountc
 
@@ -162,6 +165,7 @@ public void testNoSpecificCategoryItems{
  Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
  friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, 0); //7= category bu enum value
  dataModel.save(friendAccount.items); 
+ dataModel.cache(friendAccount.items); //this one caches it locally - .save saves to the server
 
  myAccount.addFriend(friendAccount);
 
@@ -173,7 +177,7 @@ public void testNoSpecificCategoryItems{
 }
 
 //this function tests if cache is successfully retrieved
-public void testcheckCache(){
+public void testCheckCache(){
                     
 Datamodel datamodel = new Datamodel();
 
