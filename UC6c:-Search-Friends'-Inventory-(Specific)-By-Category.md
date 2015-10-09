@@ -42,12 +42,16 @@ On success, a borrower can browse a specific friends' items listed under the spe
 
 **BS4:** I want to search/browse the inventories of my friends by category.
 
+**BS13:** I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
+
 
 **Basic Flow:**
 
 1.0 Borrower is on a friend's page of publicly listed items (assume borrower has successfully navigated here) and taps a small drop-down menu which expands so the borrower can read it and picks one category from the pre-listed ten available
 
 2.0 The system fetches the particular category among the friend's public items and displays a list of chosen category items    
+
+2.1 The system stores the fetched list in the cache.
 
 3.0 The borrower's screen changes to a scrollable list of the chosen category's items where the borrower can browse a specific friends' category of items as they appear (listed newest at the top of the screen and oldest at the bottom)
 
@@ -57,7 +61,7 @@ On success, a borrower can browse a specific friends' items listed under the spe
 
 2.1 No connection to the server upon category selection
 
--System notifies the borrower that connection is required to search the server and to try again when connectivity is restored
+-System notifies the borrower that connection is required to search the server and to try again when connectivity is restored and displays previous cache if it has one
 
 2.2 The specific friend has no items listed in that category
 
@@ -76,6 +80,8 @@ UC6: Browsing Public Items Listed By Friends
 1.0 Test that the list returned from the system is a list of the specific friend's items by category, in the right order, and is only of public listings
 
 2.0 Check for connection to server
+
+2.1 Load cache of previously seen items
 
 3.0 Assert if the specific friend has no publicly listed items for that category
 
@@ -165,6 +171,31 @@ public void testNoSpecificCategoryItems{
 
  assertTrue(specificCategoryFriendList.items.size() ==0);
 }
+
+//this function tests if cache is successfully retrieved
+public void testcheckCache(){
+                    
+Datamodel datamodel = new Datamodel();
+
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
+ 
+ Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
+ friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, 0); //7= category bu enum value
+ dataModel.cache(friendAccount.items); //this one caches it locally - .save saves to the server
+
+ myAccount.addFriend(friendAccount);
+  
+  MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+  assertTrue(mockNetWorkManager.connect()=false);
+  
+  Account cacheList = new Account("person", "person@ualberta.ca", "Neatoville");
+  cacheList.items() = dataModel.loadSpecificFriend(friendAccount, 7);
+  //I'm really not sure how to check that cache is from the server but not all of it obviously?
+  //so I'm checking that the cache is the same as what was stored by the account
+       
+  assertTrue(cacheList.items.get(0) == friendAccount.items.get(0));
+    }
+
 
 }
 ```
