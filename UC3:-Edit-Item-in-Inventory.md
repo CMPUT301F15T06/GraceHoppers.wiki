@@ -49,7 +49,21 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         super(EditItem.class);
     }
 
+   public void testLookUpItem(){
+   Account testAccount = new Account();
+   Book booky = new Book();
+        booky.setTitle("How to code good");  
+        booky.setAuthor("Abram Hindle");  
+        booky.setQuantity(1);  
+        booky.setCategory("Textbook");  
+        
+        testAccount.addItem(booky); 
+        assertTrue(testAccount.getbooks().hasItem(booky));  
+        
+    
 
+
+  }
 
 }
 ```
