@@ -54,6 +54,7 @@ public void checkPhoto(){
          e.printStackTrace();  
      }  
 
+    //Reference: http://stackoverflow.com/questions/8710515/reading-an-image-file-into-bitmap-from-sdcard-why-am-i-getting-a-nullpointerexc   
     Bitmap bm = BitmapFactory.decodeStream(fis);  
     ByteArrayOutputStream baos = new ByteArrayOutputStream(); 
     bm.compress(Bitmap.CompressFormat.JPEG, 100 , baos);    
