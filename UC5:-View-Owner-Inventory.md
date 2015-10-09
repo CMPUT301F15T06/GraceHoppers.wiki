@@ -44,8 +44,31 @@ public ViewOwnerInventroyTest extends ActivityInstrumentationTestCase{
 
 //this function checks if you can view your own inventory   
 public void checkMyOwnInventory(){  
+        Account testAccount = new Account();
+        testAccount.setUserName("Owner");
+        Book bookA = new Book();
+        Book bookB = new Book();
+        Book bookC = new Book();
 
-    assertTrue();      
+        bookA.setTitle("AAAA");  
+        bookA.setAuthor("AuthorA");  
+        bookA.setCategory("ABC");  
+
+        bookB.setTitle("BBBB");  
+        bookB.setAuthor("AuthorB");  
+        bookB.setCategory("BCA");  
+
+        bookC.setTitle("CCCC");  
+        bookC.setAuthor("AuthorC");  
+        bookC.setCategory("CAB"); 
+
+        testAccount.addToInventoryByTitle("AAAA");
+        testAccount.addToInventoryByTitle("BBBB");
+        testAccount.addToInventoryByTitle("CCCC");
+
+        ViewInventory viewInventory = new ViewInventory();
+
+    assertTrue(viewInventory.getInventoryOfOwner("Owner").get(0) == "AAAA" && viewInventory.getInventoryOfOwner("Owner").get(1) == "BBBB" && viewInventory.getInventoryOfOwner("Owner").get(2) == "CCCC");      
 }  
  
 ```   
