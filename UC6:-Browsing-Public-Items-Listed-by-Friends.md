@@ -38,7 +38,6 @@ On success, a borrower can browse all publicly posted items from their friends t
 
 **BS3:** I want to search the inventories of my friends.
 
-
 **Basic Flow:**
 
 1.0 Borrower taps on the screen to initiate viewing of the friends' publicly listed items
