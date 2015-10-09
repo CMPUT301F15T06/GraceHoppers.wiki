@@ -34,3 +34,53 @@ _**Exceptions**_:
  
 
 Test:
+
+```
+public ViewPhotoTest extends ActivityInstrumentationTestCase{  
+
+//this test checks if the ViewPhoto class returns the right photo  
+
+//this function checks if you can view the photos added into the item attributes
+public void checkPhoto(){  
+
+     DataModel datamodel = new DataModel();   
+     String filepath = "/sdcard/temp.png";  
+     File imagefile = new File(filepath); 
+ 
+     FileInputStream fis = null;  
+     try {  
+         fis = new FileInputStream(imagefile);
+         } catch (FileNotFoundException e) {  
+         e.printStackTrace();  
+     }  
+
+    Bitmap bm = BitmapFactory.decodeStream(fis);  
+    ByteArrayOutputStream baos = new ByteArrayOutputStream(); 
+    bm.compress(Bitmap.CompressFormat.JPEG, 100 , baos);    
+    byte[] b = baos.toByteArray();   
+    encImage = Base64.encodeToString(b, Base64.DEFAULT);  
+
+    Book bookA = new Book();  
+    bookA.addPhotoToList(encImage);  
+    datamodel.save(bookA);  
+
+    ViewPhoto viewPhotoA = new ViewPhoto();  
+    viewPhotoA.retrievePhotoByID(bookA.getID());  
+    assertTrue(viewPhotoA.getImageList().get(0) == bookA.getPhotoList().get(0));  
+    
+}  
+ 
+```   
+
+```   
+//test for getting an item without photos  
+public void testNotExist(){  
+
+     Book bookB = new Book();  
+     datamodel.save(bookB);  
+
+     ViewPhoto viewNoPhotoItem = new ViewPhoto();  
+     viewNoPhotoItem.retrievePhotoByID(bookB.getID());  //or by title
+     assertTrue(viewNoPhotoItem.getImageList() == null);  
+}  
+```   
