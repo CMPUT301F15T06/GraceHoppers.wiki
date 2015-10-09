@@ -121,19 +121,19 @@ publicFriendListByCategory.addFriend(testAccounta);
 publicFriendListByCategory.addFriend(testAccountb);
 publicFriendListByCategory.addFriend(testAccountc);
 publicFriendListByCategory.addFriend(testAccountd);
-publicFriendListByCategory.items = dataModel.loadPublicFriend(6); //assuming some form of passing to grab correct category
+publicFriendListByCategory.setPublicView(dataModel.browsePublicFriend(6)); //assuming some form of passing to grab correct category
 
 //check contents of public list, assert it is in the proper order, and also checks that they are of the category (6)
 
-assertTrue(publicFriendListByCategory.items.get(0) == testAccounta.items.get(0));
-assertTrue(publicFriendListByCategory.items.get(1) == testAccountb.items.get(0));
+assertTrue(publicFriendListByCategory.getPublicView(0) == testAccounta.items.get(0));
+assertTrue(publicFriendListByCategory.getPublicView(1) == testAccountb.items.get(0));
 
 //assert that the privately listed item is not listed
 
-assertTrue(publicFriendListByCategory.items.size() == 2);
+assertTrue(publicFriendListByCategory.getPublicViewSize() == 2);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
-privateList.items = dataModel.loadPrivate();
-assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
+privateList.setPivateView(dataModel.loadPrivate(testAcountc));
+assertTrue(privateList.getPrivateView(0) == testAccountc.items.get(0));
 
 }
 
@@ -154,7 +154,7 @@ MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
 //test for if the borrower has no friends
 public void testNoFriends(){
  Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
- assertTrue(myAccount.numFriends()==0);
+ assertTrue(myAccount.getNumFriends()==0);
 }
 
 //test if the borrower's friends have no publicly listed items in that category
@@ -171,9 +171,9 @@ public void testNoPublicCategoryItems{
 
  Account publicCategoryFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
 
- publicCategoryFriendList.items = dataModel.loadPublicFriend(7);
+ publicCategoryFriendList.setPublic(dataModel.loadPublicFriend(7));
 
- assertTrue(publicCategoryFriendList.items.size() ==0);
+ assertTrue(publicCategoryFriendList.getPublicSize() ==0);
 }
 
 }
