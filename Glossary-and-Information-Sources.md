@@ -1,9 +1,7 @@
 Definitions:   
  
 **author**:the composer/writer of the literary work in question  
-(http://dictionary.reference.com/browse/author)  
-**paperback**: a book bound in a flexible paper cover, often a lower-priced edition of a hardcover book (http://dictionary.reference.com/browse/paperback)     
-**hardcover**: a book bound in cloth, leather, or the like, over stiff material (http://dictionary.reference.com/browse/hardcover?s=t)     
+(http://dictionary.reference.com/browse/author)   
 **User**: a person who uses this app   
 **owner**: a user who has items available for exchange       
 **Username**: identity of user on this app     
@@ -15,25 +13,25 @@ Definitions:
 **quantity**: number of the same _item_ that the owner owns      
 **category**: one of 10 types of _items:_ 
 
--Hardback
+-Hardback: a book bound in cloth, leather, or the like, over stiff material (http://dictionary.reference.com/browse/hardcover?s=t)   
 
--Paperback
+-Paperback: a book bound in a flexible paper cover, often a lower-priced edition of a hardcover book (http://dictionary.reference.com/browse/paperback)     
 
--Audio
+-Audiobook: an audiocassette or CD recording of a reading of a book, typically a novel
 
--Comics
+-Comic book: publication that consists of comics art in the form of sequential juxtaposed panels that represent individual scenes. (https://en.wikipedia.org/wiki/Comic_book)
 
--Textbook
+-Textbook: a book used as a standard work for the study of a particular subject
 
--Picture Books
+-Picture Books: a book containing many illustrations, especially one for children  
 
--Braille
+-Braille: a system of writing or printing, devised by L. Braille for use by the blind, in which combinations of tangible dots or points are used to represent letters, characters, etc., that are read by touch (http://dictionary.reference.com/browse/braille)  
 
--Reference
+-Reference book: a book containing useful facts or specially organized information, as an encyclopedia, dictionary, atlas, yearbook, etc  (http://dictionary.reference.com/browse/reference-book)  
 
--Recipe
+-Recipe: a book containing detailed cooking instructions   
 
--Tools/DIY
+-Tools/DIY: "Do-it-yourself" self-learning books    
          
 **item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments   
 **inventory**: a list of items that the _owner_ owns      
