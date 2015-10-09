@@ -45,7 +45,10 @@ public class AddFriendTest extends ActivityInstrumentationTestCase2{
     }
 
     public void testFindFriend(){
+   //test if it can add a friend from 
     Account friendo = new Account("yourfriend","friendly@ualberta.ca","Montreal");
+    DataModel dataModel =new DataModel();
+
 }
 
 
