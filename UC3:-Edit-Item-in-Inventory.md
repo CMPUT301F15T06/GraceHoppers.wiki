@@ -65,8 +65,9 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         assertTrue(b.getAuthor()==booky.getAuthor() && b.getTitle()==booky.getTitle() && b.getQuantity()==booky.getQuantity() && b.getCategory()==booky.getCategory()); //is the book we retrieved the same as the one we stored
   }
 
-    public void testChangeFields(){
-//test to see if any/all field can be changed
+
+    public void testUpdateInfo(){
+//tests to see if any/all field can be changed:
    Account testAccount = new Account();
    Book booky = new Book();
         booky.setTitle("How to code good");  
@@ -85,7 +86,14 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         boolean new_comments = true;
         Photo new_photo = new Photo(0); //no photo
 
-        booky.setTitle(new_title);  
+       testAccount.getbooks().
+
+
+
+
+
+
+        booky.changeTitle(new_title);  
         booky.setAuthor(new_author);  
         booky.setQuantity(new_quantity);  
         booky.setCategory(new_category);
