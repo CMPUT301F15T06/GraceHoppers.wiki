@@ -96,6 +96,27 @@ public class EditProfileTest extends ActivityInstrumentationTestCase2{
 }
 
 
+   public void testEditCity(){
+//test to change user's city
+   Account testAccount = new Account("coolperson", "cool@ualberta.ca", "Calgary");
+   String new_city = "Toronto";
+   String blank_city = "";
+
+   EditCity(testAccount, new_city);
+   assertTrue(testAccount.getCity()==new_city);
+
+
+   //cant leave it blank
+   try{EditCity(testAccount, blank_city);
+} catch (InvalidCityException e){
+   showmessage("Must fill in field");
+   assertFalse(testAccount.getCity()==blank_city);
+   
+}
+
+}
+
+
 public void testcheckConnectivity(){
         //if theres no connectivity, direct user to login page
 
@@ -108,8 +129,12 @@ public void testcheckConnectivity(){
             DataModel datamodel = new DataModel();
            Account testAccount = new Account("coolperson", "cool@ualberta.ca", "Calgary");
            String new_email = "uncool@ualberta.ca";
+           String new_city = "Toronto";
             EditEmail(testAccount, new_email);
+            EditCity(testAccount, new_city);
             datamodel.savelocal(testAccount);
+
+           assertTrue(datamodel.loadlocal().getEmail()==new_email && datamodel.loadlocal().getCity()==new_city);
 
         }
 
