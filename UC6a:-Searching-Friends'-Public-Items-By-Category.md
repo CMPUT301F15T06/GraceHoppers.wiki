@@ -96,20 +96,20 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 
 Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, 0); //assume adds to a list created in testAccount class
-dataModel.save(testAccounta.items()); //storing the list inside the Account class
+dataModel.save(testAccounta.getItems()); //storing the list inside the Account class
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, 0); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountb.items()); //storing the list inside the Account class
+dataModel.save(testAccountb.getItems()); //storing the list inside the Account class
 
 
 Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, 0); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountc.items); //storing the list inside the Account class
+dataModel.save(testAccountc.getItems); //storing the list inside the Account class
 
 Account testAccountd = new Account("me", "me@ualberta.ca", "Cool Village");
 testAccountd.addItem("How to be Cool", testAccountd.getUsername(), 1, 4, 3, private, 0); //assume adds to a list, 3= a category represented like an enum 
-dataModel.save(testAccountd.items); //storing the list inside the Account class
+dataModel.save(testAccountd.getItems); //storing the list inside the Account class
 
 //test retrieval of publicly listed items by category - should not return private items from testAccountc
 
@@ -125,15 +125,15 @@ publicFriendListByCategory.setPublicView(dataModel.browsePublicFriend(6)); //ass
 
 //check contents of public list, assert it is in the proper order, and also checks that they are of the category (6)
 
-assertTrue(publicFriendListByCategory.getPublicView(0) == testAccounta.items.get(0));
-assertTrue(publicFriendListByCategory.getPublicView(1) == testAccountb.items.get(0));
+assertTrue(publicFriendListByCategory.getPublicView(0) == testAccounta.getItem(0));
+assertTrue(publicFriendListByCategory.getPublicView(1) == testAccountb.getItem(0));
 
 //assert that the privately listed item is not listed
 
 assertTrue(publicFriendListByCategory.getPublicViewSize() == 2);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
 privateList.setPivateView(dataModel.loadPrivate(testAcountc));
-assertTrue(privateList.getPrivateView(0) == testAccountc.items.get(0));
+assertTrue(privateList.getPrivateView(0) == testAccountc.getItem(0));
 
 }
 
@@ -165,7 +165,7 @@ public void testNoPublicCategoryItems{
  
  Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
  friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, 0); //7= category bu enum value
- dataModel.save(friendAccount.items); 
+ dataModel.save(friendAccount.getItems()); 
 
  myAccount.addFriend(friendAccount);
 
