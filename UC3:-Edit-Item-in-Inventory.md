@@ -35,9 +35,8 @@ _**Exceptions**_:
 _**Test**_  
 1. Owner can look up the existing item's info  
 2. Owner can change any editable field on the item  
-3. Item's info is updated  
-4. Item's updated info is stored onto the server  
-5. Check for connection to the server
+3. Item's info is updated    
+4. Check for connection to the server
 
 ```
 import android.test.ActivityInstrumentationTestCase2;
@@ -76,23 +75,9 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 
         String new_title = "Baking for Arsonists"
-        
-       
-        
-        
-        
-        
-        
-       testAccount.getbooks().getBook(0).updateInfo(new_title,new_author,new_quantity,new_category,new_quality,new_private,new_comments,new_photo); //
-      
-        booky.changeTitle(new_title);  
-        booky.setAuthor(new_author);  
-        booky.setQuantity(new_quantity);  
-        booky.setCategory(new_category);
-        booky.setQuality(new_quality);  
-        booky.setPrivate(new_private);  
-        booky.setComments(new_comments);   
-        booky.setPhoto(new_photo);
+        UpdateTitle(testAccount.getbooks().getItem(0), new_title); //updates the book's title
+        assertTrue(testAccount.getbooks().getItem(0).getTitle()==new_title);
+           
 
 }
 
@@ -100,6 +85,8 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         Account testAccount = new Account();
         Book booky = new Book();
         booky.setAuthor("Abram Hindle");
+        testAccount.addItem(booky); 
+        assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 String new_author = "Burnabee Burns"
 
 }
@@ -108,6 +95,8 @@ String new_author = "Burnabee Burns"
  Account testAccount = new Account();
    Book booky = new Book();
         booky.setQuantity(1);
+testAccount.addItem(booky); 
+        assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
  int new_quantity =7; 
 
 }
@@ -116,6 +105,8 @@ String new_author = "Burnabee Burns"
 Account testAccount = new Account();
    Book booky = new Book();
 booky.setCategory("textbook"); 
+testAccount.addItem(booky); 
+        assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 int new_category = 2;
 }
 
@@ -123,6 +114,8 @@ int new_category = 2;
    Account testAccount = new Account();
    Book booky = new Book();
    booky.setQuality(5);
+testAccount.addItem(booky); 
+        assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 int new_quality = 25;
 }
 
@@ -130,6 +123,8 @@ int new_quality = 25;
 Account testAccount = new Account();
    Book booky = new Book();
 booky.setPrivate(false);
+testAccount.addItem(booky); 
+        assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 boolean new_private = false;
 }
 
@@ -137,6 +132,8 @@ boolean new_private = false;
 Account testAccount = new Account();
    Book booky = new Book();
 booky.setComments(false);
+testAccount.addItem(booky); 
+        assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 boolean new_comments = true;
 }
 
@@ -144,6 +141,8 @@ boolean new_comments = true;
 Account testAccount = new Account();
    Book booky = new Book();
 booky.setPhoto(0);
+testAccount.addItem(booky); 
+        assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 Photo new_photo = new Photo(0); //no photo
 
 }
