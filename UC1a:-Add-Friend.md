@@ -30,6 +30,16 @@ _**Exceptions**_:
 -5.3: System continues to step 6   
 
 _**Test**_  
-1. Successfully add a friend  
+1.Find a friend in the database
 2.Check network connection  
-3.
+3.Successfully add a friend
+
+```
+import android.test.ActivityInstrumentationTestCase2;
+
+public class AddFriendTest extends ActivityInstrumentationTestCase2{
+
+
+
+
+}```
