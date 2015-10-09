@@ -107,8 +107,7 @@ public class CreateAccountTest extends ActivityInstrumentationTestCase2{
 
     public void testcheckConnectivity(){
         //if theres no connectivity, direct user to login page
-        DataModel dataModel =new DataModel();
-        
+               
         MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
         try{mockNetWorkManager.connect();
         }
