@@ -1,32 +1,32 @@
 Definitions:   
  
-**author**:the composer/writer of the literary work in question  
+**Author**:the composer/writer of the literary work in question  
 (http://dictionary.reference.com/browse/author)   
 **User**: a person who uses this app   
-**owner**: a user who has items available for exchange       
+**Owner**: a user who has items available for exchange       
 **Username**: identity of user on this app     
-**login**: page where application asks user for _username_ and password     
-**logout**: user choose to stop     
-**picture**: A representation of someone/something/somewhere in the form of a photograph or drawing.     
-**profile**: attached to a _username_, includes user information such as city and email     
-**name**: title of the item         
-**quantity**: number of the same _item_ that the owner owns      
-**category**: one of 10 types of _items:_     
-**item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments   
-**inventory**: a list of items that the _owner_ owns      
-**friend**: Someone the _user_ adds on their account to view their items and potentially trade with     
-**sysadmin**: a management _user_ for the application   
+**Login**: page where application asks user for _username_ and password     
+**Logout**: user choose to stop     
+**Picture**: A representation of someone/something/somewhere in the form of a photograph or drawing.     
+**Profile**: attached to a _username_, includes user information such as city and email     
+**Name**: title of the item         
+**Quantity**: number of the same _item_ that the owner owns      
+**Category**: one of 10 types of _items:_     
+**Item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments   
+**Inventory**: a list of items that the _owner_ owns      
+**Friend**: Someone the _user_ adds on their account to view their items and potentially trade with     
+**Sysadmin**: a management _user_ for the application   
 **System**: See sysadmin   
 **Cache**: Local memory where data is stored on the user's phone (Not stored on the server).   
-**local system**: local resources that exist on the user's device   
-**trade**: the exchange of one item for another   
+**Local System**: local resources that exist on the user's device   
+**Trade**: the exchange of one item for another   
 **Counter trade**: when the owner declines the trade, owner/ borrower can compose a counter trade initialized with this declined trade.        
-**current trade list:** the trade list containing trades that have not been accepted or declined by owner          
-**trade history:** the trade list containing trades that have been accepted or declined by owner.    
-**photograph receipt:** the photo receipt attached by owner under items that has been traded  
-**browse**: look through items that met the user's specifications   
-**share preference**: owner choosing whether the added item can be viewed by other friends    
-**public**: all friends can view/trade on this item   
+**Current Trade List:** the trade list containing trades that have not been accepted or declined by owner          
+**Trade History:** the trade list containing trades that have been accepted or declined by owner.    
+**Photograph Receipt:** the photo receipt attached by owner under items that has been traded  
+**Browse**: look through items that met the user's specifications   
+**Share Preference**: owner choosing whether the added item can be viewed by other friends    
+**Public**: all friends can view/trade on this item   
 
 
 -Hardback: a book bound in cloth, leather, or the like, over stiff material (http://dictionary.reference.com/browse/hardcover?s=t)   
