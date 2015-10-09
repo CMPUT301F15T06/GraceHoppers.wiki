@@ -13,28 +13,18 @@ On success the chosen photograph receipt is deleted and is replaced by another p
   
 _**Basic Flow**_:   
 1. Owner finds this photograph receipt for item and chooses "Retake Photograph" option     
-2. System prompts owner to enter complete path of the re-taked photograph file in his device  
-3. Owner enters correct path of photograph receipt that he wants to retake       
-4. System deletes former photograph receipt for item and uploads new photograph onto server    
-5. System directs owner to trade request page that containing this photograph         
+2. System get camera to re-take photo    
+3. Owner retake photo     
+4. System shows owner preview of photo     
+5. Owner approve of retaken photo      
+6. System deletes former photograph receipt for item and uploads new photograph onto server    
+7. System directs owner to page that contains this photograph         
 
 _**Exception**_:   
-3.0.0 The path of photograph that owner enters does not exists    
-   -3.0.1: System notifies owner that "the path of photograph does not exist"  
-   -3.0.2: System prompts owner to re-enter path of photograph  
-   -3.0.3: System continues to check whether the path of photograph exists  
-   -3.0.4: If the path exists, continue to step 4  
-
-3.1.0 The file that owner wants to upload is not photograph file    
-   -3.1.1: System notifies owner that "you should upload a photograph file"    
-   -3.1.2: System prompts owner to re-enter path of photograph       
-   -3.1.3: System continues to check whether the file is photograph    
-   -3.1.4: If the file is photograph file, continue to step 4  
- 
-4.0 Owner does not have connection to the server    
-  -4.1:System notifies owner that the photograph receipt will be updated when server connection is restored     
-  -4.2:System deletes former photograph receipt for item and uploads new photograph onto the local system     
-  -4.3:System continues to step 5   
+6.0 Owner does not have connection to the server    
+  -6.1:System notifies owner that the photograph receipt will be updated when server connection is restored     
+  -6.2:System deletes former photograph receipt for item and uploads new photograph onto the local system     
+  -6.3:System continues to step 5   
 
 _**Test**_
 
