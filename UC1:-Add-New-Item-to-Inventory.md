@@ -53,10 +53,7 @@ public BookListTest extends ActivityinstrumentationTestCase implements MyObserve
     //Assuming there is a class Book
 
     //Need to create an account first to have an inventory to add to  
-    Account testAccount = new Account();  
-    testAccount.setUsername("patricia");  
-    testAccount.setEmail("patricia@gmail.com");  
-    testAccount.setCity("St.Albert");  
+    Account testAccount = new Account("patricia", "patricia@gmail.com", "St.Albert");  
     testAccount.signup();  
     assertTrue(accounts.contains(testAccount));   
 
