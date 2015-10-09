@@ -44,7 +44,9 @@ public class AddFriendTest extends ActivityInstrumentationTestCase2{
         super(AddFriend.class);
     }
 
-
+    public void testFindFriend(){
+    Account friendo = new Account("yourfriend","friendly@ualberta.ca","Montreal");
+}
 
 
 }
