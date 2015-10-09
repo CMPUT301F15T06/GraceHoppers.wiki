@@ -146,10 +146,38 @@ public void testCheckBlankFields(){
     }
 }
 
-//this function will catch a user who does not make a change when doing a counter trade (prevents people from spamming each other with counter trades if theyre taking too long to decide what they want to do or whatnot)
+//this function will catch a user who does not make a change when doing a counter trade (prevents people from spamming each other with counter trades if theyre taking too long to decide what they want to do and whatnot)
 public void testCheckForNoChanges(){
 
+    DataModel datamodel = new DataModel();
+    Account firstAccount = new Account("Name", "Email@hotmail.com", "City");
+    Account secAccount = new Account("Wow", "Wow@hotmail.com", "Wowyork City");
 
+    firstAccount.addItem("Cool Book", firstAccount.getUsername(), 1, 5, 0, public, 0);
+    dataModel.save(firstAccount.items());
+
+    secAccount.addItem("Special Book", secAccount.getUsername(), 1, 5, 0, public, 0);
+    secAccount.addItem("Meh Book", secAccount.getUsername(), 1, 5, 0, public, 0);
+    dataModel.save(secAccount.items());
+
+    firstAccount.addFriend(secAccount);
+
+    //create the trade
+
+    firstAccount.createTrade(secAccount, "Special Book", "Cool Book", "5.00", 0); 
+    datamodel.saveTrade(firstAccount);
+
+    //other user declines and offers a counter trade
+   
+    secAccount.declineTrade(firstAccount.currentTrade, "Cool Book");
+
+    if(secAccount.isDeclined(firstAccount.currentTrade, "Cool Book") ==true){
+      //initiate counter trade
+      secAccount.createCounterTrade(firstAccount, "Cool Book", "Special Book", "1.00", "That wasn't a very good offer."); //Still not sure how this works
+TRY CATCH GOES HERE BUT GOTTA GO TO MEETING NOW BYE
+      dataModel.saveTrade(secAccount);
+    } 
+ 
 
 
 }
