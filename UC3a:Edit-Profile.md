@@ -39,9 +39,9 @@ US2
 **Exceptions:**  
 3.0 If the user gives an invalid email  
    -3.1: System tells user that the email is invalid  
-   -3.2: System continues to check whether the user fills all information
-   -3.3: If completed, continue to 5
-3.1 If the user does not fill all required information
+   -3.2: System continues to check whether the user fills all information  
+   -3.3: If completed, continue to 5  
+3.1 If the user does not fill all required information  
    -3.1.1: System notifies the user to finish editing    
    -3.1.2: System continues to check whether the user fills all information  
    -3.1.3: If completed, continue to 5  
