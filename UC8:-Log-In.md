@@ -73,7 +73,6 @@ username_input2= "funtimes";
 
 public void testcheckConnectivity(){
         //stop users from signing in if theres no network
-        DataModel dataModel =new DataModel();
         MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
         try{mockNetWorkManager.connect();
         }
