@@ -51,7 +51,7 @@ public DeleteTrade extends ActivityInstrumentationTestCase{
 
     firstAccount.deleteTrade(secAccount, "Special Book", "Cool Book"); 
 
-    assertFalse(secAccount.getTrade()==1);
+    assertFalse(secAccount.getTrades()==1);
 
   }
 
