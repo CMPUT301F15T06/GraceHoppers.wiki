@@ -39,7 +39,13 @@ import android.test.ActivityInstrumentationTestCase2;
 
 public class AddFriendTest extends ActivityInstrumentationTestCase2{
 
+@Override
+    public AddFriendTest(){
+        super(AddFriend.class);
+    }
 
 
 
-}```
+
+}
+```
