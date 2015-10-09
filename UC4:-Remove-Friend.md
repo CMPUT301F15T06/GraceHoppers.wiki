@@ -23,3 +23,53 @@ _**Exception**_:
   -5.3:System continues to step 6   
 
 _**Test**_
+
+```
+import android.test.ActivityInstrumentationTestCase2;
+
+public class RemoveFriendTest extends ActivityInstrumentationTestCase2{
+
+@Override
+    public RemoveFriendTest(){
+        super(RemoveFriend.class);
+    }
+
+    public void testFindFriend(){
+    Account friendo = new Account("yourfriend","friendly@ualberta.ca","Montreal");
+    DataModel dataModel = new DataModel();
+    datamodel.save(friendo); //save the friend onto the database
+
+   assertTrue(searchForFriend(friendo.getUsername())); //check to see if friend exists in database
+
+   
+
+    try{searchForFriend("notarealusername"); //check to see if friend exists in database
+   } catch (FriendNotFoundException e){
+     showmessage("username does not exist");
+    }  
+
+}
+
+public void testcheckConnectivity(){
+        //if theres no connectivity, direct user to login page
+        DataModel dataModel =new DataModel();
+
+        MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+        try{mockNetWorkManager.connect();
+        }
+        catch(NetWorkNotAvailableException x){
+            showMessage("network unavailable"); //will write method for this
+
+            goToFriendList(); //sends user to friend list
+
+        }
+
+    }
+
+public void testRemoveFriend(){
+
+}
+
+
+}
+```
