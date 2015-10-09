@@ -61,7 +61,7 @@ US2
 import android.test.ActivityInstrumentationTestCase2;
 
 public class EditProfileTest extends ActivityInstrumentationTestCase2{
-
+//does not give the option to change the username as the username must be permenant
     @Override
     public EditProfileTest(){
         super(EditProfile.class);
