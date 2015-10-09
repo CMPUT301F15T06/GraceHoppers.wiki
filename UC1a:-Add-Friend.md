@@ -48,8 +48,14 @@ public class AddFriendTest extends ActivityInstrumentationTestCase2{
     DataModel dataModel =new DataModel();
     datamodel.save(friendo); //save the friend onto the database
 
-    assertTrue(searchForFriend(friendo.getUsername())); //check to see if friend exists in database
-   //otherwise no results turn up   
+   assertTrue(searchForFriend(friendo.getUsername())); //check to see if friend exists in database
+
+   
+
+    try{searchForFriend("notarealusername"); //check to see if friend exists in database
+   } catch (FriendNotFoundException e){
+     showmessage("username does not exist");
+    }  
 
 }
 
