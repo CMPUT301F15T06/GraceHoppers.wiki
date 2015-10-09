@@ -49,8 +49,7 @@ Paperbackswap: http://www.paperbackswap.com/index.php
 -Book-swapping website     
 -members pay for shipping of the book they mail out     
 -operate on a credit system: you get two points for signing up after posting 10 books, and a credit for every book receive -order a book for 1 credit     
-Counter trade: when the owner declines the trade, owner/ borrower can compose a counter trade initialized with this declined trade.    
-accept trade : owner accepts the trade request sent from borrower and system will send emails to both parities for continued trade detail ,and then this trade will be in trade history.  
-decline trdae  
-current trade list: the list containing trades that have not been accepted or declined by owner      
-trade history: the list containing trades that have been accepted or declined by owner.  
+**Counter trade**: when the owner declines the trade, owner/ borrower can compose a counter trade initialized with this declined trade.     
+**current trade list:** the trade list containing trades that have not been accepted or declined by owner      
+**trade history:** the trade list containing trades that have been accepted or declined by owner. 
+**photograph receipt:** the photo receipt attached by owner under items that has been traded
