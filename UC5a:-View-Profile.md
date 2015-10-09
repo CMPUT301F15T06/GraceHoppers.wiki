@@ -52,7 +52,7 @@ public void checkFriendProfile(){
     accountC.signUp();   
 
     //test searching profile of A and B and opening profile C from friend list  
-    Account aUser = new Account();         //create a user for searching account A, B and opening C from      friend list  
+    Account aUser = new Account();         //create a user for searching account A, B and opening C from friend list  
     aUser.setUsername("UserA");  
     aUser.setEmail("UserA@gmail.com");  
     aUser.setCity("Edmonton");    
