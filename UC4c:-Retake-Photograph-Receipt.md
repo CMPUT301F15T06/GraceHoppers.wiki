@@ -37,3 +37,62 @@ _**Exception**_:
   -4.3:System continues to step 5   
 
 _**Test**_
+
+```
+public testRetakePhoto extends ActivityInstrumentationTestCase{  
+
+//this test checks if the RetakePhoto class updates the according photo to the retaken photo  
+
+//this function checks if you get the new photos instead of the old one
+public void testNewPhotoRecipt(){  
+
+     DataModel datamodel = new DataModel();   
+     String filepath = "/sdcard/temp.png";  
+     File imagefile = new File(filepath); 
+ 
+     FileInputStream fis = null;  
+     try {  
+         fis = new FileInputStream(imagefile);
+         } catch (FileNotFoundException e) {  
+         e.printStackTrace();  
+     }  
+
+    //Reference: http://stackoverflow.com/questions/8710515/reading-an-image-file-into-bitmap-from-sdcard-why-am-i-getting-a-nullpointerexc  
+    Bitmap bm = BitmapFactory.decodeStream(fis);  
+    ByteArrayOutputStream baos = new ByteArrayOutputStream(); 
+    bm.compress(Bitmap.CompressFormat.JPEG, 100 , baos);    
+    byte[] b = baos.toByteArray();   
+    encImage = Base64.encodeToString(b, Base64.DEFAULT);  
+
+    RetakePhotoReceipt retakeNewReceipt = new RetakePhoto();
+
+    Book bookA = new Book();  
+    bookA.setTitle("AAAA");
+    Bitmap oldPhoto = new Bitmap(1);  //when the photo list is empty, add an old photo to bookA  
+
+    bookA.addPhotoToList(oldPhoto);
+    retakeNewReceipt.replaceOldPhoto("AAAA", 0, encImage);  //it takes in the book tile, image index and new encoded photo receipt and replace it with the new one  
+
+    datamodel.save(bookA);  
+
+    assertFalse(bookA.getPhotoList().get(0) == oldPhoto);  
+    assertTrue(bookA.getPhotoList().get(0) == encImage);  
+    
+}  
+ 
+```   
+
+```   
+// if there was no photo receipt, then the replace returns an invalid boolean
+public void testNoPhotoRecipt(){  
+    Book bookB = new Book();  
+    bookB.setTitle("BBBB");
+    RetakePhotoReceipt retakeNoReceipt = new RetakePhoto();
+    Bitmap aReceipt = new Bitmap(1);
+
+    retakeNoReceipt("BBBB",0, aReceipt);
+    assertTrue(invalid);
+}
+```   
+
+
