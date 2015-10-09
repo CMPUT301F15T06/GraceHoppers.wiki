@@ -18,16 +18,14 @@ _**Basic Flow**_:
 
 _**Exceptions**_:      
 2.0 Owner does not have connection to the server   
--2.1: System notifies owner of the loss connection   
--2.2: System stores friend on the local system   
--2.3: System continues to step 6  
+-2.1: System notifies owner he cannot search due to connection status   
+-2.2: System continues to step 6  
 3.0 username does not exist   
 -3.1: System notifies the owner that searched username does not exist      
 -3.2: Go back to step 1  
 5.0 Owner does not have connection to the server   
--5.1: System notifies owner that the friend will be added when server connection is restored   
--5.2: System stores friend on the local system   
--5.3: System continues to step 6   
+-5.1: System notifies owner he cannot add friend due to connection status   
+-5.2: System continues to step 6   
 
 _**Test**_  
 1.Find a friend in the database
