@@ -1,6 +1,7 @@
 [UC1: Add New Item to Inventory](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC1:-Add-New-Item-to-Inventory)  
 [UC1a: Add Friend](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC1a:-Add-Friend)      
 [UC2: Create Trade](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC2:-Create-Trade)    
+[UC2a: Create Counter Trade](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC2a:-Create-Counter-Trade)    
 [UC3: Edit Item in Inventory](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC3:-Edit-Item-in-Inventory)    
 [UC3a:Edit Profile](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC3a:Edit-Profile)    
 [UC3b: Edit Trades](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC3b:-Edit-Trades)     
