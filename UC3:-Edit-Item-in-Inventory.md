@@ -64,7 +64,7 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         assertTrue(b.getAuthor()==booky.getAuthor() && b.getTitle()==booky.getTitle() && b.getQuantity()==booky.getQuantity() && b.getCategory()==booky.getCategory()); //is the book we retrieved the same as the one we stored
   }
 
-//tests to see if any/all field can be changed:
+//tests to see if any/all fields can be changed:
     public void testUpdateTitle(){
 
    Account testAccount = new Account();
@@ -89,6 +89,9 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 String new_author = "Burnabee Burns"
 
+UpdateAuthor(testAccount.getbooks().getItem(0), new_author); //updates the book's author
+        assertTrue(testAccount.getbooks().getItem(0).getAuthor()==new_author);
+
 }
 
    public void testUpdateQuantity(){
@@ -99,6 +102,9 @@ testAccount.addItem(booky);
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
  int new_quantity =7; 
 
+UpdateQuantity(testAccount.getbooks().getItem(0), new_quantity); //updates the book's quantity
+        assertTrue(testAccount.getbooks().getItem(0).getQuantity()==new_quantity);
+
 }
 
    public void testUpdateCategory(){
@@ -108,6 +114,9 @@ booky.setCategory("textbook");
 testAccount.addItem(booky); 
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 int new_category = 2;
+
+UpdateCategory(testAccount.getbooks().getItem(0), new_category); //updates the book's category
+        assertTrue(testAccount.getbooks().getItem(0).getCategory()==new_category);
 }
 
    public void testUpdateQuality(){
@@ -116,7 +125,10 @@ int new_category = 2;
    booky.setQuality(5);
 testAccount.addItem(booky); 
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
-int new_quality = 25;
+int new_quality = 1;
+
+UpdateQuality(testAccount.getbooks().getItem(0), new_quality); //updates the book's quality
+        assertTrue(testAccount.getbooks().getItem(0).getQuality()==new_quality);
 }
 
    public void testUpdatePrivate(){
@@ -125,7 +137,10 @@ Account testAccount = new Account();
 booky.setPrivate(false);
 testAccount.addItem(booky); 
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
-boolean new_private = false;
+boolean new_private = true;
+
+UpdatePrivate(testAccount.getbooks().getItem(0), new_private); //updates the book's private
+        assertTrue(testAccount.getbooks().getItem(0).getPrivate()==new_private);
 }
 
    public void testUpdateComments(){
@@ -135,6 +150,9 @@ booky.setComments(false);
 testAccount.addItem(booky); 
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 boolean new_comments = true;
+
+UpdateComments(testAccount.getbooks().getItem(0), new_comments); //updates the book's comments
+        assertTrue(testAccount.getbooks().getItem(0).getComments()==new_comments);
 }
 
    public void testUpdatePhoto(){
@@ -143,9 +161,28 @@ Account testAccount = new Account();
 booky.setPhoto(0);
 testAccount.addItem(booky); 
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
-Photo new_photo = new Photo(0); //no photo
+Bitmap new_photo = new Bitmap(1); 
+
+UpdatePhoto(testAccount.getbooks().getItem(0), new_photo); //updates the book's photo
+        assertTrue(testAccount.getbooks().getItem(0).getPhoto()==new_photo);
 
 }
+
+public void testcheckConnectivity(){
+        //if theres no connectivity, direct user to login page
+
+        MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+        try{mockNetWorkManager.connect();
+        }
+        catch(NetWorkNotAvailableException x){
+            showMessage("network unavailable, info change stored"); //will write method for this
+            DataModel datamodel = new DataModel();
+            Datamodel.saveLocal(); //stores changes locally to update when theres a connection
+            goToInfoPage(); //sends user to info page
+
+        }
+
+    }
 
 }
 ```
