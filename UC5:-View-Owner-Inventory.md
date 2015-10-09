@@ -81,6 +81,6 @@ public void testEmptyInventory(){
  
         ViewInventory viewInventory = new ViewInventory();
 
-        assertTrue(viewInventory.getInventoryOfOwner("Owner").size() == 0);    
+        assertTrue(viewInventory.getInventoryOfOwner("OwnerB").size() == 0);    
 }  
 ```   
