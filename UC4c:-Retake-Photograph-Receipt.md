@@ -4,15 +4,15 @@
 **Goal**:  Owner can delete any attached photograph receipt on an item, so that unclear images can be re-taken.   
 **Trigger**: Owner chooses "re-take photograph" option below photograph receipt of this item    
 **Precondition**:   
-1. Owner has uploaded at least one photograph receipt for this item in trade history   
+1. Owner has uploaded at least one photograph receipt for this item     
 2. Owner knows the path of photograph receipt that he wants to retake     
 **Postcondition**:   
-On success the choosed photograph receipt is deleted and replaced by another photograph    
+On success the chosen photograph receipt is deleted and is replaced by another photograph    
 **Notes**:   
 -OS23   
   
 _**Basic Flow**_:   
-1. Owner finds this photograph receipt for item in trade request (in trade history) and chooses "Retake Photograph" option     
+1. Owner finds this photograph receipt for item and chooses "Retake Photograph" option     
 2. System prompts owner to enter complete path of the re-taked photograph file in his device  
 3. Owner enters correct path of photograph receipt that he wants to retake       
 4. System deletes former photograph receipt for item and uploads new photograph onto server    
