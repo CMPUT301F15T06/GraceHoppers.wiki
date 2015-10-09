@@ -33,10 +33,10 @@ _**Exceptions**_:
 -6.3: System continues to step 7   
 
 _**Test**_  
-1. Owner can look up the existing item's info
-2. Owner can change any editable field on the item
-3. Item's info is updated
-4. Item's updated info is stored onto the server
+1. Owner can look up the existing item's info  
+2. Owner can change any editable field on the item  
+3. Item's info is updated  
+4. Item's updated info is stored onto the server  
 5. Check for connection to the server
 
 ```
@@ -72,20 +72,17 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
    Book booky = new Book();
         booky.setTitle("How to code good");  
           
-          
-        
         testAccount.addItem(booky); 
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 
         String new_title = "Baking for Arsonists"
-        String new_author = "Burnabee Burns"
-        int new_quantity =7;
-        int new_category = 2;
-        int new_quality = 25;
-        boolean new_private = false;
-        boolean new_comments = true;
-        Photo new_photo = new Photo(0); //no photo
-
+        
+       
+        
+        
+        
+        
+        
        testAccount.getbooks().getBook(0).updateInfo(new_title,new_author,new_quantity,new_category,new_quality,new_private,new_comments,new_photo); //
       
         booky.changeTitle(new_title);  
@@ -103,13 +100,15 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         Account testAccount = new Account();
         Book booky = new Book();
         booky.setAuthor("Abram Hindle");
+String new_author = "Burnabee Burns"
 
 }
 
    public void testUpdateQuantity(){
  Account testAccount = new Account();
    Book booky = new Book();
-        booky.setQuantity(1); 
+        booky.setQuantity(1);
+ int new_quantity =7; 
 
 }
 
@@ -117,30 +116,36 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
 Account testAccount = new Account();
    Book booky = new Book();
 booky.setCategory("textbook"); 
+int new_category = 2;
 }
 
    public void testUpdateQuality(){
    Account testAccount = new Account();
    Book booky = new Book();
    booky.setQuality(5);
+int new_quality = 25;
 }
 
    public void testUpdatePrivate(){
 Account testAccount = new Account();
    Book booky = new Book();
 booky.setPrivate(false);
+boolean new_private = false;
 }
 
    public void testUpdateComments(){
 Account testAccount = new Account();
    Book booky = new Book();
 booky.setComments(false);
+boolean new_comments = true;
 }
 
    public void testUpdatePhoto(){
 Account testAccount = new Account();
    Book booky = new Book();
 booky.setPhoto(0);
+Photo new_photo = new Photo(0); //no photo
+
 }
 
 }
