@@ -9,7 +9,7 @@ Borrower/Owner
 
 **Goal:**
 
-Enable borrower/owner to compose counter trade initialized with the items of the former trade.
+Enable borrower/owner to compose counter trade initialized with the items of the former trade. The counter trade initializer may choose a different item on their side of the trade.
 
 **Trigger:**
 
@@ -50,3 +50,14 @@ The former trade that new counter-trade is based on should be declined (in trade
 4.0 Borrower/Owner does not have connection to the server   
    -4.1: System notifies borrower/owner that the counter request will be sent when server connection is   restored    
    -4.2: System stores the counter trade request on the local system 
+
+**Test:**
+
+1.0 That the counter trade is created and seen by the other user
+
+2.0 Test Connectivity
+
+3.0 Catch blank fields
+
+4.0 Catch user who does not make a change/doesn't decline (ie, a counter trade is made but item is removed and added back to trade and remains the same)
+
