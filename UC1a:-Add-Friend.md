@@ -64,7 +64,7 @@ public class AddFriendTest extends ActivityInstrumentationTestCase2{
 }
 
 public void testcheckConnectivity(){
-        //if theres no connectivity, direct user to login page
+        //if theres no connectivity, direct user to friendlist
         DataModel dataModel =new DataModel();
 
         MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
@@ -80,6 +80,7 @@ public void testcheckConnectivity(){
     }
 
 public void testaddFriend(){
+//test to add a new friend
    Account friendo = new Account("yourfriend","friendly@ualberta.ca","Montreal");
    Account me = new Account("myself","memer@ualberta.ca","Grande Prairie");
 
