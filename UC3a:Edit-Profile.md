@@ -66,6 +66,26 @@ public class EditProfileTest extends ActivityInstrumentationTestCase2{
         super(EditProfile.class);
     }
 
+   public void testEditEmail(){
+//test to change user's email
+   Account testAccount = new Account("coolperson", "cool@ualberta.ca", "Calgary");
+   String new_email = "uncool@ualberta.ca";
+   String bad_email = "what";
+
+   EditEmail(testAccount, new_email);
+   assertTrue(testAccount.getEmail()==new_email);
+
+   //cant change email to something invalid
+   try{EditEmail(testAccount, bad_email);
+} catch (InvalidEmailException e){
+   showmessage("Invalid email");
+   assertFalse(testAccount.getEmail()==bad_email);
+   
+}
+
+
+
+}
 
 
 
