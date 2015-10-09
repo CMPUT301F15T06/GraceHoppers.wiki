@@ -38,6 +38,7 @@ Definitions:
 **friend**: Someone the _user_ adds on their account to view their items and potentially trade with     
 **sysadmin**: a management _user_ for the application   
 **System**: See sysadmin   
+**Cache**: Local memory where data is stored on the user's phone (Not stored on the server).   
 **local system**: local resources that exist on the user's device   
 **trade**: the exchange of one item for another   
 **browse**: look through items that met the user's specifications   
