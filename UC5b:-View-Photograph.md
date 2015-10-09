@@ -14,6 +14,7 @@
 
 **Notes**:  
 -OS22  
+-BS14
 
 _**Basic Flow**_:  
 1.User chooses to view the item description     
