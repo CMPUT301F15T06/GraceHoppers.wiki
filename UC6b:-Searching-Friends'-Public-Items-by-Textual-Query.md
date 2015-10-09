@@ -101,16 +101,16 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 
 Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccounta.items()); //storing the list inside the Account class
+dataModel.save(testAccounta.getItems()); //storing the list inside the Account class
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountb.items()); //storing the list inside the Account class
+dataModel.save(testAccountb.getItems()); //storing the list inside the Account class
 
 
 Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, "A dark Dr. Seuss story"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountc.items); //storing the list inside the Account class
+dataModel.save(testAccountc.getItems()); //storing the list inside the Account class
 
 //test retrieval of publicly listed items by category - should not return private items from testAccountc
 
@@ -125,14 +125,14 @@ publicFriendListByTQuery.setPublicView(dataModel.loadPublicFriend("Dark")); //as
 
 //check contents of public list, assert it is in the proper order, and check that the items are of the matching query
 
-assertTrue(publicFriendListByTQuery.getPublicView(0) == testAccountb.items.get(0));
+assertTrue(publicFriendListByTQuery.getPublicView(0) == testAccountb.getItem(0));
 
 //assert that the privately listed item is not listed
 
 assertTrue(publicFriendListByTQuery.getPublicViewSize() == 1);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
 privateList.setPrivateView(dataModel.loadPrivate());
-assertTrue(privateList.getPivateView(0) == testAccountc.items.get(0));
+assertTrue(privateList.getPrivateView(0) == testAccountc.getItem(0));
 
 }
 
@@ -143,19 +143,19 @@ public void testTextualWithinCategory(){
 
 Account testAccounta = new Account("Hue", "Hue@hotmail.com", "GP"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccounta.items()); //storing the list inside the Account class
+dataModel.save(testAccounta.getItems()); //storing the list inside the Account class
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountb.items()); //storing the list inside the Account class
+dataModel.save(testAccountb.getItems()); //storing the list inside the Account class
 
 Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 3, public, "A dark Dr. Seuss story"); //assume adds to a list, 3= a category represented like an enum 
-dataModel.save(testAccountc.items); //storing the list inside the Account class
+dataModel.save(testAccountc.getItems()); //storing the list inside the Account class
 
 Account testAccountd = new Account("Joe", "joe@ualberta.ca", "Whoville");
 testAccountd.addItem("Windchimes", testAccountd.getUsername(), 1, 4, 6, private, "A dark sounding sound"); //assume adds to a list, 3= a category represented like an enum 
-dataModel.save(testAccountd.items); //storing the list inside the Account class
+dataModel.save(testAccountd.getItems()); //storing the list inside the Account class
 
 //test retrieval of publicly listed items by textual query and category - should not return private items from testAccountc
 
@@ -171,14 +171,14 @@ publicFriendListByTQC.setPublicView(dataModel.loadPublicFriend(6, "Dark")); //as
 
 //check contents of public list by matching textual query + category - b should be the only one in the list
 
-assertTrue(publicFriendListByTQC.getPublicView(0) == testAccountb.items.get(0));
+assertTrue(publicFriendListByTQC.getPublicView(0) == testAccountb.getItems(0));
 
 //assert that the privately listed item is not listed
 
-assertTrue(publicFriendListByTQC.items.size() == 1);
+assertTrue(publicFriendListByTQC.getItemsSize() == 1);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
 privateList.setPrivateView(dataModel.loadPrivate());
-assertTrue(privateList.getPrivateView(0) == testAccountd.items.get(0));
+assertTrue(privateList.getPrivateView(0) == testAccountd.getItem(0));
 assertTrue(privateList.getPrivateViewSize() == 1);
 
 }
