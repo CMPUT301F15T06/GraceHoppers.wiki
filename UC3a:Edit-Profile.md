@@ -37,13 +37,14 @@ US2
 5. System directs user to profile
 
 **Exceptions:**  
-1.0 If the user is not the owner of this profile      
-   -1.1: System notifies user that he cannot edit this profile   
-   -1.2: Continue to step 5    
-3.0 If the user does not fill all required information
-   -3.1: System notifies the user to finish editing    
-   -3.2: System continues to check whether the user fills all information  
-   -3.3: If completed, continue to 5  
+3.0 If the user gives an invalid email  
+   -3.1: System tells user that the email is invalid  
+   -3.2: System continues to check whether the user fills all information
+   -3.3: If completed, continue to 5
+3.1 If the user does not fill all required information
+   -3.1.1: System notifies the user to finish editing    
+   -3.1.2: System continues to check whether the user fills all information  
+   -3.1.3: If completed, continue to 5  
 4.0 User does not have connection to the server   
   -4.1: System notifies user that the profile will be updated when server connection is restored  
   -4.2: System stores the modified profile on the local system  
@@ -71,6 +72,7 @@ public class EditProfileTest extends ActivityInstrumentationTestCase2{
    Account testAccount = new Account("coolperson", "cool@ualberta.ca", "Calgary");
    String new_email = "uncool@ualberta.ca";
    String bad_email = "what";
+   String blank_email = "";
 
    EditEmail(testAccount, new_email);
    assertTrue(testAccount.getEmail()==new_email);
@@ -82,6 +84,16 @@ public class EditProfileTest extends ActivityInstrumentationTestCase2{
    assertFalse(testAccount.getEmail()==bad_email);
    
 }
+
+   //cant leave it blank
+   try{EditEmail(testAccount, blank_email);
+} catch (InvalidEmailException e){
+   showmessage("Invalid email");
+   assertFalse(testAccount.getEmail()==blank_email);
+   
+}
+
+
 
 
 
