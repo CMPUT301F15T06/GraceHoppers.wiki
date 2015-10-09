@@ -65,15 +65,15 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         assertTrue(b.getAuthor()==booky.getAuthor() && b.getTitle()==booky.getTitle() && b.getQuantity()==booky.getQuantity() && b.getCategory()==booky.getCategory()); //is the book we retrieved the same as the one we stored
   }
 
-
-    public void testUpdateInfo(){
 //tests to see if any/all field can be changed:
+    public void testUpdateTitle(){
+
    Account testAccount = new Account();
    Book booky = new Book();
         booky.setTitle("How to code good");  
-        booky.setAuthor("Abram Hindle");  
-        booky.setQuantity(1);  
-        booky.setCategory(4); //category is a number system because users cant write their own
+          
+          
+        
         testAccount.addItem(booky); 
         assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
 
@@ -86,13 +86,8 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         boolean new_comments = true;
         Photo new_photo = new Photo(0); //no photo
 
-       testAccount.getbooks().
-
-
-
-
-
-
+       testAccount.getbooks().getBook(0).updateInfo(new_title,new_author,new_quantity,new_category,new_quality,new_private,new_comments,new_photo); //
+      
         booky.changeTitle(new_title);  
         booky.setAuthor(new_author);  
         booky.setQuantity(new_quantity);  
@@ -102,6 +97,50 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         booky.setComments(new_comments);   
         booky.setPhoto(new_photo);
 
+}
+
+   public void testUpdateAuthor(){
+        Account testAccount = new Account();
+        Book booky = new Book();
+        booky.setAuthor("Abram Hindle");
+
+}
+
+   public void testUpdateQuantity(){
+ Account testAccount = new Account();
+   Book booky = new Book();
+        booky.setQuantity(1); 
+
+}
+
+   public void testUpdateCategory(){
+Account testAccount = new Account();
+   Book booky = new Book();
+booky.setCategory("textbook"); 
+}
+
+   public void testUpdateQuality(){
+   Account testAccount = new Account();
+   Book booky = new Book();
+   booky.setQuality(5);
+}
+
+   public void testUpdatePrivate(){
+Account testAccount = new Account();
+   Book booky = new Book();
+booky.setPrivate(false);
+}
+
+   public void testUpdateComments(){
+Account testAccount = new Account();
+   Book booky = new Book();
+booky.setComments(false);
+}
+
+   public void testUpdatePhoto(){
+Account testAccount = new Account();
+   Book booky = new Book();
+booky.setPhoto(0);
 }
 
 }
