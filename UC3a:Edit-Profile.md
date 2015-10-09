@@ -9,7 +9,7 @@ all users having an account
 
 **Goal:**
 
-Enable users to edit his profile(must contain information about email address and city).
+Enable users to edit his profile(must contain information about email address and city) and photo download preference.   
 
 **Trigger:** 
 
@@ -24,9 +24,10 @@ The user chooses "Edit" open when viewing his personal information profile.
 
 On success the user can check his modified profile.  
 
-**Notes:** 
-
-US2
+**Notes:**   
+BS11   
+US1   
+US2   
 
 **Basic Flow:**  
 1. User chooses "Edit" option under his profile  
