@@ -1,5 +1,7 @@
 This page should be maintained and up-to-date as we go along.  
-<strike>Strike</strike> through parts that are finished. :)
+<strike>Strike</strike> through parts that are finished. :)  
+
+For specific dates, see [Release Planning -- Exact Dates](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/Release-Planning----Exact-Dates)  
 Parts we want to have done before part 4:
 -------  
 1.01.01: As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.     
