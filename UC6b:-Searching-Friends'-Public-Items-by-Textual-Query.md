@@ -121,18 +121,18 @@ Account publicFriendListByTQuery = new Account("MyName", "myName@hotmail.com", "
 publicFriendListByTQuery.addFriend(testAccounta);
 publicFriendListByTQuery.addFriend(testAccountb);
 publicFriendListByTQuery.addFriend(testAccountc);
-publicFriendListByTQuery.items = dataModel.loadPublicFriend("Dark"); //assuming some form of passing to match the textual query
+publicFriendListByTQuery.setPublicView(dataModel.loadPublicFriend("Dark")); //assuming some form of passing to match the textual query
 
 //check contents of public list, assert it is in the proper order, and check that the items are of the matching query
 
-assertTrue(publicFriendListByTQuery.items.get(0) == testAccountb.items.get(0));
+assertTrue(publicFriendListByTQuery.getPublicView(0) == testAccountb.items.get(0));
 
 //assert that the privately listed item is not listed
 
-assertTrue(publicFriendListByTQuery.items.size() == 1);
+assertTrue(publicFriendListByTQuery.getPublicViewSize() == 1);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
-privateList.items = dataModel.loadPrivate();
-assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
+privateList.setPrivateView(dataModel.loadPrivate());
+assertTrue(privateList.getPivateView(0) == testAccountc.items.get(0));
 
 }
 
@@ -167,19 +167,19 @@ publicFriendListByTQC.addFriend(testAccounta);
 publicFriendListByTQC.addFriend(testAccountb);
 publicFriendListByTQC.addFriend(testAccountc);
 publicFriendListByTQC.addFriend(testAccountd);
-publicFriendListByTQC.items = dataModel.loadPublicFriend(6, "Dark"); //assuming some form of passing to match the textual query
+publicFriendListByTQC.setPublicView(dataModel.loadPublicFriend(6, "Dark")); //assuming some form of passing to match the textual query
 
 //check contents of public list by matching textual query + category - b should be the only one in the list
 
-assertTrue(publicFriendListByTQC.items.get(0) == testAccountb.items.get(0));
+assertTrue(publicFriendListByTQC.getPublicView(0) == testAccountb.items.get(0));
 
 //assert that the privately listed item is not listed
 
 assertTrue(publicFriendListByTQC.items.size() == 1);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
-privateList.items = dataModel.loadPrivate();
-assertTrue(privateList.items.get(0) == testAccountd.items.get(0));
-assertTrue(privateList.items.size() == 1);
+privateList.setPrivateView(dataModel.loadPrivate());
+assertTrue(privateList.getPrivateView(0) == testAccountd.items.get(0));
+assertTrue(privateList.getPrivateViewSize() == 1);
 
 }
 
@@ -217,9 +217,9 @@ public void testNoPublicTQItems{
 
  Account publicTQFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
  
- publicTQFriendList.items = dataModel.loadPublicFriend("Dark");
+ publicTQFriendList.setPublicView(dataModel.loadPublicFriend("Dark"));
 
- assertTrue(publicTQFriendList.items.size() ==0);
+ assertTrue(publicTQFriendList.getPublicViewSize() ==0);
 }
 
 }
