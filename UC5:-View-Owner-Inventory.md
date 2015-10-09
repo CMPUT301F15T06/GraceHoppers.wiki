@@ -35,3 +35,23 @@ _**Exceptions**_:
 -5.2 System continues to step 3    
 
 Test:
+
+```
+
+public ViewOwnerInventroyTest extends ActivityInstrumentationTestCase{  
+
+//this test checks if the ViewOwnerInventory class returns the right Inventory  
+
+//this function checks if you can view your own inventory   
+public void checkMyOwnInventory(){  
+
+    assertTrue();      
+}  
+ 
+```   
+
+```   
+//test for empty Inventory
+public void testEmptyInventory(){  
+}  
+```   
