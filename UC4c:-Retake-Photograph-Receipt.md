@@ -13,10 +13,10 @@ On success the chosen photograph receipt is deleted and is replaced by another p
   
 _**Basic Flow**_:   
 1. Owner finds this photograph receipt for item and chooses "Retake Photograph" option     
-2. System get camera to re-take photo    
-3. Owner retake photo     
+2. System gets camera to re-take photo    
+3. Owner retakes photo     
 4. System shows owner preview of photo     
-5. Owner approve of retaken photo      
+5. Owner approves of retaken photo      
 6. System deletes former photograph receipt for item and uploads new photograph onto server    
 7. System directs owner to page that contains this photograph         
 
