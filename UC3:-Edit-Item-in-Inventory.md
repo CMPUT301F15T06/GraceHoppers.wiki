@@ -72,7 +72,27 @@ public class EditItemTest extends ActivityInstrumentationTestCase2{
         booky.setTitle("How to code good");  
         booky.setAuthor("Abram Hindle");  
         booky.setQuantity(1);  
-        booky.setCategory("Textbook"); 
+        booky.setCategory(4); //category is a number system because users cant write their own
+        testAccount.addItem(booky); 
+        assertTrue(testAccount.getbooks().hasItem(booky)); //booky is in the account's booklist
+
+        String new_title = "Baking for Arsonists"
+        String new_author = "Burnabee Burns"
+        int new_quantity =7;
+        int new_category = 2;
+        int new_quality = 25;
+        boolean new_private = false;
+        boolean new_comments = true;
+        Photo new_photo = new Photo(0); //no photo
+
+        booky.setTitle(new_title);  
+        booky.setAuthor(new_author);  
+        booky.setQuantity(new_quantity);  
+        booky.setCategory(new_category);
+        booky.setQuality(new_quality);  
+        booky.setPrivate(new_private);  
+        booky.setComments(new_comments);   
+        booky.setPhoto(new_photo);
 
 }
 
