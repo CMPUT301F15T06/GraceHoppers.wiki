@@ -1,4 +1,4 @@
-This is our group's CMPUT 301 project at the University of Alberta. A book trading app that allows users to make book trades with friends. 
+This is our group's CMPUT 301 project at the University of Alberta. A book trading app that allows users to make book trades with friends.  
     Copyright (C) 2015  Linda Zhang, Nicole Lovas, Jillian Lovas, Hong Chen, Hong Wang, Patricia Juarez Reyes
 
     This program is free software: you can redistribute it and/or modify
