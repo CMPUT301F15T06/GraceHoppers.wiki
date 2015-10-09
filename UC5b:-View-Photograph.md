@@ -85,3 +85,23 @@ public void testNotExist(){
      assertTrue(viewNoPhotoItem.getImageList().size() == 0);  
 }  
 ```   
+
+
+
+```   
+
+//this function tests for connectivity
+public void testcheckConnectivity(){
+                    
+MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+          try{mockNetWorkManager.connect();
+          assertTrue(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+       }
+       catch(NetWorkNotAvailableException x){
+            showMessage("Network unavailable, user will be notified when connection returns"); //will write method for this
+            assertFalse(mockNetWorkManager.connect()); //will have to sort out our return value and what to assert
+          }//end of catch
+          
+    }
+
+```   
