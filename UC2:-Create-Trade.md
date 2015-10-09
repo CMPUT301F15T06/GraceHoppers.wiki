@@ -87,7 +87,7 @@ public CreateTrade extends ActivityInstrumentationTestCase{
     firstAccount.createTrade(secAccount, "Special Book", "Cool Book", "5.00", 0); //this is very mocked up; will need to be more specific once we set up the createTrade function
     datamodel.saveTrade(firstAccount);
 
-    assertTrue(secAccount.getTradeNotifications()==1);
+    assertTrue(secAccount.getTrades()==1);
 
   }
 
