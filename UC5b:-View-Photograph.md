@@ -19,7 +19,8 @@
 _**Basic Flow**_:  
 1.User chooses to view the item description     
 2.Systems request data from server including the photos   
-3.System attaches the photos to the end of the description   
+3.System attaches the photos to the end of the description if automatic download photo is enabled  
+3a.User chooses to manually download the photo is automatic download is disabled   
 4.System directs the owner to the item description page  
 
 _**Exceptions**_:  
