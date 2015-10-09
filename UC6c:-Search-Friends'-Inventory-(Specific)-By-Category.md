@@ -180,7 +180,7 @@ Datamodel datamodel = new Datamodel();
  Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
  
  Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
- friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, 0); //7= category bu enum value
+ friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, public, 0); //7= category bu enum value
  dataModel.cache(friendAccount.items); //this one caches it locally - .save saves to the server
 
  myAccount.addFriend(friendAccount);
