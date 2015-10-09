@@ -25,12 +25,15 @@ _**Exceptions**_:
 -3.2: Go back to step 1  
 5.0 Owner does not have connection to the server   
 -5.1: System notifies owner he cannot add friend due to connection status   
--5.2: System continues to step 6   
+-5.2: System continues to step 6  
+5.0.01 Desired friend is already in Owner's friendlist  
+-5.1.01: System tells owner that they are already friends  
+-5.2.01: Go back to step 1
 
 _**Test**_  
 1.Find a friend in the database  
 2.Check network connection  
-3.Successfully add a friend
+3.Successfully add a new friend
 
 ```
 import android.test.ActivityInstrumentationTestCase2;
@@ -55,6 +58,7 @@ public class AddFriendTest extends ActivityInstrumentationTestCase2{
     try{searchForFriend("notarealusername"); //check to see if friend exists in database
    } catch (FriendNotFoundException e){
      showmessage("username does not exist");
+     gotoSearchForFriends();
     }  
 
 }
@@ -76,7 +80,18 @@ public void testcheckConnectivity(){
     }
 
 public void testaddFriend(){
+   Account friendo = new Account("yourfriend","friendly@ualberta.ca","Montreal");
+   Account me = new Account("myself","memer@ualberta.ca","Grande Prairie");
 
+   me.addFriend(friendo);
+   assertTrue(me.hasFriend(friendo));
+
+  try{me.addFriend(friendo);
+} catch( AlreadyFriendedException e){ //ensure they're not your friend already
+   showmessage("User is already in your friends list");
+   gotoSearchForFriends();
+   
+   }
 }
 
 
