@@ -67,14 +67,18 @@ public void checkFriendProfile(){
     assertTrue(viewProfileC.getProfileEmail() == accountC.getEmail());    //checks if the profile matches  
 }  
  
+、、、
 
+、、、
 //test for getting a user that does not exist  
 public void testNotExist(){  
      ViewProfile viewNonExistProfile = new ViewProfile();  
      viewNonExistProfile.getProfileByName("NoSuchUser");  
      assertFalse(viewNonExistProfile.profileExist());  
 }  
+、、、
 
+、、、
 //test for searching by username  
 public void testSearchProfile{  
 
