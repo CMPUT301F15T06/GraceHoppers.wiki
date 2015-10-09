@@ -62,7 +62,7 @@ public void checkFriendProfile(){
     aUser.addFriend(accountC);   
 
     ViewProfile viewProfileC = new ViewProfile();  
-    viewProfileA.getProfileByName(aUser.getFriendList().get(0));  //CCC should be in the friend list as the only friend  
+    viewProfileC.getProfileByName(aUser.getFriendList().get(0));  //CCC should be in the friend list as the only friend  
     assertTrue(viewProfileC.profileExist());      
     assertTrue(viewProfileC.getProfileEmail() == accountC.getEmail());    //checks if the profile matches  
 }  
