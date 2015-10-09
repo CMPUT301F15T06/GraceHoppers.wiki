@@ -81,18 +81,3 @@ public void testNewPhotoRecipt(){
 }  
  
 ```   
-
-```   
-// if there was no photo receipt, then the replace returns an invalid boolean
-public void testNoPhotoRecipt(){  
-    Book bookB = new Book();  
-    bookB.setTitle("BBBB");
-    RetakePhotoReceipt retakeNoReceipt = new RetakePhoto();
-    Bitmap aReceipt = new Bitmap(1);
-
-    retakeNoReceipt("BBBB",0, aReceipt);
-    assertTrue(invalid);
-}
-```   
-
-
