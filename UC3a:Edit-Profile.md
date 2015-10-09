@@ -13,7 +13,7 @@ Enable users to edit his profile(must contain information about email address an
 
 **Trigger:** 
 
-The user chooses "Edit" open when viewing his personal information profile.
+The user chooses "Edit" option when viewing his personal information profile.
 
 **Precondition:** 
 
@@ -51,4 +51,7 @@ US2
 
 **Comment:**
 
-**Test:**
+**Test:**  
+1. Owner can change editable information on their profile  
+2. Profile is updated  
+3. Check for connection to the server
