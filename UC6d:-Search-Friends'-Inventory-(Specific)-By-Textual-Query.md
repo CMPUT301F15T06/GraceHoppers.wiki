@@ -41,6 +41,8 @@ On success, a borrower can browse a specific friends' items matching the searche
 
 **BS5:** I want to search/browse the inventories of my friends by textual query..
 
+**BS13:** I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.
+
 
 **Basic Flow:**
 
@@ -50,6 +52,8 @@ On success, a borrower can browse a specific friends' items matching the searche
 
 2.0 The system is prompted to return a certain size of list of items matching the query for displaying to the borrower 
 
+2.1 The system stores the fetched list in the cache.
+
 3.0 The borrower's screen changes to a scrollable list of the items matching the query which the borrower can browse a specific friends' items matching the query as they appear (listed newest at the top of the screen and oldest at the bottom)
 
 4.0 The system will update with more items as the server returns more when the borrower nears the end of the scrollable list
@@ -58,7 +62,7 @@ On success, a borrower can browse a specific friends' items matching the searche
 
 2.1 No connection to the server upon category selection
 
--System informs the borrower that internet access is required to search the server and to try again when connectivity is restored
+-System informs the borrower that internet access is required to search the server and to try again when connectivity is restored and displays previous cache if it has one
 
 2.2 The specific friend has no items matching the textual query
 
@@ -80,6 +84,8 @@ UC6: Browsing Public Items Listed By Friends, and (depending) UC6a: Searching Fr
 
 2.0 Check for connection to server
 
+2.1 Load cache of previously seen items
+
 3.0 Assert if the specific friend has no publicly listed items
 
 ```
@@ -96,16 +102,17 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccounta.items()); //storing the list inside the Account class
+dataModel.cache(testAccounta.items());
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountb.items()); //storing the list inside the Account class
-
+dataModel.cache(testAccountb.items());
 
 Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, "A dark Dr. Seuss story"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountc.items); //storing the list inside the Account class
-
+dataModel.cache(testAccountc.items());
 //test retrieval of specific friend's publicly listed items by textual query - should not return private items from testAccountc
 
 Account specificFriendListByTQuery = new Account("MyName", "myName@hotmail.com", "Calgary");
@@ -138,18 +145,22 @@ public void testTextualWithinCategorySpecific(){
 Account testAccounta = new Account("Hue", "Hue@hotmail.com", "GP"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccounta.items()); //storing the list inside the Account class
+dataModel.cache(testAccounta.items());
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
 dataModel.save(testAccountb.items()); //storing the list inside the Account class
+dataModel.cache(testAccountb.items());
 
 Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 3, public, "A dark Dr. Seuss story"); //assume adds to a list, 3= a category represented like an enum 
 dataModel.save(testAccountc.items); //storing the list inside the Account class
+dataModel.cache(testAccountc.items());
 
 Account testAccountd = new Account("Joe", "joe@ualberta.ca", "Whoville");
 testAccountd.addItem("Windchimes", testAccountd.getUsername(), 1, 4, 6, private, "A dark sounding sound"); //assume adds to a list, 3= a category represented like an enum 
 dataModel.save(testAccountd.items); //storing the list inside the Account class
+dataModel.cache(testAccountd.items());
 
 //test retrieval of publicly listed items by textual query and category - should not return private items from testAccountc
 
@@ -209,6 +220,30 @@ public void testNoSpecificTQItems{
 
  assertTrue(specificTQFriendList.items.size() ==0);
 }
+
+//this function tests if cache is successfully retrieved
+public void testCheckCache(){
+                    
+Datamodel datamodel = new Datamodel();
+
+ Account myAccount = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
+ 
+ Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
+ friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, public, "A dark tale by Dr. Seuss"); //7= category bu enum value
+ dataModel.cache(friendAccount.items); //this one caches it locally - .save saves to the server
+
+ myAccount.addFriend(friendAccount);
+  
+  MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+  assertTrue(mockNetWorkManager.connect()=false);
+  
+  Account cacheList = new Account("person", "person@ualberta.ca", "Neatoville");
+  cacheList.items() = dataModel.loadSpecificFriend(friendAccount, "dark");
+  //I'm really not sure how to check that cache is from the server but not all of it obviously?
+  //so I'm checking that the cache is the same as what was stored by the account
+       
+  assertTrue(cacheList.items.get(0) == friendAccount.items.get(0));
+    }
 
 }
 ```
