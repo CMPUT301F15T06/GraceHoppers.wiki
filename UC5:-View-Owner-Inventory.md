@@ -68,13 +68,19 @@ public void checkMyOwnInventory(){
 
         ViewInventory viewInventory = new ViewInventory();
 
-    assertTrue(viewInventory.getInventoryOfOwner("Owner").get(0) == "AAAA" && viewInventory.getInventoryOfOwner("Owner").get(1) == "BBBB" && viewInventory.getInventoryOfOwner("Owner").get(2) == "CCCC");      
+        assertTrue(viewInventory.getInventoryOfOwner("Owner").get(0) == "AAAA" && viewInventory.getInventoryOfOwner("Owner").get(1) == "BBBB" && viewInventory.getInventoryOfOwner("Owner").get(2) == "CCCC");      
 }  
  
 ```   
 
 ```   
 //test for empty Inventory
-public void testEmptyInventory(){  
+public void testEmptyInventory(){ 
+        Account testAccount = new Account();
+        testAccount.setUserName("OwnerB");
+ 
+        ViewInventory viewInventory = new ViewInventory();
+
+        assertTrue(viewInventory.getInventoryOfOwner("Owner").size() == 0);    
 }  
 ```   
