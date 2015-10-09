@@ -101,18 +101,18 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 
 Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccounta.items()); //storing the list inside the Account class
-dataModel.cache(testAccounta.items());
+dataModel.save(testAccounta.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccounta.getItems());
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountb.items()); //storing the list inside the Account class
-dataModel.cache(testAccountb.items());
+dataModel.save(testAccountb.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccountb.getItems());
 
 Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, "A dark Dr. Seuss story"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountc.items); //storing the list inside the Account class
-dataModel.cache(testAccountc.items());
+dataModel.save(testAccountc.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccountc.getItems());
 //test retrieval of specific friend's publicly listed items by textual query - should not return private items from testAccountc
 
 Account specificFriendListByTQuery = new Account("MyName", "myName@hotmail.com", "Calgary");
@@ -122,18 +122,18 @@ Account specificFriendListByTQuery = new Account("MyName", "myName@hotmail.com",
 specificFriendListByTQuery.addFriend(testAccounta);
 specificFriendListByTQuery.addFriend(testAccountb);
 specificFriendListByTQuery.addFriend(testAccountc);
-specificFriendListByTQuery.items = dataModel.loadSpecificFriend(testAccountb, "Dark"); //assuming some form of passing to match the textual query
+specificFriendListByTQuery.setFriendView(dataModel.browseSpecificFriend(testAccountb, "Dark")); //assuming some form of passing to match the textual query
 
 //check contents of public list, assert it is in the proper order, and check that the items are of the matching query
 
-assertTrue(specificFriendListByTQuery.items.get(0) == testAccountb.items.get(0));
+assertTrue(specificFriendListByTQuery.getItem(0) == testAccountb.getItem(0));
 
 //assert that the privately listed item is not listed
 
 assertTrue(specificFriendListByTQuery.items.size() == 1);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
-privateList.items = dataModel.loadPrivate(testAccountc);
-assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
+privateList.setFriendView(dataModel.loadPrivate(testAccountc));
+assertTrue(privateList.getItem(0) == testAccountc.getItem(0));
 
 }
 
@@ -144,23 +144,23 @@ public void testTextualWithinCategorySpecific(){
 
 Account testAccounta = new Account("Hue", "Hue@hotmail.com", "GP"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, "This book is about ice and cold"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccounta.items()); //storing the list inside the Account class
-dataModel.cache(testAccounta.items());
+dataModel.save(testAccounta.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccounta.getItems());
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, "Halloween novel for dark nights"); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountb.items()); //storing the list inside the Account class
-dataModel.cache(testAccountb.items());
+dataModel.save(testAccountb.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccountb.getItems());
 
 Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 3, public, "A dark Dr. Seuss story"); //assume adds to a list, 3= a category represented like an enum 
-dataModel.save(testAccountc.items); //storing the list inside the Account class
-dataModel.cache(testAccountc.items());
+dataModel.save(testAccountc.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccountc.getItems());
 
 Account testAccountd = new Account("Joe", "joe@ualberta.ca", "Whoville");
 testAccountd.addItem("Windchimes", testAccountd.getUsername(), 1, 4, 6, private, "A dark sounding sound"); //assume adds to a list, 3= a category represented like an enum 
-dataModel.save(testAccountd.items); //storing the list inside the Account class
-dataModel.cache(testAccountd.items());
+dataModel.save(testAccountd.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccountd.getItems());
 
 //test retrieval of publicly listed items by textual query and category - should not return private items from testAccountc
 
@@ -172,19 +172,19 @@ specificFriendListByTQC.addFriend(testAccounta);
 specificFriendListByTQC.addFriend(testAccountb);
 specificFriendListByTQC.addFriend(testAccountc);
 specificFriendListByTQC.addFriend(testAccountd);
-specificFriendListByTQC.items = dataModel.loadSpecificFriend(testAccountb, 6, "Dark"); //assuming some form of passing to match the textual query
+specificFriendListByTQC.setFriendView(dataModel.browseSpecificFriend(testAccountb, 6, "Dark")); //assuming some form of passing to match the textual query
 
 //check contents of public list by matching textual query + category - b should be the only one in the list
 
-assertTrue(publicFriendListByTQC.items.get(0) == testAccountb.items.get(0));
+assertTrue(publicFriendListByTQC.getItem(0) == testAccountb.getItem(0));
 
 //assert that the privately listed item is not listed
 
-assertTrue(publicFriendListByTQC.items.size() == 1);
+assertTrue(publicFriendListByTQC.getFriendViewSize() == 1);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
 privateList.items = dataModel.loadPrivate(testAccountd);
-assertTrue(privateList.items.get(0) == testAccountd.items.get(0));
-assertTrue(privateList.items.size() == 1);
+assertTrue(privateList.getItem(0) == testAccountd.getItem(0));
+assertTrue(privateList.getFriendViewSize() == 1);
 
 }
 
@@ -210,15 +210,15 @@ public void testNoSpecificTQItems{
  
  Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
  friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, "A dark tale by Dr. Seuss"); //7= category bu enum value
- dataModel.save(friendAccount.items); 
+ dataModel.save(friendAccount.getItems()); 
 
  myAccount.addFriend(friendAccount);
 
  Account specificTQFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
  
- specificTQFriendList.items = dataModel.loadSpecificFriend(friendAccount, "Dark");
+ specificTQFriendList.setFriendView(dataModel.loadSpecificFriend(friendAccount, "Dark"));
 
- assertTrue(specificTQFriendList.items.size() ==0);
+ assertTrue(specificTQFriendList.getFriendViewSize() ==0);
 }
 
 //this function tests if cache is successfully retrieved
@@ -230,7 +230,7 @@ Datamodel datamodel = new Datamodel();
  
  Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
  friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, public, "A dark tale by Dr. Seuss"); //7= category bu enum value
- dataModel.cache(friendAccount.items); //this one caches it locally - .save saves to the server
+ dataModel.cache(friendAccount.getItems()); //this one caches it locally - .save saves to the server
 
  myAccount.addFriend(friendAccount);
   
@@ -238,11 +238,11 @@ Datamodel datamodel = new Datamodel();
   assertTrue(mockNetWorkManager.connect()=false);
   
   Account cacheList = new Account("person", "person@ualberta.ca", "Neatoville");
-  cacheList.items() = dataModel.loadSpecificFriend(friendAccount, "dark");
+  cacheList.setFriendView(dataModel.loadSpecificFriend(friendAccount, "dark"));
   //I'm really not sure how to check that cache is from the server but not all of it obviously?
   //so I'm checking that the cache is the same as what was stored by the account
        
-  assertTrue(cacheList.items.get(0) == friendAccount.items.get(0));
+  assertTrue(cacheList.getItem(0) == friendAccount.getItem(0));
     }
 
 }
