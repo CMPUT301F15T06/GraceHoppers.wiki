@@ -96,9 +96,10 @@ public abstract class Book extends Object{
     private String category;  
     private int quality;   
     private boolean private;  
-    private String comments;  
+    private String comments; 
+    private Bitmap photo; 
     
-    public Book(){  
+    public Book()  throws InvalidArgumentException{  
         this.setTitle();  
         this.setAuthor();  
         this.setQuantity();  
@@ -106,14 +107,16 @@ public abstract class Book extends Object{
         this.setQuality();  
         this.setPrivate();  
         this.setComments();   
+        this.setPhoto();
     }
 
     //The input for these methods comes from findbyView(R.id.__) code in {...}
-    public void setTitle(){...}  
-    public void setAuthor(){...}  
-    public void setQuantity(){...}  
-    public void setCategory(){...}  
-    public void setQuality(){...}  
-    public void setPrivate(){...} 
-    public void setComments(){...}   
+    public void setTitle() throws InvalidArgumentException{...}  
+    public void setAuthor() throws InvalidArgumentException{...}  
+    public void setQuantity() throws InvalidArgumentException{...}  
+    public void setCategory() throws InvalidArgumentException{...}  
+    public void setQuality() throws InvalidArgumentException{...}  
+    public void setPrivate() throws InvalidArgumentException{...} 
+    public void setComments() throws InvalidArgumentException{...}   
+    public void setPhoto() throws InvalidArgumentException{...}   
 ```
