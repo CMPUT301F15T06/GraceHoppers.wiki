@@ -28,7 +28,7 @@ _**Exceptions**_:
 -5.2: System continues to step 6   
 
 _**Test**_  
-1.Find a friend in the database
+1.Find a friend in the database  
 2.Check network connection  
 3.Successfully add a friend
 
@@ -69,11 +69,15 @@ public void testcheckConnectivity(){
         catch(NetWorkNotAvailableException x){
             showMessage("network unavailable"); //will write method for this
 
-            goToLogin(); //sends user to login page
+            goToFriendList(); //sends user to friend list
 
         }
 
     }
+
+public void testaddFriend(){
+
+}
 
 
 }
