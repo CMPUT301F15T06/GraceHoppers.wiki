@@ -2,8 +2,7 @@ Definitions:
  
 **Author**:the composer/writer of the literary work in question  
 (http://dictionary.reference.com/browse/author)   
-**User**: a person who uses this app   
-**Owner**: a user who has items available for exchange       
+**User**: a person who uses this app       
 **Username**: identity of user on this app     
 **Login**: page where application asks user for _username_ and password     
 **Logout**: user choose to stop     
@@ -19,6 +18,7 @@ Definitions:
 **System**: See sysadmin   
 **Cache**: Local memory where data is stored on the user's phone (Not stored on the server).   
 **Local System**: local resources that exist on the user's device   
+**Owner**: a user who has items available for exchange     
 **Trade**: the exchange of one item for another   
 **Counter trade**: when the owner declines the trade, owner/ borrower can compose a counter trade initialized with this declined trade.        
 **Current Trade List:** the trade list containing trades that have not been accepted or declined by owner          
