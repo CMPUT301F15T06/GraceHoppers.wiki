@@ -11,7 +11,23 @@ Definitions:
 **profile**: attached to a _username_, includes user information such as city and email     
 **name**: title of the item         
 **quantity**: number of the same _item_ that the owner owns      
-**category**: one of 10 types of _items:_ 
+**category**: one of 10 types of _items:_     
+**item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments   
+**inventory**: a list of items that the _owner_ owns      
+**friend**: Someone the _user_ adds on their account to view their items and potentially trade with     
+**sysadmin**: a management _user_ for the application   
+**System**: See sysadmin   
+**Cache**: Local memory where data is stored on the user's phone (Not stored on the server).   
+**local system**: local resources that exist on the user's device   
+**trade**: the exchange of one item for another   
+**Counter trade**: when the owner declines the trade, owner/ borrower can compose a counter trade initialized with this declined trade.        
+**current trade list:** the trade list containing trades that have not been accepted or declined by owner          
+**trade history:** the trade list containing trades that have been accepted or declined by owner.    
+**photograph receipt:** the photo receipt attached by owner under items that has been traded  
+**browse**: look through items that met the user's specifications   
+**share preference**: owner choosing whether the added item can be viewed by other friends    
+**public**: all friends can view/trade on this item   
+
 
 -Hardback: a book bound in cloth, leather, or the like, over stiff material (http://dictionary.reference.com/browse/hardcover?s=t)   
 
@@ -31,25 +47,12 @@ Definitions:
 
 -Recipe: a book containing detailed cooking instructions   
 
--Tools/DIY: "Do-it-yourself" self-learning books    
-         
-**item**: a book that the _owner_ owns, each item has a name, quantity, genre, share options, comments   
-**inventory**: a list of items that the _owner_ owns      
-**friend**: Someone the _user_ adds on their account to view their items and potentially trade with     
-**sysadmin**: a management _user_ for the application   
-**System**: See sysadmin   
-**Cache**: Local memory where data is stored on the user's phone (Not stored on the server).   
-**local system**: local resources that exist on the user's device   
-**trade**: the exchange of one item for another   
-**browse**: look through items that met the user's specifications   
-**share preference**: owner choosing whether the added item can be viewed by other friends    
-**public**: all friends can view/trade on this item   
-
+-Tools/DIY: "Do-it-yourself" self-learning books   
 Paperbackswap: http://www.paperbackswap.com/index.php     
 -Book-swapping website     
 -members pay for shipping of the book they mail out     
--operate on a credit system: you get two points for signing up after posting 10 books, and a credit for every book receive -order a book for 1 credit     
-**Counter trade**: when the owner declines the trade, owner/ borrower can compose a counter trade initialized with this declined trade.     
-**current trade list:** the trade list containing trades that have not been accepted or declined by owner      
-**trade history:** the trade list containing trades that have been accepted or declined by owner. 
-**photograph receipt:** the photo receipt attached by owner under items that has been traded
+-operate on a credit system: you get two points for signing up after posting 10 books, and a credit for every book receive -order a book for 1 credit      
+         
+
+  
+  
