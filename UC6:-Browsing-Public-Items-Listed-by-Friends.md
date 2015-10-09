@@ -111,19 +111,19 @@ Account publicFriendList = new Account("someone2", "someone2@ualberta.ca", "Whov
 publicFriendList.addFriend(testAccounta);
 publicFriendList.addFriend(testAccountb);
 publicFriendList.addFriend(testAccountc);
-publicFriendList.items = dataModel.loadPublicFriend();
+publicFriendList.setPublicView(dataModel.browsePublicFriend()); //pulls a list of public items to store in a list of the account's personal public view
 
 //check contents of public list, assert it is in the proper order
 
-assertTrue(publicFriendList.items.get(0) == testAccounta.items.get(0));
-assertTrue(publicFriendList.items.get(1) == testAccountb.items.get(0));
+assertTrue(publicFriendList.getPublicView(0) == testAccounta.items.get(0));
+assertTrue(publicFriendList.getPublicView(1) == testAccountb.items.get(0));
 
 //assert that the privately listed item is not listed
 
-assertTrue(publicFriendList.items.size() == 2);
+assertTrue(publicFriendList.publicView.size() == 2);
 Account privateList = new Account("PrivateDude", "privacy@yahoo.ca", "None");
-privateList.items = dataModel.loadPrivate();
-assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
+privateList.setPrivateView(dataModel.loadPrivate(testAccountc));
+assertTrue(privateList.getPrivateView(0) == testAccountc.items.get(0));
 }
 
 //this function tests for connectivity
@@ -160,9 +160,9 @@ public void testNoPublicItems{
  
  Account publicFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
 
- publicFriendList.items = dataModel.loadPublicFriend();
+ publicFriendList.setPublicView(dataModel.browsePublicFriend());
 
- assertTrue(publicFriendList.items.size() ==0);
+ assertTrue(publicFriendList.getPublicViewSize() ==0);
 }
 
 }
