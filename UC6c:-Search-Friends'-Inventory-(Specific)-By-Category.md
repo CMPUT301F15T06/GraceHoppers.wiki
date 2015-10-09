@@ -99,23 +99,23 @@ DataModel datamodel = new DataModel(); //for saving/loading/etc
 Account testAccounta = new Account("shadownater", "shadownater@hotmail.com", "Edmonton"); 
 testAccounta.addItem("Cool Book", testAccounta.getUsername(), 1, 5, 6, public, 0); //assume adds to a list created in testAccount class
 testAccounta.addItem("Nice Book", testAccounta.getUsername(), 1, 5, 6, public, 0);
-dataModel.save(testAccounta.items()); //storing the list inside the Account class
-dataModel.cache(testAccounta.items); //this one caches it locally - .save saves to the server
+dataModel.save(testAccounta.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccounta.getItems()); //this one caches it locally - .save saves to the server
 
 Account testAccountb = new Account("jlovas", "jlovas@ualberta.ca", "Edmonton");
 testAccountb.addItem("Spooky Book", testAccountb.getUsername(), 1, 4, 6, public, 0); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountb.items()); //storing the list inside the Account class
-dataModel.cache(testAccountb.items); //this one caches it locally - .save saves to the server
+dataModel.save(testAccountb.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccountb.getItems()); //this one caches it locally - .save saves to the server
 
 Account testAccountc = new Account("someone", "someone@ualberta.ca", "Whoville");
 testAccountc.addItem("Horton Hears a Who", testAccountc.getUsername(), 1, 4, 6, private, 0); //assume adds to a list, 6= a category represented like an enum 
-dataModel.save(testAccountc.items); //storing the list inside the Account class
-dataModel.cache(testAccountc.items); //this one caches it locally - .save saves to the server
+dataModel.save(testAccountc.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccountc.getItems()); //this one caches it locally - .save saves to the server
 
 Account testAccountd = new Account("me", "me@ualberta.ca", "Cool Village");
 testAccountd.addItem("How to be Cool", testAccountd.getUsername(), 1, 4, 3, private, 0); //assume adds to a list, 3= a category represented like an enum 
-dataModel.save(testAccountd.items); //storing the list inside the Account class
-dataModel.cache(testAccountd.items); //this one caches it locally - .save saves to the server
+dataModel.save(testAccountd.getItems()); //storing the list inside the Account class
+dataModel.cache(testAccountd.getItems()); //this one caches it locally - .save saves to the server
 
 //test retrieval of publicly listed items by category - should not return private items from testAccountc
 
@@ -127,18 +127,18 @@ specificFriendListByCategory.addFriend(testAccounta);
 specificFriendListByCategory.addFriend(testAccountb);
 specificFriendListByCategory.addFriend(testAccountc);
 specificFriendListByCategory.addFriend(testAccountd);
-specificFriendListByCategory.items = dataModel.loadSpecificFriend(testAccounta, 6); //assuming some form of passing to grab correct category
+specificFriendListByCategory.setFriendView(dataModel.browseSpecificFriend(testAccounta, 6)); //assuming some form of passing to grab correct category
 
 //check contents of public list, assert it is in the proper order, and also checks that they are of the category (6)
 
-assertTrue(specificFriendListByCategory.items.get(0) == testAccounta.items.get(0));
-assertTrue(specificFriendListByCategory.items.get(1) == testAccounta.items.get(1));
+assertTrue(specificFriendListByCategory.getItem(0) == testAccounta.getItem(0));
+assertTrue(specificFriendListByCategory.getItem(1) == testAccounta.getItem(1));
 //assert that the privately listed item is not listed
 
 assertTrue(specificFriendListByCategory.items.size() == 1);
 Account privateList = new Account("PrivateDude", privacy@yahoo.ca", "None");
-privateList.items = dataModel.loadPrivateFriend(testaccountc); //some sort of function to load a specific user's private items
-assertTrue(privateList.items.get(0) == testAccountc.items.get(0));
+privateList.setPrivateView(dataModel.loadPrivateFriend(testaccountc)); //some sort of function to load a specific user's private items
+assertTrue(privateList.getItem(0) == testAccountc.getItem(0));
 
 }
 
@@ -164,16 +164,16 @@ public void testNoSpecificCategoryItems{
  
  Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
  friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, private, 0); //7= category bu enum value
- dataModel.save(friendAccount.items); 
- dataModel.cache(friendAccount.items); //this one caches it locally - .save saves to the server
+ dataModel.save(friendAccount.getItems()); 
+ dataModel.cache(friendAccount.getItems()); //this one caches it locally - .save saves to the server
 
  myAccount.addFriend(friendAccount);
 
  Account specificCategoryFriendList = new Account("person", "person@ualberta.ca", "Neatoville");
 
- specificCategoryFriendList.items = dataModel.loadSpecificFriend(friendAccount, 7);
+ specificCategoryFriendList.setFriendView(dataModel.loadSpecificFriend(friendAccount, 7));
 
- assertTrue(specificCategoryFriendList.items.size() ==0);
+ assertTrue(specificCategoryFriendList.getFriendViewSize() ==0);
 }
 
 //this function tests if cache is successfully retrieved
@@ -185,7 +185,7 @@ Datamodel datamodel = new Datamodel();
  
  Account friendAccount = new Account("friend", "friend@ualberta.ca", "Neatoville");
  friendAccount.addItem("Horton Hears a Who", friendAccount.getUsername(), 1, 4, 7, public, 0); //7= category bu enum value
- dataModel.cache(friendAccount.items); //this one caches it locally - .save saves to the server
+ dataModel.cache(friendAccount.getItems()); //this one caches it locally - .save saves to the server
 
  myAccount.addFriend(friendAccount);
   
@@ -193,11 +193,11 @@ Datamodel datamodel = new Datamodel();
   assertTrue(mockNetWorkManager.connect()=false);
   
   Account cacheList = new Account("person", "person@ualberta.ca", "Neatoville");
-  cacheList.items() = dataModel.loadSpecificFriend(friendAccount, 7);
+  cacheList.setFriendView(dataModel.browseSpecificFriend(friendAccount, 7));
   //I'm really not sure how to check that cache is from the server but not all of it obviously?
   //so I'm checking that the cache is the same as what was stored by the account
        
-  assertTrue(cacheList.items.get(0) == friendAccount.items.get(0));
+  assertTrue(cacheList.getItem(0) == friendAccount.getItem(0));
     }
 
 
