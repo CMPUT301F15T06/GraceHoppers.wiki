@@ -16,7 +16,7 @@ Parts we want to have done before part 4:
 3.01.01(trade): As an borrower, I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.      
 3.02.01: As an owner, when a borrower offers a trade I will be notified of the trade.      
 3.03.01: As an owner, I can accept or decline a trade.      
-6.01.01: As a claimant, I want to optionally attach photographs of items to the item. Photos are optional for items.     
+6.01.01: As an owner, I want to optionally attach photographs of items to the item. Photos are optional for items.     
 6.02.01: As an owner, I want to view any attached photograph for an item.    
 10.02.01: As a user, I should be to edit my profile.
 
