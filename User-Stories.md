@@ -22,8 +22,8 @@
 **OS21**: I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.   
 **OS22**: I want to view any attached photograph for an item.   
 **OS23**:  I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.  
-**OS24**: I want to make inventory items while offline, and push application and expense information online once I get connectivity.     
-
+**OS24**: I want to make inventory items while offline, and push changes once I get connectivity.   
+**OS25**: I want to optionally attach photographs of items to the item. Photos are optional for items.   
 
 # Borrower Stories
 **BS1**: I will have a profile where by my contact information and city are recorded.   
@@ -37,11 +37,10 @@
 **BS9**:  I can browse all past and current trades involving me.  
 **BS10**: I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.  
 **BS11**: I want to enable or disable photograph downloads.   
-**BS12**: I want to make trades while offline, and push application and expense information online once I get connectivity.   
+**BS12**: I want to make trades while offline, and push changes online once I get connectivity    
 **BS13**: I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.  
+**BS14**: If photo downloads are disabled, I want the option of manually choosing inventory photos to download.
 
-# Claimant Stories
-**CS1**: I want to optionally attach photographs of items to the item. Photos are optional for items.   
 
 #Sysadmin Stories   
 **SS1**: I want each receipt image file to be under 65536 bytes in size.   
@@ -50,7 +49,3 @@
 **US1**: I should be to specify if I download images or not.   
 **US2**: I should be to edit my profile.
 
-
-`Questions:`
-`-can I assume a claimant is a borrower?`
-`-can I assume a user is both a borrower and an owner? `
