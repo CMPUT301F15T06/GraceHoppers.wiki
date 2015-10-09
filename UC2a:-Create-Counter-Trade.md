@@ -132,7 +132,7 @@ public void testCheckBlankFields(){
 
         if(secAccount.isDeclined(firstAccount.currentTrade, "Cool Book") ==true){
           //initiate counter trade
-          secAccount.createCounterTrade(firstAccount, "Cool Book", "Meh Book", "1.00", "That wasn't a very good offer.");
+          secAccount.createCounterTrade(firstAccount, "Cool Book", " ", " ", 0);
 
         try {dataModel.saveTrade(secAccount);
         } catch (BlankFieldException e){
@@ -141,7 +141,7 @@ public void testCheckBlankFields(){
 
         }
 
-        assertfalse(dataModel.loadTrade(firstAccount) == firstAccount.trades.get(0));
+        assertFalse(dataModel.loadTrade(firstAccount) == firstAccount.trades.get(0));
 
     }
 }
@@ -174,13 +174,16 @@ public void testCheckForNoChanges(){
     if(secAccount.isDeclined(firstAccount.currentTrade, "Cool Book") ==true){
       //initiate counter trade
       secAccount.createCounterTrade(firstAccount, "Cool Book", "Special Book", "1.00", "That wasn't a very good offer."); //Still not sure how this works
-TRY CATCH GOES HERE BUT GOTTA GO TO MEETING NOW BYE
-      dataModel.saveTrade(secAccount);
-    } 
- 
 
+      try {dataModel.saveTrade(secAccount);
+        }catch (NoChangeException e){
+                  showMessage("No changes to counter trade made."); //probably better to not enable button unless they do change something
+            }
 
-}
+         assertTrue(dataModel.loadTrade(firstAccount) == dataModel.loadTrade(secAccount));
+     } 
+
+ }
 
 }
 ```
