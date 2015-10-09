@@ -32,4 +32,24 @@ _**Exceptions**_:
 -6.2: System stores the item on the local system   
 -6.3: System continues to step 7   
 
-_**Test**_
+_**Test**_  
+1. Owner can look up the existing item's info
+2. Owner can change any editable field on the item
+3. Item's info is updated
+4. Item's updated info is stored onto the server
+5. Check for connection to the server
+
+```
+import android.test.ActivityInstrumentationTestCase2;
+
+public class EditItemTest extends ActivityInstrumentationTestCase2{
+
+    @Override
+    public EditItemTest(){
+        super(EditItem.class);
+    }
+
+
+
+}
+```
