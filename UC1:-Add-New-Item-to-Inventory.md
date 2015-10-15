@@ -58,15 +58,16 @@ public BookListTest extends ActivityinstrumentationTestCase {
     //There are many methods in BookList (ie. addItem, delete, hasItem, etc)   
     //But we only want to test AddItem  here, so other methods not included
 
-    public void testAddItem(Book book){
+    public void testAddItem(){
 
     //Need to create an account first to have an inventory to add to  
     Account testAccount = new Account("patricia", "patricia@gmail.com", "St.Albert");  
     testAccount.signup();  
     assertTrue(accounts.contains(testAccount)); 
 
+        Book book = new Book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, testphoto);
         books.add(book);  
-        assertTrue(books.hasItem(book));  
+        assertTrue(testAccount.books.hasItem(book));  
         
     } 
 ```
