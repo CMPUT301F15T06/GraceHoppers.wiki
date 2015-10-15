@@ -15,7 +15,8 @@ _**Basic Flow**_:
   
 
 _**Exceptions**_:      
-
+3.0 - If the connection has been lost, don't allow the user to make changes that affect others (i.e accept/make trades, accept/send friend requests)
+3.1 User can still edit their own items and profile.
 
 _**Test**_  
 1. Check to see if the device is connected to the network or not.
@@ -30,9 +31,16 @@ public class IsConnectedTest extends ActivityInstrumentationTestCase2{
         super(IsConnected.class);
     }
 
-    public void testFindFriend(){
+public void testCheckConnectivity(){
+        MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
+        try{mockNetWorkManager.checkConnectivity();
+        }
+        catch(NetWorkNotAvailableException x){
+            showMessage("network unavailable");
 
-}
+        }
+
+    }
 
 ```
 
