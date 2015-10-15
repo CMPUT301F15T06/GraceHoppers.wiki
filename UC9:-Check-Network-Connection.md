@@ -8,10 +8,31 @@
 **Notes**:   
 -  
 
-_**Basic Flow**_:   
+_**Basic Flow**_:  
+1. User Performs a task that prompts the app to check its connection.
+2. System checks the network connection.
+3. System notifies owner whether or not the app has lost connection to the network.  
   
 
 _**Exceptions**_:      
 
 
 _**Test**_  
+1. Check to see if the device is connected to the network or not.
+
+```
+import android.test.ActivityInstrumentationTestCase2;
+
+public class IsConnectedTest extends ActivityInstrumentationTestCase2{
+
+@Override
+    public IsConnectedTest(){
+        super(IsConnected.class);
+    }
+
+    public void testFindFriend(){
+
+}
+
+```
+
