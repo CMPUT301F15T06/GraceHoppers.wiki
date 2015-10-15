@@ -6,7 +6,7 @@
 **Precondition**: Owner has opened the app   
 **Postcondition**: System notifies the owner if they are not connected   
 **Notes**:   
--  
+-  To be done
 
 _**Basic Flow**_:  
 1. User Performs a task that prompts the app to check its connection.
