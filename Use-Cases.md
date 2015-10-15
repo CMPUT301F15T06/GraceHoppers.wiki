@@ -21,4 +21,5 @@
 [UC6e: Browsing History of Trades](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC6e:-Browsing-History-of-Trades)     
 [UC7: Accept Trades](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC7:-Accept-Trades)    
 [UC8: Log In](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC8:-Log-In)     
-[UC8a: Create New Account](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC8a:-Create-New-Account)     
+[UC8a: Create New Account](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC8a:-Create-New-Account)  
+[UC9: Check Network Connection](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC9:-Check-Network-Connection)     
