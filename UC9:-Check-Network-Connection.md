@@ -39,8 +39,7 @@ public void testCheckConnectivity(){
             showMessage("network unavailable");
 
         }
-
-    }
+      }
 }
 ```
 
