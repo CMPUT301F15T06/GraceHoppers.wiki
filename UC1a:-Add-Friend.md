@@ -65,21 +65,7 @@ public class AddFriendTest extends ActivityInstrumentationTestCase2{
 
 }
 
-public void testcheckConnectivity(){
-        //if theres no connectivity, direct user to friendlist
-        DataModel dataModel =new DataModel();
 
-        MockNetWorkManager mockNetWorkManager = new MockNetworkManager();
-        try{mockNetWorkManager.connect();
-        }
-        catch(NetWorkNotAvailableException x){
-            showMessage("network unavailable"); //will write method for this
-
-            goToFriendList(); //sends user to friend list
-
-        }
-
-    }
 
 public void testaddFriend(){
 //test to add a new friend
