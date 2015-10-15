@@ -51,6 +51,8 @@ public class AddFriendTest extends ActivityInstrumentationTestCase2{
     DataModel dataModel =new DataModel();
     datamodel.save(friendo); //save the friend onto the database
 
+    DataManager datamanager = new DataManager();
+
    assertTrue(searchForFriend(friendo.getUsername())); //check to see if friend exists in database
 
    
@@ -58,7 +60,7 @@ public class AddFriendTest extends ActivityInstrumentationTestCase2{
     try{searchForFriend("notarealusername"); //check to see if friend exists in database
    } catch (FriendNotFoundException e){
      showmessage("username does not exist");
-     gotoSearchForFriends();
+     assertFalse(datamanager.getInfoByUsername("notarealusername"); //will have to write more on how this method works
     }  
 
 }
@@ -86,11 +88,13 @@ public void testaddFriend(){
 
    me.addFriend(friendo);
    assertTrue(me.hasFriend(friendo));
+   int numfriends = me.getFriendListSize();
+   assertTrue(numfriends==1)
 
   try{me.addFriend(friendo);
 } catch( AlreadyFriendedException e){ //ensure they're not your friend already
    showmessage("User is already in your friends list");
-   gotoSearchForFriends();
+   assertTrue(me.hasFriend(friendo)&&numfriends==1);
    
    }
 }
