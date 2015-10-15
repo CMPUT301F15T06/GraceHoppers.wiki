@@ -77,6 +77,7 @@ Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, tes
 try{book.setTitle("");
 } catch (InvalidArgumentException e){
 showmessage("Book must have a title");
+assertFalse(book.getTitle()=="");
       }
 }  
     public void testsetAuthor(){
@@ -84,6 +85,7 @@ Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, tes
 try{book.setAuthor("");
 } catch (InvalidArgumentException e){
 showmessage("Book must have an author");
+assertFalse(book.getAuthor()=="");
       }
 }  
     public void testsetQuantity(){
@@ -91,6 +93,7 @@ Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, tes
 try{book.setQuantity(0); //should not accept quantities <1
 } catch (InvalidArgumentException e){
 showmessage("Book must have a valid quantity");
+assertFalse(book.getQuantity()==0);
       }
 }  
     public void testsetCategory(){
@@ -98,6 +101,7 @@ Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, tes
 try{book.setCategory("");
 } catch (InvalidArgumentException e){
 showmessage("Book must have a category");
+assertFalse(book.getCategory()=="");
       }
 }  
     public void testsetQuality(){
@@ -105,6 +109,7 @@ Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, tes
 try{book.setQuality("-1"); //should not allow qualities <0
 } catch (InvalidArgumentException e){
 showmessage("Book must have a valid quality");
+assertFalse(book.getQuality()=="-1");
       }
 }  
     public void testsetPrivate(){
@@ -112,6 +117,7 @@ Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, tes
 try{book.setPrivate(""); //user must pick one
 } catch (InvalidArgumentException e){
 showmessage("Book must have a privacy setting");
+assertFalse(book.getPrivate()=="");
       }
 } 
     public void testsetComments(){
@@ -119,6 +125,7 @@ Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, tes
 try{book.setComments(""); //cant be blank
 } catch (InvalidArgumentException e){
 showmessage("Book must have a comment");
+assertFalse(book.getComment()=="");
       }
 }   
 ```
