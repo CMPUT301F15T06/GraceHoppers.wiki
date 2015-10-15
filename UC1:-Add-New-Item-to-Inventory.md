@@ -70,6 +70,57 @@ public BookListTest extends ActivityinstrumentationTestCase {
         assertTrue(testAccount.books.hasItem(book));  
         
     } 
+
+//tests to see that fields are correct when making a new item:
+public void testsetTitle(){
+Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, testphoto);
+try{book.setTitle("");
+} catch (InvalidArgumentException e){
+showmessage("Book must have a title");
+      }
+}  
+    public void testsetAuthor(){
+Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, testphoto);
+try{book.setAuthor("");
+} catch (InvalidArgumentException e){
+showmessage("Book must have an author");
+      }
+}  
+    public void testsetQuantity(){
+Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, testphoto);
+try{book.setQuantity(0); //should not accept quantities <1
+} catch (InvalidArgumentException e){
+showmessage("Book must have a valid quantity");
+      }
+}  
+    public void testsetCategory(){
+Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, testphoto);
+try{book.setCategory("");
+} catch (InvalidArgumentException e){
+showmessage("Book must have a category");
+      }
+}  
+    public void testsetQuality(){
+Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, testphoto);
+try{book.setQuality("-1"); //should not allow qualities <0
+} catch (InvalidArgumentException e){
+showmessage("Book must have a valid quality");
+      }
+}  
+    public void testsetPrivate(){
+Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, testphoto);
+try{book.setPrivate(""); //user must pick one
+} catch (InvalidArgumentException e){
+showmessage("Book must have a privacy setting");
+      }
+} 
+    public void testsetComments(){
+Book book = new book("Eragon", "Christopher Paolini", 1, "Fantasy", 4, 0, 1, testphoto);
+try{book.setComments(""); //cant be blank
+} catch (InvalidArgumentException e){
+showmessage("Book must have a comment");
+      }
+}   
 ```
 
 BookList is composed of objects <Book>. The following are attributes and methods in the BookList class.  
