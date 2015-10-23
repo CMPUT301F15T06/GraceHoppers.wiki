@@ -1,10 +1,10 @@
 **Oct-11-17:**  
-Create interfaces, create account, login, view profile, edit profile  
+<strike>Create interfaces, create account,</strike> login, <strike>view profile, edit profile</strike>  
 UC8, UC8a, UC5a, UC3a  
 
 
 **Oct 18-24:**  
-Add item, delete item, edit item, view owner inventory, view item, add friend, remove friend  
+<strike>Add item,</strike> delete item, edit item, view owner inventory, view item, add friend, remove friend  
 UC1, UC4a, UC3, UC5, UC5c, UC1a, UC4  
 
 **Oct 25-31: UML required**  
