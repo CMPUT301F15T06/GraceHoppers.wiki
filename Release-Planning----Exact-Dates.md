@@ -4,7 +4,7 @@ UC8, UC8a, UC5a, UC3a
 
 
 **Oct 18-24:**  
-<strike>Add item,</strike> delete item, edit item, view owner inventory, view item, <strike>add friend, remove friend</strike>  
+<strike>Add item, delete item, edit item, view owner inventory, view item, add friend, remove friend</strike>  
 UC1, UC4a, UC3, UC5, UC5c, UC1a, UC4  
 
 **Oct 25-31: UML required**  
