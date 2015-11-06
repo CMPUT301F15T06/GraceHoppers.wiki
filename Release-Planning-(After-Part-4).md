@@ -12,11 +12,11 @@ Nov 15-21:
 Enable photo downloads , Retake photo     
 UC4c    
 2. More for browsing    
-Browse specific friend by category/textual query      
-UC6 
-3. Fix testing bugs    
+Browse specific friend by category/textual query       
+UC6     
+3. Fix testing bugs     
 
-Nov 22-28: Polishing    
-1. Final testing(all tests must pass)   
-2. Update wiki, plan next iteration (not real)    
+Nov 22-28: Polishing      
+1. Final testing(all tests must pass)     
+2. Update wiki, plan next iteration (not real)      
 3. Live video    
