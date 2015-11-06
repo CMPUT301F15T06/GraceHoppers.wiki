@@ -8,8 +8,7 @@ UC8, UC8a, UC5a, UC3a
 UC1, UC4a, UC3, UC5, UC5c, UC1a, UC4  
 
 **Oct 25-31: UML required**  
-Browse public friends trades, search by category, search by textual query  
-UC6, UC6a, UC6b  
+  
 
 **Nov 1-7: Part 4 due, keep UML up to date, have tests, but they don't have to pass**  
 <strike>Screen for Create trade,Screen for edit trade, Screen for decline trade, Screen for counter-trade, Screen for accept trade, Screen for trade history </strike>     
@@ -20,8 +19,8 @@ Catch up, trade aspects that weren't functioning in part 4, retake photo, login
 UC2, UC3b, UC4d, UC4b, UC2a, UC7, UC4c, UC6e, UC6c, UC6d  
 
 **Nov 15-21:**  
-Enable photo downloads,  browse specific friend by category/textual query   
-UC5b  
+Enable photo downloads,  browse specific friend by category/textual query, Browse public friends trades, search by category, search by textual query  
+UC6, UC6a, UC6b, UC5b  
 
 **Nov 22-28: Polishing**  
 Final testing, video, all tests must pass, update wiki, plan next iteration (not real), live video.  
