@@ -2,5 +2,6 @@
 [Use Cases](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/Use-Cases)   
 [Release Plan](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/Release-Planning)  
 [Release Planning -- Exact Date](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/Release-Planning----Exact-Dates)    
+[Releasing Planning (After Part 4)] (https://github.com/CMPUT301F15T06/GraceHoppers/wiki/Release-Planning-%28After-Part-4%29)        
 [License](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/License)      
-[Releasing Planning (After Part 4)] (https://github.com/CMPUT301F15T06/GraceHoppers/wiki/Release-Planning-%28After-Part-4%29) 
+
