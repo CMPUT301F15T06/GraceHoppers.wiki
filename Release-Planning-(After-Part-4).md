@@ -11,10 +11,9 @@ Nov 15-21:
 1. Upload and download:          
 Enable photo downloads , Retake photo     
 UC4c    
-2. More for browsing    
+2. More browsing    
 Browse specific friend by category/textual query       
-UC6     
-3. Fix testing bugs     
+UC6         
 
 Nov 22-28: Polishing      
 1. Final testing(all tests must pass)     
