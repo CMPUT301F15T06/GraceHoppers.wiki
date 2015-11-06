@@ -12,7 +12,7 @@ Browse public friends trades, search by category, search by textual query
 UC6, UC6a, UC6b  
 
 **Nov 1-7: Part 4 due, keep UML up to date, have tests, but they don't have to pass**  
-<strike>Screen for Create trade, edit trade,</strike> delete trade, <strike> decline trade, counter-trade, accept trade, retake photo, history  </strike>
+<strike>Screen for Create trade,Screen for edit trade, Screen for decline trade, Screen for counter-trade, Screen for accept trade, Screen for trade history </strike> delete trade, retake photo, history 
 UC2, UC3b, UC4d, UC4b, UC2a, UC7, UC4c, UC6e  
 
 **Nov 8-14: (reading week)**  
