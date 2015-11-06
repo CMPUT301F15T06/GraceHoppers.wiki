@@ -1,9 +1,9 @@
 Nov 8-14: (reading week)   
-1.Save and load     
-2.Browse and Search:       
+1. Save and load     
+2. Browse and Search:       
 Browse public friends trades, search by category, search by textual query   
 UC6, UC6a, UC6b   
-3.Implement model of trade as below   
+3. Implement model of trade as below   
   create trade - trade history - edit/accept/decline/delete/counter    
 UC2, UC3b, UC4d, UC4b, UC2a, UC7       
 
