@@ -23,7 +23,8 @@
 **OS22**: I want to view any attached photograph for an item.   
 **OS23**:  I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.  
 **OS24**: I want to make inventory items while offline, and push changes once I get connectivity.   
-**OS25**: I want to optionally attach photographs of items to the item. Photos are optional for items.   
+**OS25**: I want to optionally attach photographs of items to the item. Photos are optional for items.  
+**OS26**:  I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.        
 
 # Borrower Stories
 **BS1**: I will have a profile where by my contact information and city are recorded.   
@@ -48,4 +49,5 @@
 #User Stories
 **US1**: I should be to specify if I download images or not.   
 **US2**: I should be to edit my profile.
+**US3**: I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.     
 
