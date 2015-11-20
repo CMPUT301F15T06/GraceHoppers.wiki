@@ -15,7 +15,7 @@ UC1, UC4a, UC3, UC5, UC5c, UC1a, UC4
 UC2, UC3b, UC4d, UC4b, UC2a, UC7, UC4c, UC6e  
 
 **Nov 8-14: (reading week)**  
-Catch up; trade aspects that weren't functioning in part 4. retake photo, login, Browse public friends trades, search by category, search by textual query     
+Catch up; trade aspects that weren't functioning in part 4. retake photo, <strike>login,</strike> Browse public friends trades, search by category, search by textual query     
 UC2, UC3b, UC4d, UC4b, UC2a, UC7, UC4c, UC6e, UC6c, UC6d  
 
 **Nov 15-21:**  
