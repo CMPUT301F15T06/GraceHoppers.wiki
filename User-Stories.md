@@ -1,17 +1,17 @@
 # **Owner Stories**
 **OS1**: I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.     
-**OS2**: I want to view my inventory and its details.  
+<strike>**OS2**: I want to view my inventory and its details.  
 **OS3**: I want to view each of my inventory items.   
 **OS4**: Not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be.   
 **OS5**: I want to edit and modify inventory items.  
 **OS6**: I want to delete inventory items.   
 **OS7**: I want the category for an item to be one of 10 relevant categories for book.   
 **OS8**: I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.   
-**OS9**: I want to track people I know. Adding a textual username should be enough.   
+**OS9**: I want to track people I know. Adding a textual username should be enough. </strike>  
 **OS10**: I want to add friends.   
 **OS11**: I want to remove friends.   
-**OS12**: I will have a profile where by my contact information and city are recorded.   
-**OS13**: I will be able to view the profile of anyone I know of including friends.   
+<strike>**OS12**: I will have a profile where by my contact information and city are recorded.   
+**OS13**: I will be able to view the profile of anyone I know of including friends.</strike>   
 **OS14**: any of my publicly shared items will be browseable / searchable by my friends.   
 **OS15**: when a borrower offers a trade I will be notified of the trade.  
 **OS16**: I can accept or decline a trade.  
@@ -21,16 +21,16 @@
 **OS20**:  I can browse all past and current trades involving me.  
 **OS21**: I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.   
 **OS22**: I want to view any attached photograph for an item.   
-**OS23**:  I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.  
+<strike>**OS23**:  I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.</strike>  
 **OS24**: I want to make inventory items while offline, and push changes once I get connectivity.   
-**OS25**: I want to optionally attach photographs of items to the item. Photos are optional for items.  
+<strike>**OS25**: I want to optionally attach photographs of items to the item. Photos are optional for items.</strike>  
 **OS26**:  **[NEW]** I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.    
 **OS27**: **[NEW]** I can set a trade to complete when the borrower returns the item and the item is now available again.  
 **OS28**: **[NEW]** A trade is considered current and in-progress when the item is borrowed.  
  **OS29**: **[NEW]** I should be able to browse in-progress trades, and complete trades.  
 
 # Borrower Stories
-**BS1**: I will have a profile where by my contact information and city are recorded.   
+<strike>**BS1**: I will have a profile where by my contact information and city are recorded.</strike>   
 **BS2**: I will be able to view the profile of anyone I know of including friends.  
 **BS3**: I want to search the inventories of my friends.   
 **BS4**: I want to search/browse the inventories of my friends by category.   
@@ -48,10 +48,10 @@
 
 
 #Sysadmin Stories   
-**SS1**: I want each receipt image file to be under 65536 bytes in size.   
+<strike>**SS1**: I want each receipt image file to be under 65536 bytes in size.</strike>   
 
 #User Stories
 **US1**: I should be to specify if I download images or not.   
-**US2**: I should be to edit my profile.
+<strike>**US2**: I should be to edit my profile.  </strike>
 **US3**: **[NEW]** I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.     
 
