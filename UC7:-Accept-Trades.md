@@ -12,13 +12,16 @@ This trade request is within owner's current trade list
 **Notes**:   
 -OS16 
 -OS19
+-OS27  
+-OS28  
 
 _**Basic Flow**_:   
 1. Owner chooses the "Accept Trade " option   
 2. System prompts owner to comment for how to continue with the trade   
 3. Owner completes comments and choose "ok" option  
 4. System sends email with trade info, item info and owner comments to both parties   
-5. System deletes this trade request from current trade list and adds this trade request into trade history for both parties
+5. System deletes this trade request from current trade list and adds this trade request into trade history for both parties  
+ 
 
 _**Exceptions**_:    
 4.0 If the owner does not write any comments, system automatically fill comments with "Owner does not leave any comments, please contact owner for more information"    
