@@ -24,7 +24,10 @@
 **OS23**:  I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.  
 **OS24**: I want to make inventory items while offline, and push changes once I get connectivity.   
 **OS25**: I want to optionally attach photographs of items to the item. Photos are optional for items.  
-**OS26**:  I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.        
+**OS26**:  **[NEW]** I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.    
+**OS27**: **[NEW]** I can set a trade to complete when the borrower returns the item and the item is now available again.  
+**OS28**: **[NEW]** A trade is considered current and in-progress when the item is borrowed.  
+ **OS29**: **[NEW]** I should be able to browse in-progress trades, and complete trades.  
 
 # Borrower Stories
 **BS1**: I will have a profile where by my contact information and city are recorded.   
@@ -40,7 +43,8 @@
 **BS11**: I want to enable or disable photograph downloads.   
 **BS12**: I want to make trades while offline, and push changes online once I get connectivity    
 **BS13**: I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.  
-**BS14**: If photo downloads are disabled, I want the option of manually choosing inventory photos to download.
+**BS14**: If photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
+
 
 
 #Sysadmin Stories   
@@ -49,5 +53,5 @@
 #User Stories
 **US1**: I should be to specify if I download images or not.   
 **US2**: I should be to edit my profile.
-**US3**: I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.     
+**US3**: **[NEW]** I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.     
 
