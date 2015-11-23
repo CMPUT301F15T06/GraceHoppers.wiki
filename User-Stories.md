@@ -52,6 +52,6 @@
 
 #User Stories
 **US1**: I should be to specify if I download images or not.   
-<strike>**US2**: I should be to edit my profile.  </strike>
+<strike>**US2**: I should be to edit my profile.  </strike>  
 **US3**: **[NEW]** I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.     
 
