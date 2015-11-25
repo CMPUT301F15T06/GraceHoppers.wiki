@@ -1,5 +1,5 @@
 # **Owner Stories**
-**OS1**: I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.     
+<strike>**OS1**: I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.</strike>     
 <strike>**OS2**: I want to view my inventory and its details.  
 **OS3**: I want to view each of my inventory items.   
 **OS4**: Not every item in my inventory will be shared or listed. Items that are not to publicly shared will not be.   
@@ -8,8 +8,8 @@
 **OS7**: I want the category for an item to be one of 10 relevant categories for book.   
 **OS8**: I want the entry of an item to have minimal required navigation in the user interface. It must be easy to describe an item.   
 **OS9**: I want to track people I know. Adding a textual username should be enough. </strike>  
-**OS10**: I want to add friends.   
-**OS11**: I want to remove friends.   
+<strike>**OS10**: I want to add friends.   
+**OS11**: I want to remove friends.</strike>   
 <strike>**OS12**: I will have a profile where by my contact information and city are recorded.   
 **OS13**: I will be able to view the profile of anyone I know of including friends.</strike>   
 **OS14**: any of my publicly shared items will be browseable / searchable by my friends.   
@@ -20,7 +20,7 @@
 **OS19**: if I accept a trade both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.    
 **OS20**:  I can browse all past and current trades involving me.  
 **OS21**: I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.   
-**OS22**: I want to view any attached photograph for an item.   
+<strike>**OS22**: I want to view any attached photograph for an item.</strike>   
 <strike>**OS23**:  I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.</strike>  
 **OS24**: I want to make inventory items while offline, and push changes once I get connectivity.   
 <strike>**OS25**: I want to optionally attach photographs of items to the item. Photos are optional for items.</strike>  
@@ -30,8 +30,8 @@
  **OS29**: **[NEW]** I should be able to browse in-progress trades, and complete trades.  
 
 # Borrower Stories
-<strike>**BS1**: I will have a profile where by my contact information and city are recorded.</strike>   
-**BS2**: I will be able to view the profile of anyone I know of including friends.  
+<strike>**BS1**: I will have a profile where by my contact information and city are recorded.     
+**BS2**: I will be able to view the profile of anyone I know of including friends.</strike>  
 **BS3**: I want to search the inventories of my friends.   
 **BS4**: I want to search/browse the inventories of my friends by category.   
 **BS5**: I want to search/browse the inventories of my friends by textual query..    
