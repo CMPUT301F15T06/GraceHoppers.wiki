@@ -13,6 +13,7 @@
 [UC5: View Owner Inventory](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC5:-View-Owner-Inventory)    
 [UC5a: View Profile](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC5a:-View-Profile)    
 [UC5b: View Photograph](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC5b:-View-Photograph)     
+[UC5c: View Top Traders](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC-3c:-View-Top-Traders)     
 [UC6: Browsing Public Items Listed by Friends](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC6:-Browsing-Public-Items-Listed-by-Friends)     
 [UC6a: Searching Friends' Public Items By Category](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC6a:-Searching-Friends'-Public-Items-By-Category)       
 [UC6b: Searching Friends' Public Items by Textual Query](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/UC6b:-Searching-Friends'-Public-Items-by-Textual-Query)    
