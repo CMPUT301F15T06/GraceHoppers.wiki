@@ -5,7 +5,7 @@
 **Notes:** -OS31     
 -next iteration     
 **Basic Flow:**    
-1. Owner choose an item from inventory and choose set location open    
+1. Owner choose an item from inventory and choose set location option     
 2. Owner choose GPS option    
 3. System get and save location to item; notify owner     
 4. Owner receive message and return to inventory     
