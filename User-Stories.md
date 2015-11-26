@@ -53,5 +53,10 @@
 #User Stories
 **US1**: I should be to specify if I download images or not.   
 <strike>**US2**: I should be to edit my profile.  </strike>  
-**US3**: **[NEW]** I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.     
+**US3**: **[NEW]** I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.  
 
+#Stories for Next Iteration     
+**OS30**: I want to have a default geolocation (Lat/Long) that will be assigned to my items.        
+**OS31**: I should be able use the GPS to determine my geolocation.    
+**OS32**: I should be able to specifically edit the geolocation of each individual item -- items could be located in different locations.      
+**US4**: I should be able to search for items near my current location (GPS or Lat/long). E.g. hammers within 2 km.     
