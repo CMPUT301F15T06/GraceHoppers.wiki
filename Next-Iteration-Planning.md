@@ -19,3 +19,5 @@ Future iteration of plans (written roughly right now because I'm thinking, feel 
 -Add a language option (Books organized first by language, then by category)
 
 -Combine both envelopes into one message center
+
+-For searching friend inventories: Put the most exact match at the top of the listview
