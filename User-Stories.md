@@ -40,10 +40,10 @@
 **BS8**: when composing a trade or counter-trade I can delete the trade.  
 **BS9**:  I can browse all past and current trades involving me.  
 **BS10**: I can browse all past and current trades involving me as either borrower or owner. I should look at my trades and trades offered to me.  
-**BS11**: I want to enable or disable photograph downloads.   
+<strike>**BS11**: I want to enable or disable photograph downloads.</strike>   
 **BS12**: I want to make trades while offline, and push changes online once I get connectivity    
 **BS13**: I should be able to browse the inventories of friends that I previously looked at. Cache the inventories of the friends.  
-**BS14**: If photo downloads are disabled, I want the option of manually choosing inventory photos to download.  
+<strike>**BS14**: If photo downloads are disabled, I want the option of manually choosing inventory photos to download.</strike>  
 
 
 
@@ -51,7 +51,7 @@
 <strike>**SS1**: I want each receipt image file to be under 65536 bytes in size.</strike>   
 
 #User Stories
-**US1**: I should be to specify if I download images or not.   
+<strike>**US1**: I should be to specify if I download images or not.</strike>   
 <strike>**US2**: I should be to edit my profile.  </strike>  
 **US3**: **[NEW]** I should be able to see friends and users who are top-traders. Top traders are users with successful (current, in-progress, and complete) trades. The more successful traders, the more top the trader.  
 
