@@ -24,7 +24,7 @@
 <strike>**OS23**:  I want to delete any attached photograph receipt on an item, so that unclear images can be re-taken.</strike>  
 **OS24**: I want to make inventory items while offline, and push changes once I get connectivity.   
 <strike>**OS25**: I want to optionally attach photographs of items to the item. Photos are optional for items.</strike>  
-**OS26**:  **[NEW]** I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.    
+<strike>**OS26**:  **[NEW]** I should be able to clone another user's item, if I own it or a copy. E.g. I have the same XBOX game as my friend and I don't want to type it in again.</strike>    
 **OS27**: **[NEW]** I can set a trade to complete when the borrower returns the item and the item is now available again.  
 **OS28**: **[NEW]** A trade is considered current and in-progress when the item is borrowed.  
  **OS29**: **[NEW]** I should be able to browse in-progress trades, and complete trades.  
@@ -33,8 +33,8 @@
 <strike>**BS1**: I will have a profile where by my contact information and city are recorded.     
 **BS2**: I will be able to view the profile of anyone I know of including friends.</strike>  
 **BS3**: I want to search the inventories of my friends.   
-**BS4**: I want to search/browse the inventories of my friends by category.   
-**BS5**: I want to search/browse the inventories of my friends by textual query..    
+<strike>**BS4**: I want to search/browse the inventories of my friends by category.   
+**BS5**: I want to search/browse the inventories of my friends by textual query..</strike>    
 **BS6**: I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.    
 **BS7**: when composing a trade or counter-trade I can edit the trade.  
 **BS8**: when composing a trade or counter-trade I can delete the trade.  
