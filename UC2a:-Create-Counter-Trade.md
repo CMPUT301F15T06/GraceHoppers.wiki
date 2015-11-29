@@ -9,7 +9,7 @@ Borrower/Owner
 
 **Goal:**
 
-Enable borrower/owner to compose counter trade initialized with the items of the former trade. The counter trade initializer may choose a different item or change expense information on their side of the trade.
+Enable borrower/owner to compose counter trade initialized with the items of the former trade. The counter trade initializer may choose a different item on their side of the trade.
 
 **Trigger:**
 
@@ -30,10 +30,8 @@ The former trade that new counter-trade is based on should be declined (in trade
 
 1. The borrower/owner declines this trade and choose to create a counter trade    
 2. System initializes the counter trade request with items in former trade    
-3. System prompts borrower/owner to fill other information including    
-   a:items used as collateral       (optional)       
-   b:expense information            (necessary)     
-   c:other notes                    (optional)     
+3. System prompts borrower/owner to fill other information including       
+   a:other notes                    (optional)     
 4. Borrower/Owner fills information saves upon completion      
 5. System deletes former trade and stores data of counter trade request onto server    
 6. System adds new counter trade request into borrower's and owner's trade list   
