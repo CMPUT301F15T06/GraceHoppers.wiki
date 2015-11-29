@@ -27,23 +27,20 @@ The borrower views his friend's item inventory and press the "create a trade" bu
 3. The owner's item inventory must contain at least one item.     
 
 **Postcondition:**    
-1. The borrower can find this new trade request in his trade list.    
-3. The owner can see the this new trade request in his trade list.      
-2. The owner will be notified of this trade request.   
+1. On success, the borrower creates a Trade Request,.    
+3. On success, the owner will get a Trade Request Notification.      
+  
      
 **Basic Flow:**
 
-1. The borrower views his friend's item inventory and chooses the "create trade" option under his friend's item inventory  
-2. System checks whether the owner is the borrower's friend     
-3. The borrower enters information about 
-   a:the items he wants to borrow   (necessary)    
-   b:the items he use as collateral (optional)    
-   c:expense information            (necessary)   
-   d:other notes                    (optional)   
+1. The borrower views his friend's profile and chooses the "create trade" option under his friend's inventory         
+2. The borrower enters information about 
+   a:the items he wants to borrow   (necessary)      
+   b:the items he is lending        (necessary)   
+   c:other notes                    (optional)   
    and press save upon completion    
-4. System stores data of trade request onto server    
-5. System adds new trade request into borrower's and owner's trade list   
-8. System notifies owner there is new trade request    
+3. System stores data of trade request onto server      
+4. System notifies owner there is new trade request    
 
 **Exceptions:**  
 3.0 Text missing in one or more of necessary fields    
