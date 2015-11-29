@@ -16,6 +16,10 @@ Future iteration of additional changes and features. This iteration would be pla
 
 * Improve the threads and enable nested queries to make loadtime faster
 
+* Save/load the user from a singleton class.
+
+* Reuse AddBookScreen for editing the book
+
 
 ***Additional Features:***
 
