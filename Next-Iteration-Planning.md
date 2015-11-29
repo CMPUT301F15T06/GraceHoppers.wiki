@@ -1,7 +1,7 @@
 Future iteration of additional changes and features. This iteration would be planned for early January.
 
 
-****Photo-taking and image enhancements:****
+***Photo-taking and image enhancements:***
 
 * Allow for the user to add gallery images of their books
 
@@ -12,12 +12,12 @@ Future iteration of additional changes and features. This iteration would be pla
 * Allow users to upload a profile picture
 
 
-****Improvement of speed/quality:****
+***Improvement of speed/quality:***
 
 * Improve the threads and enable nested queries to make loadtime faster
 
 
-****Additional Features:****
+***Additional Features:***
 
 * "Favorite Traders" section whose names will be shown at the top of the friends list
 
