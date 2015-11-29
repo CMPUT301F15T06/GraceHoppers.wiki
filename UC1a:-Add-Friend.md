@@ -22,7 +22,7 @@ _**Exceptions**_:
 3.0.1 username does not exist   
 -3.0.1.1: System notifies the owner that searched username does not exist      
 -3.0.1.2: Go back to step 1  
-3.0.2 username is user's own username 
+3.0.2 username is user's own username   
 -3.0.2.1. System notifies the owner that adding oneself as friend is not possible  
 -3.0.2.2. Go back to step 1   
 5.0 Owner does not have connection to the server     
