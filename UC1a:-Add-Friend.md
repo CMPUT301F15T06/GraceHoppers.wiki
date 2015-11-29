@@ -21,11 +21,11 @@ _**Exceptions**_:
 -2.2: System continues to step 6  
 3.0.1 username does not exist   
 -3.0.1.1: System notifies the owner that searched username does not exist      
--3.0.1.2: Go back to step 1
+-3.0.1.2: Go back to step 1  
 3.0.2 username is user's own username 
--3.0.2.1. System notifies the owner that adding oneself as friend is not possible
--3.0.2.2. Go back to step 1 
-5.0 Owner does not have connection to the server   
+-3.0.2.1. System notifies the owner that adding oneself as friend is not possible  
+-3.0.2.2. Go back to step 1   
+5.0 Owner does not have connection to the server     
 -5.1: System notifies owner he cannot add friend due to connection status   
 -5.2: System continues to step 6  
 5.0.01 Desired friend is already in Owner's friendlist  
