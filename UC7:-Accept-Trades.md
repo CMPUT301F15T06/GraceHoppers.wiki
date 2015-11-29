@@ -4,9 +4,9 @@
 **Goal**: Owner can accept trades     
 **Trigger**: Owner chooses the "Accept Trade" option when viewing this trade request     
 **Precondition**:   
-This trade request is within owner's current trade list    
+This trade request is within owner's trade request list    
 **Postcondition**:     
-1. On success this trade request is moved from current trade list to trade history( for both owner and borrower  
+1. On success this trade request is moved from trade request list to trade history( for both owner and borrower  
 2. Both parties will be emailed all trade and item information relevant to the trade, as well owner comments for how to continue on with the trade.
 
 **Notes**:   
