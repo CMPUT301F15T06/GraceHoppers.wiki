@@ -32,8 +32,8 @@
 # Borrower Stories
 <strike>**BS1**: I will have a profile where by my contact information and city are recorded.     
 **BS2**: I will be able to view the profile of anyone I know of including friends.</strike>  
-**BS3**: I want to search the inventories of my friends.   
-<strike>**BS4**: I want to search/browse the inventories of my friends by category.   
+<strike>**BS3**: I want to search the inventories of my friends.   
+**BS4**: I want to search/browse the inventories of my friends by category.   
 **BS5**: I want to search/browse the inventories of my friends by textual query..</strike>    
 **BS6**: I want to offer a trade with a friend. A trade will consist of an item from the owner's inventory and 0 or more items from the borrower's inventory.    
 **BS7**: when composing a trade or counter-trade I can edit the trade.  
