@@ -4,25 +4,27 @@
 **Goal**: Owner can add a friend   
 **Trigger**: Owner chooses the Add Friend option   
 **Precondition**: Owner is logged in   
-**Postcondition**: On success the user is added to the owner's friendlist   
+**Postcondition**: On success the user sends a Friend Request to the other user  
 **Notes**:   
 -OS10  
 
 _**Basic Flow**_:   
 1. Owner search for friend's username in Add Friend   
-2. System requests username from server   
-3. System displays searched user   
-4. Owner press Add next to username    
-5. System stores added user in friendlist on server   
-6. System directs owner to friend list  
+2. System requests username from server    
+3. Owner press Add next to username    
+4. System creates a FriendRequest on server   
+5. System informs user that FriendRequest has been submitted    
 
 _**Exceptions**_:      
 2.0 Owner does not have connection to the server   
 -2.1: System notifies owner he cannot search due to connection status   
 -2.2: System continues to step 6  
-3.0 username does not exist   
--3.1: System notifies the owner that searched username does not exist      
--3.2: Go back to step 1  
+3.0.1 username does not exist   
+-3.0.1.1: System notifies the owner that searched username does not exist      
+-3.0.1.2: Go back to step 1
+3.0.2 username is user's own username 
+-3.0.2.1. System notifies the owner that adding oneself as friend is not possible
+-3.0.2.2. Go back to step 1 
 5.0 Owner does not have connection to the server   
 -5.1: System notifies owner he cannot add friend due to connection status   
 -5.2: System continues to step 6  
