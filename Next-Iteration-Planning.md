@@ -1,14 +1,21 @@
 Future iteration of additional changes and features. This iteration would be planned for early January.
 
+Photo-taking and image enhancements:
+
 * Allow for the user to add gallery images of their books
 
 * Fix camera's picture orientation and quality  
 
-* Improve the threads and enable nested queries to make loadtime faster
+* Show preview icons of the books beside their location on the list
 
 * Allow users to upload a profile picture
 
-* Show preview icons of the books beside their location on the list
+
+Improvement of speed/quality:
+
+* Improve the threads and enable nested queries to make loadtime faster
+
+Additional Features:
 
 * "Favorite Traders" section whose names will be shown at the top of the friends list
 
