@@ -11,6 +11,8 @@ Future iteration of additional changes and features. This iteration would be pla
 
 * Allow users to upload a profile picture
 
+* Prevent a user from sending someone who does not exist a friend request
+
 
 ***Improvement of speed/quality:***
 
