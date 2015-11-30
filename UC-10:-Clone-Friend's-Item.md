@@ -30,7 +30,7 @@ On success a new item will appear in the user's inventory that is the same as th
 
 **Exceptions:**   
 2.0 User does not have connection to the server    
--2.1: System notifies the user that there is no connection and the action is cached  
+-2.1: System notifies the user that there is no connection and the action is refused  
 -2.2: Go back to viewing the item     
 
 **Test:**
