@@ -9,12 +9,13 @@
 -OS1   
 -OS5   
 _**Basic Flow**_:    
-1. User find item in inventory and select Info  
-2. System requests item data from the server    
+1. User find item in inventory and views it 
+2. System requests item data from local storage    
 3. System directs the owner to the item's info page  
-4. Owner select edit to edit this item  
+4. Owner select edit to edit this item 
+4.5 System directs the user to the edit page 
 5. Owner changes one or more text field and save        
-6. System stores item with new data on server    
+6. System updates item with the new data on server    
 7. System directs owner to the item's info page  
 
 _**Exceptions**_:   
