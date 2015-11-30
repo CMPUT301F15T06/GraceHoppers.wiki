@@ -1,4 +1,4 @@
-[![Everything Is AWESOME](http://img.youtube.com/vi/StTqXEQ2l-Y/0.jpg)](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
+[![BOOKWRM](http://imgur.com/n5Ir5bM)](https://www.youtube.com/watch?v=3KRZisnKt_I "Bookwrm Demo")
 
 
   [User Stories](https://github.com/CMPUT301F15T06/GraceHoppers/wiki/User-Stories)     
