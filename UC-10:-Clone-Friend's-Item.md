@@ -26,13 +26,11 @@ On success a new item will appear in the user's inventory that is the same as th
 **Basic Flow:**
 
 1. The user clicks the button on a friend's item  
-2. The system prompts the user if they would like to clone the item  
-3. The user selects yes or no  
-4. If yes, the system creates a new item in the user's inventory that is the same as the friend's item.     
+2. If yes, the system creates a new item in the user's inventory that is the same as the friend's item.     
 
 **Exceptions:**   
-4.0 User does not have connection to the server    
--4.1: System notifies the user that there is no connection and the action is cached  
--4.2: Go back to viewing the item     
+2.0 User does not have connection to the server    
+-2.1: System notifies the user that there is no connection and the action is cached  
+-2.2: Go back to viewing the item     
 
 **Test:**
